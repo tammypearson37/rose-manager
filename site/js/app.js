@@ -18,6 +18,42 @@ export const STATUSES = [
   ["moved", "Moved"], ["removed", "Removed"], ["died", "Died"],
 ];
 
+export const CARE_KINDS = [
+  ["feed", "Feed", "🌱"], ["prune", "Prune", "✂️"], ["spray", "Spray", "💧"], ["water", "Water", "🚿"],
+  ["deadhead", "Deadhead", "🥀"], ["winterize", "Winter prep", "❄️"], ["other", "Other", "📝"],
+];
+
+/** Local YYYY-MM-DD for today (dates in the database are plain calendar dates). */
+export const today = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+};
+
+export const fmtDate = (d, opts = { year: "numeric", month: "short", day: "numeric" }) =>
+  d ? new Date(d + "T12:00:00").toLocaleDateString(undefined, opts) : "";
+
+/** Show the sign-in form inside `el` (used by pages that need an account). */
+export function signinForm(el, error) {
+  el.innerHTML = `<h2>Sign in</h2>
+    <p>Rose Manager is invite-only. Enter the email you were invited with and we'll send you a sign-in link.</p>
+    <form class="signin-form"><div class="field"><label for="email">Email</label>
+      <input class="input" id="email" type="email" required autocomplete="email"></div>
+      <button class="btn primary" type="submit">Email me a sign-in link</button></form>
+    <div class="sent" hidden></div><div class="err" ${error ? "" : "hidden"}>${esc(error || "")}</div>`;
+  el.querySelector("form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const email = el.querySelector("#email").value.trim();
+    e.submitter.disabled = true;
+    const { error } = await sendSignInLink(email);
+    e.submitter.disabled = false;
+    const sent = el.querySelector(".sent"), err = el.querySelector(".err");
+    sent.hidden = !!error; err.hidden = !error;
+    if (error) err.textContent = /signups not allowed|not found/i.test(error.message)
+      ? "That email hasn't been invited to Rose Manager." : error.message;
+    else sent.textContent = `Check ${email} for a sign-in link.`;
+  });
+}
+
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -41,7 +77,7 @@ export function pageUrl(file) {
 export async function sendSignInLink(email) {
   return supabase.auth.signInWithOtp({
     email,
-    options: { shouldCreateUser: false, emailRedirectTo: pageUrl("my-roses.html") },
+    options: { shouldCreateUser: false, emailRedirectTo: pageUrl(location.href) },  // back to this page
   });
 }
 
@@ -54,6 +90,7 @@ export function renderNav(active) {
       <div class="links">
         <a href="index.html" ${active === "find" ? 'aria-current="page"' : ""}>Find roses</a>
         <a href="my-roses.html" ${active === "mine" ? 'aria-current="page"' : ""}>My roses</a>
+        <a href="care.html" ${active === "care" ? 'aria-current="page"' : ""}>Care</a>
       </div>
       <div class="account" id="account"></div>
     </div>`;
