@@ -1,6 +1,6 @@
 # Data schema
 
-Rose Browser keeps three kinds of data:
+Rose Manager keeps three kinds of data:
 
 | Where | Who writes it | What |
 |---|---|---|
@@ -24,7 +24,7 @@ Rose (one per cultivar, built by matching)
 | `id` | short unique name; also the data file name |
 | `name`, `url` | display name and home page |
 | `platform` | `shopify` (supported), `squarespace`, `custom` |
-| `adapter` | vendor-specific parser in `rosebrowser/vendors.py` |
+| `adapter` | vendor-specific parser in `rosemanager/vendors.py` |
 | `currency` | `USD`, `CAD`, … |
 | `default_root` | root code when a product doesn't say (`OR`/`DH`/`MF`/`G`); omit for unknown |
 | `grafted_root` | code for "grafted"/"budded" without a named rootstock (usually `G`) |
@@ -59,7 +59,7 @@ Rose (one per cultivar, built by matching)
 
 ### Rose (`site/catalog.json` → `roses[]`)
 
-Built by `rosebrowser/build.py`. Listings are grouped when they share a **breeder code**, or else a
+Built by `rosemanager/build.py`. Listings are grouped when they share a **breeder code**, or else a
 **normalized name** (marks, accents, punctuation, "The …" and a trailing "Rose" ignored). Two listings
 with the same name but different registered codes are kept apart. `overrides.yaml` can force a merge
 (`same_rose`) or a split (`separate_rose`).

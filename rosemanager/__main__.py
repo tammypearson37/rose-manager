@@ -1,9 +1,9 @@
-"""Rose Browser command line.
+"""Rose Manager command line.
 
-  python -m rosebrowser refresh                 prices + stock for every vendor, plus details for new roses
-  python -m rosebrowser refresh --details all   also re-read every product page (slow; weekly)
-  python -m rosebrowser refresh --vendor heirloom
-  python -m rosebrowser build                   rebuild site/catalog.json from data/vendors/*.json
+  python -m rosemanager refresh                 prices + stock for every vendor, plus details for new roses
+  python -m rosemanager refresh --details all   also re-read every product page (slow; weekly)
+  python -m rosemanager refresh --vendor heirloom
+  python -m rosemanager build                   rebuild site/catalog.json from data/vendors/*.json
 """
 import argparse
 import os
@@ -15,7 +15,7 @@ from .vendors import ADAPTERS, refresh
 
 
 def main(argv=None):
-    ap = argparse.ArgumentParser(prog="rosebrowser")
+    ap = argparse.ArgumentParser(prog="rosemanager")
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("refresh", help="scrape vendors into data/vendors/")
     r.add_argument("--vendor", action="append", help="only this vendor id (repeatable)")

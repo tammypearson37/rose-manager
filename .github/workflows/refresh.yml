@@ -43,7 +43,7 @@ jobs:
           elif [ "$SCHEDULE" = "43 10 * * 0" ]; then DETAILS=all
           else DETAILS=new; fi
           echo "Reading product pages: $DETAILS"
-          python -m rosebrowser refresh --details "$DETAILS"
+          python -m rosemanager refresh --details "$DETAILS"
 
       - name: Commit changes
         run: |

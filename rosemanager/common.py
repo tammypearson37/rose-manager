@@ -16,7 +16,7 @@ CONFIG = os.path.join(ROOT, "config")
 DATA = os.path.join(ROOT, "data", "vendors")
 SITE = os.path.join(ROOT, "site")
 
-USER_AGENT = "Mozilla/5.0 (compatible; RoseBrowser/0.1; rose catalog search)"
+USER_AGENT = "Mozilla/5.0 (compatible; RoseManager/0.1; rose catalog search)"
 ROOT_CODES = ("OR", "DH", "MF", "G")
 
 

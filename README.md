@@ -1,7 +1,17 @@
-# Rose Browser
+# Rose Manager
 
-Search roses across several rose nurseries in one place: by name, breeder, hardiness zone, root type
-(own root or grafted) and stock, with each vendor's current price.
+A home for everything about growing roses: finding them, keeping track of the ones you have, and caring for them.
+
+## Features
+
+| | Status |
+|---|---|
+| **Find roses**: search several rose nurseries at once by name, breeder, hardiness zone, root type (own root or grafted) and stock, with each vendor's current price | working |
+| **My roses**: personal inventory of what you grow, where and since when | planned |
+| **Garden layout & design**: beds, placement and planning | planned |
+| **Care & maintenance**: routines and schedules (feeding, pruning, spraying, winter prep) | planned |
+
+## Find roses
 
 | Code | Root type |
 |---|---|
@@ -11,17 +21,17 @@ Search roses across several rose nurseries in one place: by name, breeder, hardi
 | **G** | grafted, rootstock not stated |
 | **?** | not stated |
 
-## Vendors
+### Vendors
 
 Listed in [`config/vendors.yaml`](config/vendors.yaml). Working now: Heirloom Roses, High Garden Roses,
 Edmunds' Roses, Lakeview Roses (prices in CAD) and David Austin Roses (US). All My Thyme,
 Jackson & Perkins and High Country Roses are listed but still need their own scrapers.
 
-## How it works
+### How it works
 
 ```
 config/vendors.yaml ─┐
-                     ├─ python -m rosebrowser refresh ─→ data/vendors/<id>.json ─┐
+                     ├─ python -m rosemanager refresh ─→ data/vendors/<id>.json ─┐
 vendor websites ─────┘                                                           ├─ build ─→ site/catalog.json ─→ site/index.html
 config/overrides.yaml ───────────────────────────────────────────────────────────┘
 ```
@@ -35,8 +45,8 @@ config/overrides.yaml ───────────────────�
 
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m rosebrowser refresh            # prices, stock, new roses
-.venv/bin/python -m rosebrowser refresh --details all --vendor heirloom   # slow: every product page
+.venv/bin/python -m rosemanager refresh            # prices, stock, new roses
+.venv/bin/python -m rosemanager refresh --details all --vendor heirloom   # slow: every product page
 python3 -m http.server 8737 --directory site       # then open http://localhost:8737
 ```
 
@@ -56,9 +66,9 @@ Edit [`config/overrides.yaml`](config/overrides.yaml):
 
 1. Add it to `config/vendors.yaml`.
 2. If it runs on Shopify (`<site>/products.json` returns JSON), add a small adapter class in
-   [`rosebrowser/vendors.py`](rosebrowser/vendors.py) for how it names products and where it puts
+   [`rosemanager/vendors.py`](rosemanager/vendors.py) for how it names products and where it puts
    zone, breeder and root info.
-3. Run `python -m rosebrowser refresh --vendor <id>` and check the site.
+3. Run `python -m rosemanager refresh --vendor <id>` and check the site.
 
 ## Publishing on GitHub Pages
 

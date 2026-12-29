@@ -4,7 +4,7 @@
 #   name          display name
 #   url           site home page
 #   platform      shopify (supported) | squarespace | custom (not yet supported)
-#   adapter       which vendor-specific parser to use (see rosebrowser/vendors.py)
+#   adapter       which vendor-specific parser to use (see rosemanager/vendors.py)
 #   currency      currency the site prices in
 #   default_root  OR (own root) | DH (Dr. Huey) | MF (multiflora) | G (grafted, rootstock not stated)
 #                 used when a product doesn't say; leave out for unknown ("?")
