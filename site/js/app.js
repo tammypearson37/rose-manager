@@ -2,8 +2,10 @@
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/+esm";
 import { SUPABASE_URL, SUPABASE_KEY } from "./config.js";
 
+// "implicit" lets a sign-in link work in whichever browser opens it. ("pkce" only works in the
+// browser that asked for the link, which breaks when the email app opens a different one.)
 export const supabase = createClient(SUPABASE_URL, SUPABASE_KEY, {
-  auth: { flowType: "pkce", persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
+  auth: { flowType: "implicit", persistSession: true, autoRefreshToken: true, detectSessionInUrl: true },
 });
 
 export const ROOTS = [
