@@ -74,7 +74,9 @@ breeder_code_names:
   morey: Morey
 
 # Force two vendor products to count as the same rose: [vendor:handle, vendor:handle, ...]
-same_rose: []
+same_rose:
+  # Heirloom lists KORaruli (2009), Lakeview KORvestavi (1996); same rose per Tammy
+  - [heirloom:eleganza-sunny-sky, lakeview:eleganza-sunny-sky]
 
 # Force a product to be its own rose even if its name or code matches another.
 separate_rose: []
