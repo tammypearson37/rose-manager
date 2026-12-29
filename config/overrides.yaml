@@ -77,6 +77,7 @@ breeder_code_names:
 same_rose:
   # Heirloom lists KORaruli (2009), Lakeview KORvestavi (1996); same rose per Tammy
   - [heirloom:eleganza-sunny-sky, lakeview:eleganza-sunny-sky]
+  - [heirloom:olivia-rose-austin, lakeview:olivia-rose]   # Lakeview lists no code
 
 # Force a product to be its own rose even if its name or code matches another.
 separate_rose: []
