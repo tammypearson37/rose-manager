@@ -44,6 +44,18 @@ def build(vendors_cfg, overrides, log=print):
                 continue
             items[f"{v['id']}:{l['handle']}"] = dict(l, vendor=v["id"])
 
+    # --- names that are really codes ("AUSbite", "AUSimmon English Wedding"): take the
+    # code from the name, and use the common name from overrides when we know it
+    code_names = {k.upper(): v for k, v in (overrides.get("code_names") or {}).items()}
+    for it in items.values():
+        m = re.match(r"([A-Z]{3}[a-z]{2,})\b", it.get("name") or "")
+        if not m or m.group(1)[:3].upper() not in breeders.prefixes:
+            continue
+        it["breeder_code"] = it.get("breeder_code") or m.group(1)
+        common = code_names.get(m.group(1).upper())
+        if common:
+            it["name"] = common
+
     # --- code cleanup: some "codes" are really breeder names
     for it in items.values():
         code = (it.get("breeder_code") or "").strip()

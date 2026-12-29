@@ -83,3 +83,35 @@ separate_rose: []
 
 # Fix a product's root type: "vendor:handle": OR | DH | MF | G
 root: {}
+
+# Common names for roses a vendor lists only by breeder code (High Garden sells
+# David Austin roses as "AUSbite" etc.). A listing whose name is just the code gets this name.
+# Source: the vendor's own photo names, checked against David Austin's listings.
+code_names:
+  AUSbite: Spirit of Freedom
+  AUSblush: Heritage
+  AUScot: Abraham Darby
+  AUSgold: Golden Celebration
+  AUSgrab: The Alnwick Rose
+  AUSham: Geoff Hamilton
+  AUShunter: Jubilee Celebration
+  AUSimmon: Miranda
+  AUSjameson: Juliet
+  AUSjo: Jude the Obscure
+  AUSkeppy: Grace
+  AUSlight: Claire Rose
+  AUSmum: Pat Austin
+  AUSpaddle: Royal Jubilee
+  AUSpeet: Charles Darwin
+  AUSreef: Sharifa Asma
+  AUSromeo: William Shakespeare 2000
+  AUSsaucer: Evelyn
+  AUStango: Summer Song
+  AUStew: Rosalind
+  AUStiger: Queen of Sweden
+  AUStijus: The Ingenious Mr. Fairchild
+  AUSvelvet: The Prince
+  AUSverse: Falstaff
+  AUSwill: William Morris
+  AUSwinter: Crown Princess Margareta
+  AUSwonder: Ambridge Rose
