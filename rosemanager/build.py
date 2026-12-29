@@ -123,7 +123,8 @@ def build(vendors_cfg, overrides, log=print):
         code = next((it["breeder_code"] for it in members if it["_code"]), "")
         mins = [it["zone_min"] for it in members if it.get("zone_min") is not None]
         maxs = [it["zone_max"] for it in members if it.get("zone_max") is not None]
-        name = first("name")
+        # a listing that gives the registered code usually spells the name properly too
+        name = next((it["name"] for it in members if it["_code"] and it.get("name")), "") or first("name")
         ckey = next((it["_code"] for it in members if it["_code"]), "")
         roses.append({
             # stable across refreshes: registered code if any, else normalized name
