@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rose Browser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf7f4; --surface: #fff; --ink: #2b1d20; --muted: #7a6a6d; --faint: #a89a9c;
+    --line: #eadfdb; --rose: #8c2f45; --rose-soft: #f6e7ea; --leaf: #4f6b4a; --leaf-soft: #e9efe6;
+    --radius: 14px;
+    --or: #4f6b4a; --dh: #8a5a1f; --mf: #2f5f86; --g: #6b5a8c; --unk: #a89a9c;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 14.5px/1.5 Inter, system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; }
+  button, input, select { font: inherit; color: inherit; }
+
+  header { padding: 40px 28px 24px; max-width: 1360px; margin: 0 auto; display: flex;
+    align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+  .eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--rose);
+    font-weight: 600; margin: 0 0 6px; }
+  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(36px, 5vw, 52px);
+    line-height: 1; margin: 0; }
+  .stats { color: var(--muted); font-size: 13px; text-align: right; }
+  .stats b { color: var(--ink); font-weight: 600; }
+
+  .layout { max-width: 1360px; margin: 0 auto; padding: 0 28px 64px; display: grid;
+    grid-template-columns: 270px 1fr; gap: 28px; align-items: start; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; padding: 0 16px 48px; } header { padding: 28px 16px 18px; } }
+
+  /* ---------- filters */
+  aside { position: sticky; top: 16px; background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; gap: 18px; }
+  @media (max-width: 860px) { aside { position: static; } }
+  .field > label, .field > .label { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+    color: var(--muted); font-weight: 600; margin-bottom: 6px; }
+  .input, select { width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+    padding: 9px 12px; outline: none; transition: border-color .15s, box-shadow .15s; }
+  select { appearance: none; -webkit-appearance: none; padding-right: 32px; cursor: pointer;
+    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+    background-position: calc(100% - 17px) 55%, calc(100% - 12px) 55%; background-size: 5px 5px; background-repeat: no-repeat; }
+  .input:focus, select:focus { border-color: var(--rose); box-shadow: 0 0 0 3px var(--rose-soft); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 5px 11px;
+    cursor: pointer; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; user-select: none;
+    transition: background .15s, border-color .15s; }
+  .chip:hover { border-color: #d9c6c1; }
+  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  .chip[aria-pressed="true"] .root { box-shadow: 0 0 0 1.5px #fff; }
+  .toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; }
+  .toggle input { accent-color: var(--rose); width: 16px; height: 16px; margin: 0; }
+  .reset { background: none; border: 0; color: var(--rose); cursor: pointer; padding: 0; font-weight: 500; text-align: left; }
+  .legend { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; border-top: 1px solid var(--line); padding-top: 14px; }
+  .legend div { display: flex; gap: 8px; align-items: center; }
+
+  .root { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 20px;
+    padding: 0 5px; border-radius: 5px; font-size: 11px; font-weight: 600; letter-spacing: .03em; color: #fff; }
+  .root.OR { background: var(--or); } .root.DH { background: var(--dh); } .root.MF { background: var(--mf); }
+  .root.G { background: var(--g); } .root.unk { background: var(--unk); }
+
+  /* ---------- results */
+  .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .bar h2 { font-size: 15px; font-weight: 600; margin: 0; color: var(--muted); letter-spacing: .01em; }
+  .bar .sort { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
+  .bar .sort select { width: auto; background-color: var(--surface); }
+  .list { display: grid; gap: 14px; }
+
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    display: grid; grid-template-columns: 148px 1fr; overflow: hidden; }
+  @media (max-width: 560px) { .card { grid-template-columns: 96px 1fr; } }
+  .thumb { background: var(--rose-soft); min-height: 148px; }
+  .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .main { padding: 14px 18px 12px; min-width: 0; }
+  .head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+  .name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 23px; font-weight: 600; line-height: 1.15; margin: 0; }
+  .price { text-align: right; white-space: nowrap; }
+  .price b { font-size: 17px; font-weight: 600; }
+  .price small { display: block; color: var(--muted); font-size: 12px; }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
+  .sub .breeder { color: var(--ink); font-weight: 500; }
+  .sub .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--leaf); font-size: 12px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+  .tag { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; font-size: 12px; color: var(--muted); }
+  .tag.zone { background: var(--leaf-soft); border-color: transparent; color: var(--leaf); font-weight: 500; }
+
+  table.offers { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
+  .offers td { padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: middle; }
+  .offers td:first-child { padding-left: 0; }
+  .offers td:last-child { padding-right: 0; text-align: right; }
+  .offers tr { cursor: pointer; }
+  .offers tr:hover td { background: var(--bg); }
+  .offers a { text-decoration: none; font-weight: 500; }
+  .offers a:hover { color: var(--rose); text-decoration: underline; }
+  .offers .vz { color: var(--muted); white-space: nowrap; }
+  .offers .p { font-weight: 600; white-space: nowrap; }
+  .offers .was { color: var(--faint); text-decoration: line-through; font-weight: 400; margin-right: 4px; }
+  .offers .out td { color: var(--faint); }
+  .offers .out .p { font-weight: 400; }
+  .stock { font-size: 12px; white-space: nowrap; }
+  .stock.in { color: var(--leaf); } .stock.no { color: var(--faint); }
+  .more-offers { margin-top: 6px; background: none; border: 0; color: var(--rose); cursor: pointer; padding: 0; font-size: 13px; }
+  @media (max-width: 560px) { .offers .vz, .offers .hide-sm { display: none; } }
+
+  .empty { text-align: center; padding: 64px 20px; color: var(--muted); background: var(--surface);
+    border: 1px dashed var(--line); border-radius: var(--radius); }
+  .empty h3 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ink); font-size: 26px; margin: 0 0 4px; }
+  #sentinel { height: 1px; }
+  footer { max-width: 1360px; margin: 0 auto; padding: 0 28px 40px; color: var(--muted); font-size: 12.5px; }
+  footer a { color: var(--rose); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <p class="eyebrow">Rose vendor search</p>
+    <h1>Rose Browser</h1>
+  </div>
+  <div class="stats" id="stats">Loading catalog…</div>
+</header>
+
+<div class="layout">
+  <aside aria-label="Filters">
+    <div class="field">
+      <label for="q">Search</label>
+      <input class="input" id="q" type="search" placeholder="Rose name or breeder code" autocomplete="off">
+    </div>
+    <div class="field">
+      <label for="breeder">Breeder</label>
+      <select id="breeder"></select>
+    </div>
+    <div class="field">
+      <label for="zone">Grows in zone</label>
+      <select id="zone"></select>
+    </div>
+    <div class="field">
+      <span class="label">Root type</span>
+      <div class="chips" id="roots"></div>
+    </div>
+    <div class="field">
+      <label for="vendor">Vendor</label>
+      <select id="vendor"></select>
+    </div>
+    <label class="toggle"><input type="checkbox" id="instock"> In stock only</label>
+    <button class="reset" id="reset" type="button">Clear all filters</button>
+    <div class="legend" id="legend"></div>
+  </aside>
+
+  <section aria-live="polite">
+    <div class="bar">
+      <h2 id="count"></h2>
+      <label class="sort">Sort
+        <select id="sort">
+          <option value="name">Name</option>
+          <option value="price">Lowest price</option>
+          <option value="vendors">Most vendors</option>
+          <option value="year">Newest</option>
+        </select>
+      </label>
+    </div>
+    <div class="list" id="list"></div>
+    <div id="sentinel"></div>
+  </section>
+</div>
+<footer id="footer"></footer>
+
+<script>
+(async function () {
+  const ROOTS = [
+    ["OR", "Own root"], ["DH", "Grafted on Dr. Huey"], ["MF", "Grafted on multiflora"],
+    ["G", "Grafted, rootstock not stated"], ["?", "Root type not stated"],
+  ];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const fold = s => String(s || "").normalize("NFKD").replace(/[̀-ͯ®™©]/g, "").toLowerCase();
+  const rootBadge = r => `<span class="root ${r === "?" ? "unk" : r}" title="${esc((ROOTS.find(x => x[0] === r) || [, ""])[1])}">${esc(r)}</span>`;
+  const money = (n, cur) => n == null ? "" :
+    (cur === "USD" ? "$" : cur === "CAD" ? "CA$" : cur + " ") + n.toFixed(2).replace(/\.00$/, "");
+  const zoneText = (a, b) => a == null ? "" : b == null ? `Zone ${a}+` : a === b ? `Zone ${a}` : `Zones ${a}–${b}`;
+
+  let catalog;
+  try {
+    catalog = await (await fetch("catalog.json", { cache: "no-cache" })).json();
+  } catch (e) {
+    $("stats").textContent = "";
+    $("list").innerHTML = `<div class="empty"><h3>Couldn't load the catalog</h3><p>Open this page through a web server (see the README), not straight from the file.</p></div>`;
+    return;
+  }
+  const { roses, vendors } = catalog;
+  const vendorName = id => vendors[id]?.name || id;
+
+  // flatten offers once
+  for (const r of roses) {
+    r._q = fold(r.name + " " + (r.code || "") + " " + r.listings.map(l => l.title).join(" "));
+    r._offers = r.listings.flatMap(l => l.offers.map(o => ({ ...o, l, vendor: l.vendor, currency: vendors[l.vendor]?.currency || "USD" })));
+    r._year = parseInt(r.year) || 0;
+  }
+
+  // ---- controls
+  const breederCounts = {};
+  for (const r of roses) breederCounts[r.breeder] = (breederCounts[r.breeder] || 0) + 1;
+  const UNKNOWN = "Unrecognized code: ", NONE = "No breeder listed";
+  const bnames = Object.keys(breederCounts);
+  const named = bnames.filter(b => !b.startsWith(UNKNOWN) && b !== NONE).sort((a, b) => a.localeCompare(b));
+  const codes = bnames.filter(b => b.startsWith(UNKNOWN)).sort();
+  const bopt = (v, label) => `<option value="${esc(v)}">${esc(label)} (${breederCounts[v]})</option>`;
+  $("breeder").innerHTML = `<option value="">All breeders</option>` +
+    `<optgroup label="Breeders">${named.map(b => bopt(b, b)).join("")}</optgroup>` +
+    (codes.length ? `<optgroup label="Unrecognized breeder codes">${codes.map(b => bopt(b, b.slice(UNKNOWN.length) + "…")).join("")}</optgroup>` : "") +
+    (breederCounts[NONE] ? `<optgroup label="Other">${bopt(NONE, NONE)}</optgroup>` : "");
+  $("zone").innerHTML = `<option value="">Any zone</option>` +
+    Array.from({ length: 11 }, (_, i) => i + 2).map(z => `<option value="${z}">Zone ${z}</option>`).join("");
+  $("vendor").innerHTML = `<option value="">All vendors</option>` +
+    Object.entries(vendors).map(([id, v]) => `<option value="${esc(id)}">${esc(v.name)}</option>`).join("");
+  $("roots").innerHTML = ROOTS.map(([c, label]) =>
+    `<button type="button" class="chip" data-root="${esc(c)}" aria-pressed="false" title="${esc(label)}">${rootBadge(c)}</button>`).join("");
+  $("legend").innerHTML = ROOTS.map(([c, label]) => `<div>${rootBadge(c)} ${esc(label)}</div>`).join("");
+
+  const state = { q: "", breeder: "", zone: "", roots: new Set(), vendor: "", instock: false, sort: "name" };
+
+  function readHash() {
+    const p = new URLSearchParams(location.hash.slice(1));
+    state.q = p.get("q") || ""; state.breeder = p.get("breeder") || ""; state.zone = p.get("zone") || "";
+    state.vendor = p.get("vendor") || ""; state.instock = p.get("instock") === "1"; state.sort = p.get("sort") || "name";
+    state.roots = new Set((p.get("root") || "").split(",").filter(Boolean));
+    $("q").value = state.q; $("breeder").value = breederCounts[state.breeder] ? state.breeder : "";
+    $("zone").value = state.zone; $("vendor").value = vendors[state.vendor] ? state.vendor : "";
+    $("instock").checked = state.instock; $("sort").value = state.sort;
+    document.querySelectorAll("[data-root]").forEach(b => b.setAttribute("aria-pressed", state.roots.has(b.dataset.root)));
+  }
+  function writeHash() {
+    const p = new URLSearchParams();
+    if (state.q) p.set("q", state.q); if (state.breeder) p.set("breeder", state.breeder);
+    if (state.zone) p.set("zone", state.zone); if (state.roots.size) p.set("root", [...state.roots].join(","));
+    if (state.vendor) p.set("vendor", state.vendor); if (state.instock) p.set("instock", "1");
+    if (state.sort !== "name") p.set("sort", state.sort);
+    const h = p.toString();
+    history.replaceState(null, "", h ? "#" + h : location.pathname + location.search);
+  }
+
+  // ---- filtering
+  const inZone = (l, z) => l.zone_min != null && l.zone_min <= z && (l.zone_max == null || z <= l.zone_max);
+  function offerOk(o) {
+    if (state.vendor && o.vendor !== state.vendor) return false;
+    if (state.roots.size && !state.roots.has(o.root)) return false;
+    if (state.instock && !o.in_stock) return false;
+    if (state.zone && !inZone(o.l, +state.zone)) return false;
+    return true;
+  }
+  const offerFilter = () => state.vendor || state.roots.size || state.instock || state.zone;
+
+  function lowest(offers) {
+    const pick = cur => offers.filter(o => o.in_stock && o.price != null && o.currency === cur)
+      .sort((a, b) => a.price - b.price)[0];
+    return pick("USD") || pick("CAD") || null;
+  }
+
+  function filtered() {
+    const q = fold(state.q.trim());
+    const out = [];
+    for (const r of roses) {
+      if (state.breeder && r.breeder !== state.breeder) continue;
+      if (q && !r._q.includes(q)) continue;
+      const offers = offerFilter() ? r._offers.filter(offerOk) : r._offers;
+      if (!offers.length) continue;
+      out.push({ r, offers, low: lowest(offers) });
+    }
+    const by = {
+      name: (a, b) => a.r.name.localeCompare(b.r.name),
+      price: (a, b) => (a.low ? (a.low.currency === "USD" ? a.low.price : a.low.price * 0.73) : 1e9) -
+                       (b.low ? (b.low.currency === "USD" ? b.low.price : b.low.price * 0.73) : 1e9),
+      vendors: (a, b) => new Set(b.offers.map(o => o.vendor)).size - new Set(a.offers.map(o => o.vendor)).size || a.r.name.localeCompare(b.r.name),
+      year: (a, b) => b.r._year - a.r._year || a.r.name.localeCompare(b.r.name),
+    }[state.sort] || ((a, b) => 0);
+    return out.sort(by);
+  }
+
+  // ---- rendering
+  const PAGE = 40, MAX_ROWS = 6;
+  let results = [], shown = 0;
+
+  function card({ r, offers, low }) {
+    const rows = offers.slice().sort((a, b) => (b.in_stock - a.in_stock) || vendorName(a.vendor).localeCompare(vendorName(b.vendor)) || ((a.price ?? 0) - (b.price ?? 0)));
+    const tr = (o, hidden) => {
+      const lz = zoneText(o.l.zone_min, o.l.zone_max);
+      return `<tr class="${o.in_stock ? "" : "out"}" ${hidden ? "hidden" : ""} data-href="${esc(o.l.url)}">
+        <td><a href="${esc(o.l.url)}" target="_blank" rel="noopener">${esc(vendorName(o.vendor))}</a></td>
+        <td class="hide-sm">${esc(o.size || "—")}</td>
+        <td>${rootBadge(o.root)}</td>
+        <td class="vz" title="${esc(o.l.zone_text)}">${esc(lz)}</td>
+        <td class="p">${o.compare_at ? `<span class="was">${money(o.compare_at, o.currency)}</span>` : ""}${money(o.price, o.currency)}</td>
+        <td><span class="stock ${o.in_stock ? "in" : "no"}">${o.in_stock ? "In stock" : "Sold out"}</span></td>
+      </tr>`;
+    };
+    const sub = [
+      `<span class="breeder">${esc(r.breeder)}</span>`,
+      r.code ? `<span class="code">${esc(r.code)}</span>` : "",
+    ].filter(Boolean).join(" · ");
+    const tags = [
+      zoneText(r.zone_min, r.zone_max) ? `<span class="tag zone">${esc(zoneText(r.zone_min, r.zone_max))}</span>` : "",
+      ...[r.class, r.color, r.year].filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`),
+    ].join("");
+    const nv = new Set(offers.map(o => o.vendor)).size;
+    return `<article class="card">
+      <div class="thumb">${r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>
+      <div class="main">
+        <div class="head">
+          <div><h3 class="name">${esc(r.name)}</h3><div class="sub">${sub}</div></div>
+          <div class="price">${low ? `<small>from</small><b>${money(low.price, low.currency)}</b>` : `<small>Sold out</small>`}
+            <small>${nv} vendor${nv === 1 ? "" : "s"}</small></div>
+        </div>
+        <div class="tags">${tags}</div>
+        <table class="offers"><tbody>${rows.map((o, i) => tr(o, i >= MAX_ROWS)).join("")}</tbody></table>
+        ${rows.length > MAX_ROWS ? `<button class="more-offers" type="button">Show ${rows.length - MAX_ROWS} more</button>` : ""}
+      </div>
+    </article>`;
+  }
+
+  function renderMore() {
+    if (shown >= results.length) return;
+    const html = results.slice(shown, shown + PAGE).map(card).join("");
+    $("list").insertAdjacentHTML("beforeend", html);
+    shown += PAGE;
+  }
+
+  function render() {
+    results = filtered(); shown = 0;
+    $("count").textContent = `${results.length.toLocaleString()} rose${results.length === 1 ? "" : "s"}`;
+    $("list").innerHTML = results.length ? "" :
+      `<div class="empty"><h3>No roses match</h3><p>Try removing a filter.</p></div>`;
+    renderMore();
+  }
+
+  new IntersectionObserver(es => { if (es[0].isIntersecting) renderMore(); }, { rootMargin: "800px" }).observe($("sentinel"));
+
+  $("list").addEventListener("click", e => {
+    const more = e.target.closest(".more-offers");
+    if (more) {
+      more.previousElementSibling.querySelectorAll("tr[hidden]").forEach(t => t.hidden = false);
+      more.remove(); return;
+    }
+    const row = e.target.closest("tr[data-href]");
+    if (row && !e.target.closest("a")) window.open(row.dataset.href, "_blank", "noopener");
+  });
+
+  let t;
+  $("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { state.q = $("q").value; writeHash(); render(); }, 150); });
+  for (const id of ["breeder", "zone", "vendor", "sort"]) $(id).addEventListener("change", () => { state[id] = $(id).value; writeHash(); render(); });
+  $("instock").addEventListener("change", () => { state.instock = $("instock").checked; writeHash(); render(); });
+  $("roots").addEventListener("click", e => {
+    const b = e.target.closest("[data-root]"); if (!b) return;
+    const c = b.dataset.root;
+    state.roots.has(c) ? state.roots.delete(c) : state.roots.add(c);
+    b.setAttribute("aria-pressed", state.roots.has(c)); writeHash(); render();
+  });
+  $("reset").addEventListener("click", () => { history.replaceState(null, "", location.pathname + location.search); readHash(); render(); });
+  window.addEventListener("hashchange", () => { readHash(); render(); });
+
+  // ---- header + footer
+  const checked = Object.values(vendors).map(v => v.prices_checked_at).filter(Boolean).sort()[0];
+  const when = checked ? new Date(checked).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : "";
+  $("stats").innerHTML = `<b>${roses.length.toLocaleString()}</b> roses · <b>${Object.keys(vendors).length}</b> vendors<br>` +
+    (when ? `Prices and stock as of ${esc(when)}` : "");
+  $("footer").innerHTML = `Vendors: ${Object.entries(vendors).map(([id, v]) => `<a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.name)}</a>`).join(", ")}. ` +
+    `Prices are in each vendor's own currency. Root types come from the product page where stated, otherwise the vendor's general policy.`;
+
+  readHash();
+  render();
+})();
+</script>
+</body>
+</html>

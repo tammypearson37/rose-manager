@@ -1,0 +1,6126 @@
+{
+ "vendor": "davidaustin",
+ "name": "David Austin Roses (US)",
+ "url": "https://davidaustinroses.com",
+ "currency": "USD",
+ "prices_checked_at": "2026-12-29T15:03:08+00:00",
+ "details_checked_at": null,
+ "listings": [
+  {
+   "handle": "a-shropshire-lad-climbing-rose",
+   "product_id": 4363807129679,
+   "url": "https://davidaustinroses.com/products/a-shropshire-lad-climbing-rose",
+   "title": "A Shropshire Lad",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/df83d002c04004a2449157bc7a35824d_4ee11c44-dcc5-4904-b50c-ef962c24281e.jpg?v=1595521000",
+   "name": "A Shropshire Lad",
+   "class": "English Climbing Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984807370831,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "abraham-darby",
+   "product_id": 4363803787343,
+   "url": "https://davidaustinroses.com/products/abraham-darby",
+   "title": "Abraham Darby®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ce82163407501d33bdb51c5380de51eb_ea1538f5-2c64-44d7-8798-55ca3aaf1b0a.jpg?v=1595520741",
+   "name": "Abraham Darby®",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984916717647,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "alba-maxima",
+   "product_id": 4363804344399,
+   "url": "https://davidaustinroses.com/products/alba-maxima",
+   "title": "Alba Maxima",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ff0c0c721464cb7161e76cead9ae3253_586d29c4-8460-498b-b61d-a30521c7ff3e.jpg?v=1595520763",
+   "name": "Alba Maxima",
+   "class": "Old Rose",
+   "color": "Creamy white",
+   "fragrance": "Strong¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984916848719,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1500"
+  },
+  {
+   "handle": "aloha",
+   "product_id": 4363805294671,
+   "url": "https://davidaustinroses.com/products/aloha",
+   "title": "Aloha",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/e71cad11259a7c387ff7317a1089f2ce_69ed2473-4b6c-4d85-af42-e04845802161.jpg?v=1595520847",
+   "name": "Aloha",
+   "class": "Climbing Rose",
+   "color": "Rose pink",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "Boerner",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984917110863,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1949"
+  },
+  {
+   "handle": "altissimo",
+   "product_id": 4363805589583,
+   "url": "https://davidaustinroses.com/products/altissimo",
+   "title": "Altissimo",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1df013a0c68e45cd8e2e547defce1043_6d3b8c1a-43f8-421d-9750-748ebba90a67.jpg?v=1595520866",
+   "name": "Altissimo",
+   "class": "Climbing Rose",
+   "color": "Blood-red",
+   "fragrance": "Light¬",
+   "breeder_listed": "Delbard",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984917241935,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1966"
+  },
+  {
+   "handle": "ambridge-rose-shrub-rose",
+   "product_id": 4713631776847,
+   "url": "https://davidaustinroses.com/products/ambridge-rose-shrub-rose",
+   "title": "Ambridge Rose®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/39a8d86b597d72bb41a9038e38a0f2a0.jpg?v=1595520879",
+   "name": "Ambridge Rose®",
+   "class": "English Shrub Rose",
+   "color": "Soft apricot pink",
+   "fragrance": "Strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984917471311,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1986",
+   "breeder_code": "AUSwonder"
+  },
+  {
+   "handle": "anne-boleyn",
+   "product_id": 4363806605391,
+   "url": "https://davidaustinroses.com/products/anne-boleyn",
+   "title": "Anne Boleyn",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/7d36e3a8ef7f3f750d4ab469bf3b1a1b.jpg?v=1595520974",
+   "name": "Anne Boleyn",
+   "class": "English Shrub Rose",
+   "color": "Mid pink",
+   "fragrance": "Light-medium¬",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984917864527,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1999",
+   "breeder_code": "AUSecret"
+  },
+  {
+   "handle": "barbara-austin-shrub-rose",
+   "product_id": 4363807948879,
+   "url": "https://davidaustinroses.com/products/barbara-austin-shrub-rose",
+   "title": "Barbara Austin",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3d41afd081e7a509d7b43092807d97cf.jpg?v=1595521024",
+   "name": "Barbara Austin",
+   "class": "English Shrub Rose",
+   "color": "Blush Pink",
+   "fragrance": "Strong¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984926613583,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1997",
+   "breeder_code": "AUStop"
+  },
+  {
+   "handle": "bathsheba-climbing-rose",
+   "product_id": 4453047763023,
+   "url": "https://davidaustinroses.com/products/bathsheba-climbing-rose",
+   "title": "Bathsheba®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/f3c6786eb1562b4aad6554b1c61c79e2.jpg?v=1690204963",
+   "name": "Bathsheba®",
+   "class": "English Climbing Rose",
+   "color": "Apricot",
+   "fragrance": "Medium-strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984926810191,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302394548303,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2016",
+   "breeder_code": "AUSchimbley"
+  },
+  {
+   "handle": "benjamin-britten",
+   "product_id": 4363809259599,
+   "url": "https://davidaustinroses.com/products/benjamin-britten",
+   "title": "Benjamin Britten®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/e3ce5bfc923712cc3fa0f4c423e49f1f_9d85aab2-745d-4b96-9448-10ee85a83937.jpg?v=1595521072",
+   "name": "Benjamin Britten®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984927268943,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302687264847,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "bishop-s-castle",
+   "product_id": 4470930079823,
+   "url": "https://davidaustinroses.com/products/bishop-s-castle",
+   "title": "Bishop's Castle",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/8aa2f7d0a790ed6437d60206775f9201_99d83270-3c9b-4283-8bea-86b635bd2613.jpg?v=1595525831",
+   "name": "Bishop's Castle",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium-strong¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984927400015,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1990",
+   "breeder_code": "AUSBECKS"
+  },
+  {
+   "handle": "bonica",
+   "product_id": 4453048057935,
+   "url": "https://davidaustinroses.com/products/bonica",
+   "title": "Bonica®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/bfcb80bd5a056f94182165a595ef8b73_a534cda7-5a89-421b-9f6d-d8dd4b1788ae.jpg?v=1595521127",
+   "name": "Bonica®",
+   "class": "Shrub Rose",
+   "color": "Mid pink",
+   "fragrance": "Light¬",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984927662159,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1981",
+   "breeder_code": "MEIdomonac"
+  },
+  {
+   "handle": "boscobel",
+   "product_id": 4363810111567,
+   "url": "https://davidaustinroses.com/products/boscobel",
+   "title": "Boscobel®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/445344a22be01a78eed20624cb8b6b03_f4ddb9b2-0f1d-4e68-a14d-a4a13e6387e2.jpg?v=1595521190",
+   "name": "Boscobel®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984935493711,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302687756367,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "bring-me-sunshine",
+   "product_id": 7099584348239,
+   "url": "https://davidaustinroses.com/products/bring-me-sunshine",
+   "title": "Bring Me Sunshine®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/Bring_Me_Sunshine_25_0619_296.jpg?v=1787916052",
+   "name": "Bring Me Sunshine®",
+   "class": "English Shrub Rose",
+   "color": "Orange-yellow",
+   "fragrance": "Medium-strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984935526479,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302688706639,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2022",
+   "breeder_code": "AUSernie"
+  },
+  {
+   "handle": "brother-cadfael",
+   "product_id": 4363810701391,
+   "url": "https://davidaustinroses.com/products/brother-cadfael",
+   "title": "Brother Cadfael®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/095ba454957ccc5ce24ce17e9f65f992_a04faeb6-e85f-4c9c-9ab0-95a6352e18ff.jpg?v=1595521216",
+   "name": "Brother Cadfael®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984935755855,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302689656911,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "buttercup",
+   "product_id": 4363811029071,
+   "url": "https://davidaustinroses.com/products/buttercup",
+   "title": "Buttercup",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/cd398e7acea76a275efb0c42145732d3.jpg?v=1595521427",
+   "name": "Buttercup",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Medium¬Musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984936017999,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1998",
+   "breeder_code": "AUSband"
+  },
+  {
+   "handle": "camaieux",
+   "product_id": 4363811422287,
+   "url": "https://davidaustinroses.com/products/camaieux",
+   "title": "Camaieux",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/08f1ea9426290f91dfedc214284e5e49_117ca6a9-1fe7-4ca6-8508-a802009d43ea.jpg?v=1595521446",
+   "name": "Camaieux",
+   "class": "Old Rose",
+   "color": "Crimson striped",
+   "fragrance": "Medium-strong¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984936312911,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1830"
+  },
+  {
+   "handle": "carding-mill-patio-tree-rose",
+   "product_id": 15656620163151,
+   "url": "https://davidaustinroses.com/products/carding-mill-patio-tree-rose",
+   "title": "Carding Mill®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/881d14c38f55d8bd25f07faf8593a031_98bdd2bb-421d-462c-9b63-d8de42a1ab50.jpg?v=1600854495",
+   "name": "Carding Mill®",
+   "class": "",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68576058933327,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "carding-mill-tree-rose",
+   "product_id": 4739731980367,
+   "url": "https://davidaustinroses.com/products/carding-mill-tree-rose",
+   "title": "Carding Mill®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/881d14c38f55d8bd25f07faf8593a031_98bdd2bb-421d-462c-9b63-d8de42a1ab50.jpg?v=1600854495",
+   "name": "Carding Mill®",
+   "class": "",
+   "color": "Apricot-orange",
+   "fragrance": "Medium¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984936673359,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2004",
+   "breeder_code": "AUSwest"
+  },
+  {
+   "handle": "carding-mill",
+   "product_id": 4470889807951,
+   "url": "https://davidaustinroses.com/products/carding-mill",
+   "title": "Carding Mill®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/881d14c38f55d8bd25f07faf8593a031_670fc67f-0cbd-433a-abc3-57b41d1b1d57.jpg?v=1595521473",
+   "name": "Carding Mill®",
+   "class": "English Shrub Rose",
+   "color": "Apricot-orange",
+   "fragrance": "Medium¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984936968271,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302690345039,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2004",
+   "breeder_code": "AUSwest"
+  },
+  {
+   "handle": "charles-darwin",
+   "product_id": 4363811848271,
+   "url": "https://davidaustinroses.com/products/charles-darwin",
+   "title": "Charles Darwin",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/cc179ff26f7a51975110e2d92cf64d52_767d4759-e2b5-4129-a6ea-f2393181a048.jpg?v=1595521540",
+   "name": "Charles Darwin",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Strong¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984937132111,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302691426383,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2003",
+   "breeder_code": "AUSpeet"
+  },
+  {
+   "handle": "charles-rennie-mackintosh",
+   "product_id": 4363812208719,
+   "url": "https://davidaustinroses.com/products/charles-rennie-mackintosh",
+   "title": "Charles Rennie Mackintosh",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/53e269994f8f0a89f17ec08d70b2e70d_fc35349b-a91d-4568-b198-732c17935305.jpg?v=1595521564",
+   "name": "Charles Rennie Mackintosh",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984937492559,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "charlotte",
+   "product_id": 4376482840655,
+   "url": "https://davidaustinroses.com/products/charlotte",
+   "title": "Charlotte",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4eed09f915118f774586f689dfd4d73a_28ce1d35-cede-4c65-a27c-2ecf1124c65b.jpg?v=1595521590",
+   "name": "Charlotte",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984949616719,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 46302692048975,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "charlotte-tree-rose",
+   "product_id": 4363812601935,
+   "url": "https://davidaustinroses.com/products/charlotte-tree-rose",
+   "title": "Charlotte",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/bddd67be369cd1f376247b94c751764f_df59a574-07ea-4775-a440-fe1306f6c284.jpg?v=1595521608",
+   "name": "Charlotte",
+   "class": "",
+   "color": "Soft yellow",
+   "fragrance": "Light-medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984949321807,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "form": "Standard tree",
+   "year": "1993",
+   "breeder_code": "AUSpoly"
+  },
+  {
+   "handle": "chianti",
+   "product_id": 4363812929615,
+   "url": "https://davidaustinroses.com/products/chianti",
+   "title": "Chianti",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/645737edec81469a4e78baac1aa89769_377edfba-6a26-4d99-ab52-349f3d2bfebd.jpg?v=1595521631",
+   "name": "Chianti",
+   "class": "English Shrub Rose",
+   "color": "Red",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984949682255,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "christopher-marlowe",
+   "product_id": 4363813388367,
+   "url": "https://davidaustinroses.com/products/christopher-marlowe",
+   "title": "Christopher Marlowe",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1f4cb59f0323f700b4bc7527544fd7bd_a3f19c43-b79d-48f4-a7fe-515f056d227d.jpg?v=1595521654",
+   "name": "Christopher Marlowe",
+   "class": "English Shrub Rose",
+   "color": "Salmon pink",
+   "fragrance": "Light-medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984950272079,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2002",
+   "breeder_code": "AUSJUMP"
+  },
+  {
+   "handle": "cinco-de-mayo",
+   "product_id": 4474524958799,
+   "url": "https://davidaustinroses.com/products/cinco-de-mayo",
+   "title": "Cinco De Mayo™",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/c42b871e7c41962a26d0bcf3cc4bb817_1d1b9a76-d9ff-4814-91c9-242240332ddf.jpg?v=1595521666",
+   "name": "Cinco De Mayo™",
+   "class": "Floribunda",
+   "color": "Pink",
+   "fragrance": "Light¬",
+   "breeder_listed": "Weeks",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984951124047,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2009",
+   "breeder_code": "WEKcobeju"
+  },
+  {
+   "handle": "claire-austin-climbing-rose",
+   "product_id": 4363813814351,
+   "url": "https://davidaustinroses.com/products/claire-austin-climbing-rose",
+   "title": "Claire Austin®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/Rosa-_Claire-Austin__13A9207.20200810113524277_web.jpg?v=1616083011",
+   "name": "Claire Austin®",
+   "class": "English Climbing Rose",
+   "color": "White & Cream",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984953286735,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302693425231,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "compassion",
+   "product_id": 4363815157839,
+   "url": "https://davidaustinroses.com/products/compassion",
+   "title": "Compassion",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/eec2df26a5e84f69836dc6f95985daf1_49aeb481-b806-465f-ba01-a87fba98efda.jpg?v=1595521780",
+   "name": "Compassion",
+   "class": "Climbing Rose",
+   "color": "Coral-pink",
+   "fragrance": "Strong¬Sweet",
+   "breeder_listed": "Harkness",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984954466383,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1973"
+  },
+  {
+   "handle": "comte-de-chambord",
+   "product_id": 4363814273103,
+   "url": "https://davidaustinroses.com/products/comte-de-chambord",
+   "title": "Comte de Chambord",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/555ecdbafc49c76d80bb080ef0cab063_1f954005-63dd-47a3-9b22-3747f23bc360.jpg?v=1595521737",
+   "name": "Comte de Chambord",
+   "class": "Old Rose",
+   "color": "Light magenta",
+   "fragrance": "Strong¬Old Rose",
+   "breeder_listed": "Moreau-Robert",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984954826831,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1860"
+  },
+  {
+   "handle": "comte-de-champagne",
+   "product_id": 4363814830159,
+   "url": "https://davidaustinroses.com/products/comte-de-champagne",
+   "title": "Comte de Champagne",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/92c78c6e1ac04f2b0a8a66e80b6c1637_d5cca2b8-867a-49f2-acba-bc61f360d0b8.jpg?v=1595521760",
+   "name": "Comte de Champagne",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984955613263,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "constance-spry-climbing-rose",
+   "product_id": 4474525548623,
+   "url": "https://davidaustinroses.com/products/constance-spry-climbing-rose",
+   "title": "Constance Spry",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b66af1e4632a0a91c01007655dcf7647_6c1223c8-cdce-4c2d-9e39-0833d391fdc2.jpg?v=1595521842",
+   "name": "Constance Spry",
+   "class": "English Climbing Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984955940943,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "corvedale",
+   "product_id": 4363815714895,
+   "url": "https://davidaustinroses.com/products/corvedale",
+   "title": "Corvedale",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/47989aa5d7a5ff56d0eec87d8b6d1ddd_5048099e-616f-4d3a-817d-f6fcc6617a62.jpg?v=1595521874",
+   "name": "Corvedale",
+   "class": "English Shrub Rose",
+   "color": "Clear rose pink",
+   "fragrance": "Strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984957382735,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2001",
+   "breeder_code": "AUSnetting"
+  },
+  {
+   "handle": "crocus-rose",
+   "product_id": 4453051007055,
+   "url": "https://davidaustinroses.com/products/crocus-rose",
+   "title": "Crocus Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/00a2478089f0e06d171b3d28b08defbd_dafa7feb-d256-48bc-9201-4ebd23a323ff.jpg?v=1595521987",
+   "name": "Crocus Rose",
+   "class": "English Shrub Rose",
+   "color": "Creamy white",
+   "fragrance": "Light¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984957841487,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2000",
+   "breeder_code": "AUSquest"
+  },
+  {
+   "handle": "crown-princess-margareta-climbing-rose",
+   "product_id": 4363816927311,
+   "url": "https://davidaustinroses.com/products/crown-princess-margareta-climbing-rose",
+   "title": "Crown Princess Margareta®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2d5ef576f8d2bad43b4d3a852a84eccc_4877742d-e404-40f5-bbb2-0d53fc23e451.jpg?v=1595521934",
+   "name": "Crown Princess Margareta®",
+   "class": "English Climbing Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984958922831,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 46302979424335,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "dame-judi-dench",
+   "product_id": 4363817877583,
+   "url": "https://davidaustinroses.com/products/dame-judi-dench",
+   "title": "Dame Judi Dench",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/77e079366b346a26d0e08ed68b8b689f.jpg?v=1650554582",
+   "name": "Dame Judi Dench",
+   "class": "English Shrub Rose",
+   "color": "Apricot-orange",
+   "fragrance": "Light-medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984959021135,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2017",
+   "breeder_code": "AUSquaker"
+  },
+  {
+   "handle": "dannahue",
+   "product_id": 7595922227279,
+   "url": "https://davidaustinroses.com/products/dannahue",
+   "title": "Dannahue®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/Dannahue_DSF7777_1.jpg?v=1787917735",
+   "name": "Dannahue®",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 42170487898191,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302885249103,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "darcey-bussell",
+   "product_id": 4376488214607,
+   "url": "https://davidaustinroses.com/products/darcey-bussell",
+   "title": "Darcey Bussell®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f843ff55f639accad19c7c73d0156c7d.jpg?v=1595522031",
+   "name": "Darcey Bussell®",
+   "class": "English Shrub Rose",
+   "color": "Red",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984962461775,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "darcey-bussell-tree-rose",
+   "product_id": 4363818238031,
+   "url": "https://davidaustinroses.com/products/darcey-bussell-tree-rose",
+   "title": "Darcey Bussell®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4c24dd71328ae8bbb25bd249e9a6a673_c233eb60-7eed-4e82-bedf-b189760dd47a.jpg?v=1595522050",
+   "name": "Darcey Bussell®",
+   "class": "",
+   "color": "Red",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984962658383,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "desdemona-patio-tree-rose",
+   "product_id": 15656192344143,
+   "url": "https://davidaustinroses.com/products/desdemona-patio-tree-rose",
+   "title": "Desdemona®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4419e4d923deec3ef78a4b2623f6a7b4_53d65a3e-6764-46a8-9bf3-9aa92bd6a44d.jpg?v=1595890586",
+   "name": "Desdemona®",
+   "class": "",
+   "color": "White & Cream",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68574272389199,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "desdemona-standard-rose",
+   "product_id": 4748273713231,
+   "url": "https://davidaustinroses.com/products/desdemona-standard-rose",
+   "title": "Desdemona®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4419e4d923deec3ef78a4b2623f6a7b4_53d65a3e-6764-46a8-9bf3-9aa92bd6a44d.jpg?v=1595890586",
+   "name": "Desdemona®",
+   "class": "",
+   "color": "White & Cream",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984964132943,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "desdemona",
+   "product_id": 4453051662415,
+   "url": "https://davidaustinroses.com/products/desdemona",
+   "title": "Desdemona®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/76519ffdefde6d70b0fae26a5c15c133.jpg?v=1616146477",
+   "name": "Desdemona®",
+   "class": "English Shrub Rose",
+   "color": "White & Cream",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984964395087,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302896357455,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "don-juan",
+   "product_id": 4474526564431,
+   "url": "https://davidaustinroses.com/products/don-juan",
+   "title": "Don Juan",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2a7d09c984dfc434dc19c890f8b70776_1586ab6e-2108-476f-a9da-846501d3d40d.jpg?v=1595522156",
+   "name": "Don Juan",
+   "class": "Climbing Rose",
+   "color": "Red",
+   "fragrance": "Strong¬Old Rose",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984965279823,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1957"
+  },
+  {
+   "handle": "double-delight",
+   "product_id": 4475302150223,
+   "url": "https://davidaustinroses.com/products/double-delight",
+   "title": "Double Delight",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/104ec75524c9a5be18ec4b73b23fd897.jpg?v=1595522169",
+   "name": "Double Delight",
+   "class": "Hybrid Tea",
+   "color": "Striped & Bi-colour",
+   "fragrance": "Strong¬Spicy",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41984965378127,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1977"
+  },
+  {
+   "handle": "ebb-tide",
+   "product_id": 4475302248527,
+   "url": "https://davidaustinroses.com/products/ebb-tide",
+   "title": "Ebb Tide™",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ba1e99513d510e7b8549b85002660ae8_5ec4f379-e9b4-4a79-b54e-e8a0d0d77685.jpg?v=1595522181",
+   "name": "Ebb Tide™",
+   "class": "Floribunda",
+   "color": "Purple",
+   "fragrance": "Strong¬Clove/citrus",
+   "breeder_listed": "Weeks",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41984965804111,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2006",
+   "breeder_code": "WEKsmopur"
+  },
+  {
+   "handle": "red-eden",
+   "product_id": 4479942361167,
+   "url": "https://davidaustinroses.com/products/red-eden",
+   "title": "Eden Climber Red®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5bceb74555632c6f2c1d1805dbe4ed46.jpg?v=1595525018",
+   "name": "Eden Climber Red®",
+   "class": "Climbing Rose",
+   "color": "Red",
+   "fragrance": "Strong¬",
+   "breeder_listed": "Meilland",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984967376975,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2003",
+   "breeder_code": "MEIdrason"
+  },
+  {
+   "handle": "eden",
+   "product_id": 4494126612559,
+   "url": "https://davidaustinroses.com/products/eden",
+   "title": "Eden Climber®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/63f29da7ab7c723f64867cca3444e66b.jpg?v=1595521493",
+   "name": "Eden Climber®",
+   "class": "Climbing Rose",
+   "color": "Mid pink",
+   "fragrance": "Light¬",
+   "breeder_listed": "Meilland",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984967475279,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302897635407,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_code": "MEIviolin"
+  },
+  {
+   "handle": "eglantyne-tree-rose",
+   "product_id": 4363820105807,
+   "url": "https://davidaustinroses.com/products/eglantyne-tree-rose",
+   "title": "Eglantyne",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f3ad4910b0b5b3f68746234969049052.jpg?v=1595545728",
+   "name": "Eglantyne",
+   "class": "",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984970424399,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "form": "Standard tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "eglantyne",
+   "product_id": 4363819679823,
+   "url": "https://davidaustinroses.com/products/eglantyne",
+   "title": "Eglantyne",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f3ad4910b0b5b3f68746234969049052_fd0167b4-407c-4dfa-aa09-c1c8f8f0e5ad.jpg?v=1595522208",
+   "name": "Eglantyne",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984967573583,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "elizabeth",
+   "product_id": 6923608260687,
+   "url": "https://davidaustinroses.com/products/elizabeth",
+   "title": "Elizabeth®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/DA-Gardens-Elizabeth-26-social.jpg?v=1787917071",
+   "name": "Elizabeth®",
+   "class": "English Shrub Rose",
+   "color": "Pale pink-apricot",
+   "fragrance": "Strong¬Sweet/Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984970621007,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2022",
+   "breeder_code": "AUSmajesty"
+  },
+  {
+   "handle": "emily-bronte-standard",
+   "product_id": 7195442348111,
+   "url": "https://davidaustinroses.com/products/emily-bronte-standard",
+   "title": "Emily Brontë®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/23bf562d126cbc5d1334653a2e516171_46f5ab4e-8d7e-49e6-92ef-d7500698345a.jpg?v=1702457475",
+   "name": "Emily Brontë®",
+   "class": "",
+   "color": "Soft Pink Apricot Fading To Cream",
+   "fragrance": "Strong¬Tea/Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984971800655,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2018",
+   "breeder_code": "AUSearnshaw"
+  },
+  {
+   "handle": "emily-bronte",
+   "product_id": 4494129233999,
+   "url": "https://davidaustinroses.com/products/emily-bronte",
+   "title": "Emily Brontë®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1287416286e7080b28e86088bd348022.jpg?v=1616147228",
+   "name": "Emily Brontë®",
+   "class": "English Shrub Rose",
+   "color": "Soft Pink Apricot Fading To Cream",
+   "fragrance": "Strong¬Tea/Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984972292175,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302899339343,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2018",
+   "breeder_code": "AUSearnshaw"
+  },
+  {
+   "handle": "emma-bridgewater",
+   "product_id": 8592124936271,
+   "url": "https://davidaustinroses.com/products/emma-bridgewater",
+   "title": "Emma Bridgewater",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/EmmaBridgewaterDSCF8792-2_4.jpg?v=1787918658",
+   "name": "Emma Bridgewater",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 45676321013839,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 45.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "empress-josephine",
+   "product_id": 4363820597327,
+   "url": "https://davidaustinroses.com/products/empress-josephine",
+   "title": "Empress Joséphine",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/7f4450361a98fb31e0f42996229bc651_83ff54f7-5ba1-46cf-91cc-6b50d468870c.jpg?v=1595522252",
+   "name": "Empress Joséphine",
+   "class": "Old Rose",
+   "color": "Bright pink",
+   "fragrance": "Medium-strong¬Old Rose/fruity",
+   "breeder_listed": "Descemet",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984972456015,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1815"
+  },
+  {
+   "handle": "england-s-rose",
+   "product_id": 4474526761039,
+   "url": "https://davidaustinroses.com/products/england-s-rose",
+   "title": "England's Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/77ec2849bc26976939b1fd7439cb283c_c4deef14-77fc-4ce4-b348-f9a455d897f2.jpg?v=1595522291",
+   "name": "England's Rose",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984972783695,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "eustacia-vye",
+   "product_id": 4748274040911,
+   "url": "https://davidaustinroses.com/products/eustacia-vye",
+   "title": "Eustacia Vye®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/Eustacia_Vye_22_0623_265_cropped.jpg?v=1787913167",
+   "name": "Eustacia Vye®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984973897807,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302900650063,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "evelyn",
+   "product_id": 4479924863055,
+   "url": "https://davidaustinroses.com/products/evelyn",
+   "title": "Evelyn®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/e.wa.woo_79b0c98c4f3093830b0f_1.jpg?v=1738769060",
+   "name": "Evelyn®",
+   "class": "English Shrub Rose",
+   "color": "Apricot pink",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984973963343,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1991",
+   "breeder_code": "AUSsaucer"
+  },
+  {
+   "handle": "falstaff",
+   "product_id": 4363821613135,
+   "url": "https://davidaustinroses.com/products/falstaff",
+   "title": "Falstaff®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f20394de2fcd4ac45e30e5377cd3c12c_ececd686-8f9c-4c6d-b92d-c9cfbdb3e63a.jpg?v=1595522350",
+   "name": "Falstaff®",
+   "class": "English Shrub Rose",
+   "color": "Dark crimson",
+   "fragrance": "Medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984974159951,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1999",
+   "breeder_code": "AUSverse"
+  },
+  {
+   "handle": "fantin-latour",
+   "product_id": 4363822006351,
+   "url": "https://davidaustinroses.com/products/fantin-latour",
+   "title": "Fantin Latour",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/d1e0e3adc566aff6a6e510ede94f3584_b04d557c-40bd-4834-9bc5-26e02d1e9491.jpg?v=1595522376",
+   "name": "Fantin Latour",
+   "class": "Old Rose",
+   "color": "Mid pink",
+   "fragrance": "Strong¬Old Rose",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984974618703,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1940"
+  },
+  {
+   "handle": "ferdinand-pichard",
+   "product_id": 4363822989391,
+   "url": "https://davidaustinroses.com/products/ferdinand-pichard",
+   "title": "Ferdinand Pichard",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/e79bb9625dbde37de38fdb3b215367d2.jpg?v=1595522420",
+   "name": "Ferdinand Pichard",
+   "class": "Old Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984975142991,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "fighting-temeraire",
+   "product_id": 4363823448143,
+   "url": "https://davidaustinroses.com/products/fighting-temeraire",
+   "title": "Fighting Temeraire",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3be1604f5c008fdff31cce4c6f8c3f0c_54258401-facc-4923-b6bf-16ec1aa3384b.jpg?v=1595522448",
+   "name": "Fighting Temeraire",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984975405135,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "french-lace",
+   "product_id": 4479925944399,
+   "url": "https://davidaustinroses.com/products/french-lace",
+   "title": "French Lace",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/478b3ff2102cd510ac1b8012817bcc5c_6ecdb58e-7546-455d-a994-9b4600b82510.jpg?v=1595522461",
+   "name": "French Lace",
+   "class": "Floribunda",
+   "color": "Apricot peach",
+   "fragrance": "Light¬",
+   "breeder_listed": "Warriner",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41984976584783,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1981"
+  },
+  {
+   "handle": "felicite-parmentier",
+   "product_id": 4363822497871,
+   "url": "https://davidaustinroses.com/products/felicite-parmentier",
+   "title": "Félicité Parmentier",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/fd8ee0225ac305404bdb99b27f80cee5_d0ca4b1d-1026-4cd9-b459-5fbbfdbf95b7.jpg?v=1595522397",
+   "name": "Félicité Parmentier",
+   "class": "Old Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984974815311,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "gabriel-oak",
+   "product_id": 4748274434127,
+   "url": "https://davidaustinroses.com/products/gabriel-oak",
+   "title": "Gabriel Oak®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/CLP_LOCATION_MIXED_BORDERS_Gabriel_Oak_087A2037.png?v=1787912244",
+   "name": "Gabriel Oak®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984977109071,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302902255695,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "gentle-hermione",
+   "product_id": 4453053792335,
+   "url": "https://davidaustinroses.com/products/gentle-hermione",
+   "title": "Gentle Hermione®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/7ff97a39bef09c8d9bb47188425e9d97.jpg?v=1685973469",
+   "name": "Gentle Hermione®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984977633359,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302903107663,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "geoff-hamilton",
+   "product_id": 4363824562255,
+   "url": "https://davidaustinroses.com/products/geoff-hamilton",
+   "title": "Geoff Hamilton",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4ed56cf23b7bc3bf5fe8c19cb1de52cd_8c8efb68-e52a-41d5-82b2-596d973653b8.jpg?v=1595522622",
+   "name": "Geoff Hamilton",
+   "class": "English Shrub Rose",
+   "color": "Soft pink",
+   "fragrance": "Light-medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984977797199,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1997",
+   "breeder_code": "AUSham"
+  },
+  {
+   "handle": "gertrude-jekyll",
+   "product_id": 4376494735439,
+   "url": "https://davidaustinroses.com/products/gertrude-jekyll",
+   "title": "Gertrude Jekyll®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/d0762bc896a6e60783f332f123f3670d.jpg?v=1616147882",
+   "name": "Gertrude Jekyll®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984978845775,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302903992399,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "gertrude-jekyll-climbing-rose",
+   "product_id": 4363825021007,
+   "url": "https://davidaustinroses.com/products/gertrude-jekyll-climbing-rose",
+   "title": "Gertrude Jekyll®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/27bf1b6e27b1f34bf9fe1809ad4f6e72_ebc22ec1-1c6e-4caf-9c00-7c4b20d79e54.jpg?v=1595522653",
+   "name": "Gertrude Jekyll®",
+   "class": "English Climbing Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984978550863,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "golden-celebration",
+   "product_id": 4376494997583,
+   "url": "https://davidaustinroses.com/products/golden-celebration",
+   "title": "Golden Celebration®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a8ada238d8a90c52b3aa3643cf60800f.jpg?v=1595522726",
+   "name": "Golden Celebration®",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984979566671,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302905204815,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "grace",
+   "product_id": 4363825610831,
+   "url": "https://davidaustinroses.com/products/grace",
+   "title": "Grace®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2653429eab09f10a219b9ef8fd2ca417.jpg?v=1595522761",
+   "name": "Grace®",
+   "class": "English Shrub Rose",
+   "color": "Apricot",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984979599439,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2001",
+   "breeder_code": "AUSkeppy"
+  },
+  {
+   "handle": "graham-thomas-climbing-rose",
+   "product_id": 4363825872975,
+   "url": "https://davidaustinroses.com/products/graham-thomas-climbing-rose",
+   "title": "Graham Thomas®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b00193d6cb739fe6b5f8c945cf1b2cc6.jpg?v=1595522786",
+   "name": "Graham Thomas®",
+   "class": "English Climbing Rose",
+   "color": "Yellow",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984979894351,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "harlow-carr",
+   "product_id": 4363826561103,
+   "url": "https://davidaustinroses.com/products/harlow-carr",
+   "title": "Harlow Carr®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3a49aff3a1d4eefcbcfa9c8a428fe19f.jpg?v=1616500949",
+   "name": "Harlow Carr®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984981827663,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "heathcliff",
+   "product_id": 4363826987087,
+   "url": "https://davidaustinroses.com/products/heathcliff",
+   "title": "Heathcliff",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b730a29b93f60914d9b0051ac9872669_849f57b5-33de-40e7-9f76-349613d6a6aa.jpg?v=1595523057",
+   "name": "Heathcliff",
+   "class": "English Shrub Rose",
+   "color": "Crimson",
+   "fragrance": "Light¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984982417487,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2012",
+   "breeder_code": "AUSnipper"
+  },
+  {
+   "handle": "heritage",
+   "product_id": 4363827642447,
+   "url": "https://davidaustinroses.com/products/heritage",
+   "title": "Heritage",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/d6dcb09d8a2cddbbff7c476bf26c1913.jpg?v=1595523075",
+   "name": "Heritage",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984982581327,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "huntington-rose",
+   "product_id": 4479930957903,
+   "url": "https://davidaustinroses.com/products/huntington-rose",
+   "title": "Huntington Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3a257b978f2af5df1a24202b3bc42219_c510e8ad-318c-4bb3-b169-6847e693e099.jpg?v=1595523089",
+   "name": "Huntington Rose",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984982745167,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "hyde-hall",
+   "product_id": 4363828232271,
+   "url": "https://davidaustinroses.com/products/hyde-hall",
+   "title": "Hyde Hall",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/405c327464ed7d63778bfbc70736ed82.jpg?v=1595523128",
+   "name": "Hyde Hall",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984983105615,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "iceberg",
+   "product_id": 4453056970831,
+   "url": "https://davidaustinroses.com/products/iceberg",
+   "title": "Iceberg",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/335e3b5c392fed034e44fb611130ed80_22bd8693-316a-4add-a65e-3202b6ddb52c.jpg?v=1595523180",
+   "name": "Iceberg",
+   "class": "Floribunda",
+   "color": "White",
+   "fragrance": "Light¬Sweet",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984983334991,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1958"
+  },
+  {
+   "handle": "iceberg-climbing-rose",
+   "product_id": 4453056708687,
+   "url": "https://davidaustinroses.com/products/iceberg-climbing-rose",
+   "title": "Iceberg",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/873f2fdf79e380fa9428a5d9348f396d_d4c84163-3c90-44f4-929b-5b3c78f81383.jpg?v=1595523156",
+   "name": "Iceberg",
+   "class": "Climbing Rose",
+   "color": "White",
+   "fragrance": "Light¬Sweet",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984983760975,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1958"
+  },
+  {
+   "handle": "imogen",
+   "product_id": 4453057167439,
+   "url": "https://davidaustinroses.com/products/imogen",
+   "title": "Imogen®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1bdee7b99736f037dcef2ca94eaf5bb5_dac2d26c-f5b7-4bd7-b12b-591207914cf6.jpg?v=1595523203",
+   "name": "Imogen®",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984984252495,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "ispahan",
+   "product_id": 4363830231119,
+   "url": "https://davidaustinroses.com/products/ispahan",
+   "title": "Ispahan",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/228415257d49d200c69a788b69a6663c.jpg?v=1595523249",
+   "name": "Ispahan",
+   "class": "Old Rose",
+   "color": "Mid pink",
+   "fragrance": "Strong¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984984645711,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1832"
+  },
+  {
+   "handle": "jacques-cartier",
+   "product_id": 4363830722639,
+   "url": "https://davidaustinroses.com/products/jacques-cartier",
+   "title": "Jacques Cartier",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ffb2837930efa0d48420440ce470f260_18609013-394b-4635-b6e2-a349dcaf40f8.jpg?v=1595523272",
+   "name": "Jacques Cartier",
+   "class": "Old Rose",
+   "color": "Mid pink",
+   "fragrance": "Strong¬Old Rose",
+   "breeder_listed": "Moreau-Robert",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984984776783,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1868"
+  },
+  {
+   "handle": "james-galway-climbing-rose",
+   "product_id": 4363831574607,
+   "url": "https://davidaustinroses.com/products/james-galway-climbing-rose",
+   "title": "James Galway®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a7063cf1f8a6c8e18d484a6e7f42c6b4_e8c6ea25-81d9-4109-bbfc-bd4e3c927f81.jpg?v=1595523351",
+   "name": "James Galway®",
+   "class": "English Climbing Rose",
+   "color": "Pink",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984985497679,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "james-l-austin-patio-tree-rose",
+   "product_id": 15656621506639,
+   "url": "https://davidaustinroses.com/products/james-l-austin-patio-tree-rose",
+   "title": "James L. Austin®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/a30f0b375e396ade2ae90b7bce73a657.jpg?v=1692009191",
+   "name": "James L. Austin®",
+   "class": "",
+   "color": "Pink",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68576065388623,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "james-l-austin",
+   "product_id": 4363831148623,
+   "url": "https://davidaustinroses.com/products/james-l-austin",
+   "title": "James L. Austin®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/a30f0b375e396ade2ae90b7bce73a657.jpg?v=1692009191",
+   "name": "James L. Austin®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984985858127,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302906286159,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "janet",
+   "product_id": 4453058183247,
+   "url": "https://davidaustinroses.com/products/janet",
+   "title": "Janet",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/d3574979c0e927a5b00be13defe235ac_30174a2d-b1ff-4df3-961c-4dc78ea39e9e.jpg?v=1595523369",
+   "name": "Janet",
+   "class": "English Shrub Rose",
+   "color": "Glowing pink",
+   "fragrance": "Light-medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984985923663,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2003",
+   "breeder_code": "AUSpishus"
+  },
+  {
+   "handle": "jubilee-celebration",
+   "product_id": 4363832393807,
+   "url": "https://davidaustinroses.com/products/jubilee-celebration",
+   "title": "Jubilee Celebration®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/174b89e7d44f03f136671ca6b55b29ad_f853e15e-9e99-4ca5-9e0f-7594ee90d9cf.jpg?v=1595523424",
+   "name": "Jubilee Celebration®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984986710095,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 46302907203663,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "jude-the-obscure",
+   "product_id": 4363832852559,
+   "url": "https://davidaustinroses.com/products/jude-the-obscure",
+   "title": "Jude the Obscure®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/35aa5cab3e9665dce9af23d1dd60bce4_09412c1d-9698-4ad5-9d71-73146e7b884e.jpg?v=1595523456",
+   "name": "Jude the Obscure®",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984987037775,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302907793487,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "just-joey",
+   "product_id": 4363833245775,
+   "url": "https://davidaustinroses.com/products/just-joey",
+   "title": "Just Joey",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/68667998956900842504e67a5c56f9fc_c697f167-abf3-4bc3-b4ed-961f770601b7.jpg?v=1595523475",
+   "name": "Just Joey",
+   "class": "Hybrid Tea",
+   "color": "Apricot-orange",
+   "fragrance": "Medium¬Sweet",
+   "breeder_listed": "Cant",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41984987594831,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1973"
+  },
+  {
+   "handle": "kew-gardens",
+   "product_id": 4363833737295,
+   "url": "https://davidaustinroses.com/products/kew-gardens",
+   "title": "Kew Gardens",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/07d5b299ac8121805553bd48a673dbcc.jpg?v=1616501611",
+   "name": "Kew Gardens",
+   "class": "English Shrub Rose",
+   "color": "White & Cream",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984988414031,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302908579919,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "l-d-braithwaite",
+   "product_id": 4363836719183,
+   "url": "https://davidaustinroses.com/products/l-d-braithwaite",
+   "title": "L. D. Braithwaite®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/40d0fa107f142797e88f9248e542de7f.jpg?v=1595523797",
+   "name": "L. D. Braithwaite®",
+   "class": "English Shrub Rose",
+   "color": "Light crimson",
+   "fragrance": "Light¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984988512335,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1988",
+   "breeder_code": "AUScrim"
+  },
+  {
+   "handle": "la-ville-de-bruxelles",
+   "product_id": 4363836194895,
+   "url": "https://davidaustinroses.com/products/la-ville-de-bruxelles",
+   "title": "La Ville de Bruxelles",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ced1c25ce5849aaef4a3501a6793bf56.jpg?v=1595523758",
+   "name": "La Ville de Bruxelles",
+   "class": "Old Rose",
+   "color": "Clear",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "Vibert",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984988971087,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1849"
+  },
+  {
+   "handle": "lady-emma-hamilton",
+   "product_id": 4363835048015,
+   "url": "https://davidaustinroses.com/products/lady-emma-hamilton",
+   "title": "Lady Emma Hamilton®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5c41d7ebcae1e869c1a3cf8e49f54360_1985a867-95ee-4221-b79f-5efc66900822.jpg?v=1595523610",
+   "name": "Lady Emma Hamilton®",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984989462607,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302909202511,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "lady-of-shalott-english-climbing-rose",
+   "product_id": 4474524532815,
+   "url": "https://davidaustinroses.com/products/lady-of-shalott-english-climbing-rose",
+   "title": "Lady of Shalott®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/c6ba3b22e0b047a266bc39216b9da9fb_377e6987-8da8-44bc-878e-366a28765afe.jpg?v=1595521509",
+   "name": "Lady of Shalott®",
+   "class": "English Climbing Rose",
+   "color": "Orange",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984990052431,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2009",
+   "breeder_code": "AUSnyson"
+  },
+  {
+   "handle": "lady-of-shalott",
+   "product_id": 4453060280399,
+   "url": "https://davidaustinroses.com/products/lady-of-shalott",
+   "title": "Lady of Shalott®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/783d07a90fbff613fc0a0d0506858ccd.jpg?v=1617282312",
+   "name": "Lady of Shalott®",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984990543951,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302909956175,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "leander",
+   "product_id": 4363837145167,
+   "url": "https://davidaustinroses.com/products/leander",
+   "title": "Leander",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2e6d4a57560fdf31abed571fb5bf2ea7_7ed7782e-401b-4a8b-af70-c1692a5eaf4c.jpg?v=1595523821",
+   "name": "Leander",
+   "class": "English Shrub Rose",
+   "color": "Deep apricot",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984991068239,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1982",
+   "breeder_code": "AUSlea"
+  },
+  {
+   "handle": "lichfield-angel-patio-tree-rose",
+   "product_id": 15656622653519,
+   "url": "https://davidaustinroses.com/products/lichfield-angel-patio-tree-rose",
+   "title": "Lichfield Angel®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a54eea033c96a1fd1ce1489e2e7b5081.jpg?v=1595523848",
+   "name": "Lichfield Angel®",
+   "class": "",
+   "color": "White & Cream",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68576071221327,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "lichfield-angel",
+   "product_id": 4376507514959,
+   "url": "https://davidaustinroses.com/products/lichfield-angel",
+   "title": "Lichfield Angel®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a54eea033c96a1fd1ce1489e2e7b5081.jpg?v=1595523848",
+   "name": "Lichfield Angel®",
+   "class": "English Shrub Rose",
+   "color": "Cream",
+   "fragrance": "Light¬Musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984991821903,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302911070287,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2006",
+   "breeder_code": "AUSrelate"
+  },
+  {
+   "handle": "louise-odier",
+   "product_id": 4363837603919,
+   "url": "https://davidaustinroses.com/products/louise-odier",
+   "title": "Louise Odier",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/6716c0a694481aa37bab19cb01c94b72_f9338eaa-d2fb-4f57-9906-e5cb58b6a85d.jpg?v=1595523869",
+   "name": "Louise Odier",
+   "class": "Old Rose",
+   "color": "Bright pink",
+   "fragrance": "Strong¬Old Rose/fruity",
+   "breeder_listed": "Margottin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984992084047,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1851"
+  },
+  {
+   "handle": "maid-marion",
+   "product_id": 4363838193743,
+   "url": "https://davidaustinroses.com/products/maid-marion",
+   "title": "Maid Marion",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3a1efcfbf93d7f066fcfe2c14431c4ed_b4ea9f4b-709f-4f06-b828-b23116ae08a5.jpg?v=1595523901",
+   "name": "Maid Marion",
+   "class": "English Shrub Rose",
+   "color": "Mid pink",
+   "fragrance": "Medium¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984992837711,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2010",
+   "breeder_code": "AUStobias"
+  },
+  {
+   "handle": "malvern-hills",
+   "product_id": 4363838718031,
+   "url": "https://davidaustinroses.com/products/malvern-hills",
+   "title": "Malvern Hills®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/45eda9e954b2c10b3691d74a521bb6ff.jpg?v=1617201890",
+   "name": "Malvern Hills®",
+   "class": "English Rambling Rose",
+   "color": "Soft yellow",
+   "fragrance": "Light-medium¬Musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984993263695,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2000",
+   "breeder_code": "AUScanary"
+  },
+  {
+   "handle": "mary-delany-climbing-rose",
+   "product_id": 6707954253903,
+   "url": "https://davidaustinroses.com/products/mary-delany-climbing-rose",
+   "title": "Mary Delany®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/9604d33875354b5cd1c3d09527fc1111_fc01fbff-4a5c-4544-a6f6-c8a0d44bbe04.jpg?v=1694683785",
+   "name": "Mary Delany®",
+   "class": "English Climbing Rose",
+   "color": "Light pink",
+   "fragrance": "Light-medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41984993656911,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2002",
+   "breeder_code": "AUSorts"
+  },
+  {
+   "handle": "mary-rose-tree-rose",
+   "product_id": 4363839733839,
+   "url": "https://davidaustinroses.com/products/mary-rose-tree-rose",
+   "title": "Mary Rose®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f75112217d37c1cba88d62cd9f0c0fab_271ef37a-4a7c-4527-947a-49782f4368ab.jpg?v=1595545751",
+   "name": "Mary Rose®",
+   "class": "",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984994574415,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "form": "Standard tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "mary-rose",
+   "product_id": 4363839242319,
+   "url": "https://davidaustinroses.com/products/mary-rose",
+   "title": "Mary Rose®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1520d75635c9851e05585f5b84fa7c8d_686b4742-3202-4f54-a896-dcc35ab1fad0.jpg?v=1595524004",
+   "name": "Mary Rose®",
+   "class": "English Shrub Rose",
+   "color": "Mid pink",
+   "fragrance": "Medium-strong¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984993984591,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1983",
+   "breeder_code": "AUSmary"
+  },
+  {
+   "handle": "mellow-yellow",
+   "product_id": 4479936495695,
+   "url": "https://davidaustinroses.com/products/mellow-yellow",
+   "title": "Mellow Yellow",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/74212b37b90bfa03a2cf480fb80ab205_38327f93-d11e-4706-aff1-ca313c305abb.jpg?v=1595524057",
+   "name": "Mellow Yellow",
+   "class": "Hybrid Tea",
+   "color": "Yellow",
+   "fragrance": "Medium¬Fruity",
+   "breeder_listed": "Weeks",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984995131471,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2002",
+   "breeder_code": "WEKosomit"
+  },
+  {
+   "handle": "mister-lincoln",
+   "product_id": 4479936659535,
+   "url": "https://davidaustinroses.com/products/mister-lincoln",
+   "title": "Mister Lincoln",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4c83a223b7277a0227c1e1c6b8e54147_17eb2f38-0211-4839-bfdc-ab254b830962.jpg?v=1595524092",
+   "name": "Mister Lincoln",
+   "class": "Hybrid Tea",
+   "color": "Red",
+   "fragrance": "Strong¬Sweet",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984995491919,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1954"
+  },
+  {
+   "handle": "mme-alfred-carriere",
+   "product_id": 4363840782415,
+   "url": "https://davidaustinroses.com/products/mme-alfred-carriere",
+   "title": "Mme. Alfred Carrière",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ed0a9b036c5747d5c3d137583eacb761_abf8df48-30a1-4eb4-8c1b-6c356849c7d1.jpg?v=1595524120",
+   "name": "Mme. Alfred Carrière",
+   "class": "Climbing Rose",
+   "color": "Creamy white",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "Schwartz",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984995721295,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1879"
+  },
+  {
+   "handle": "mme-isaac-pereire",
+   "product_id": 4363842191439,
+   "url": "https://davidaustinroses.com/products/mme-isaac-pereire",
+   "title": "Mme. Isaac Pereire",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/6de7b759feffabc798cdcf62b5e0ab61_45a74ca6-e7c0-4e6f-8fde-0c325fa8a748.jpg?v=1595524178",
+   "name": "Mme. Isaac Pereire",
+   "class": "Old Rose",
+   "color": "Fuchsia",
+   "fragrance": "Strong¬Old Rose/fruity",
+   "breeder_listed": "Garcon",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984996048975,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1841"
+  },
+  {
+   "handle": "molineux-patio-tree-rose",
+   "product_id": 15656519139407,
+   "url": "https://davidaustinroses.com/products/molineux-patio-tree-rose",
+   "title": "Molineux®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/100a45bdc9f5a103827fd66a14118f27_f631b648-8bb3-4e1c-aa7a-43d8e2a05dc6.jpg?v=1719999743",
+   "name": "Molineux®",
+   "class": "",
+   "color": "Yellow",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68575620235343,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "molineux",
+   "product_id": 4376512593999,
+   "url": "https://davidaustinroses.com/products/molineux",
+   "title": "Molineux®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/19eb8fb88ff761d49a6dd05b65a9b633_ad12935e-5dcd-4fe6-98e7-d1cd71bba427.jpg?v=1595524206",
+   "name": "Molineux®",
+   "class": "English Shrub Rose",
+   "color": "Rich yellow",
+   "fragrance": "Light-medium¬Tea/musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984996769871,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302911463503,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1994",
+   "breeder_code": "AUSmol"
+  },
+  {
+   "handle": "molineux-tree-rose",
+   "product_id": 4363842682959,
+   "url": "https://davidaustinroses.com/products/molineux-tree-rose",
+   "title": "Molineux®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/100a45bdc9f5a103827fd66a14118f27.jpg?v=1595545776",
+   "name": "Molineux®",
+   "class": "",
+   "color": "Rich yellow",
+   "fragrance": "Light-medium¬Tea/musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984996671567,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "1994",
+   "breeder_code": "AUSmol"
+  },
+  {
+   "handle": "munstead-wood",
+   "product_id": 4363843928143,
+   "url": "https://davidaustinroses.com/products/munstead-wood",
+   "title": "Munstead Wood®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/cfa67c51b132d41fa8419b2d837f01a4_167b8113-8408-4606-8f18-03498b57b757.jpg?v=1595524327",
+   "name": "Munstead Wood®",
+   "class": "English Shrub Rose",
+   "color": "Red",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984997097551,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "new-dawn",
+   "product_id": 4363844288591,
+   "url": "https://davidaustinroses.com/products/new-dawn",
+   "title": "New Dawn",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/aded33e8269c1bd0ac9dd3a1b7c199f9_f2cc7b61-8bf2-4be3-b43d-a7df09d14543.jpg?v=1595524385",
+   "name": "New Dawn",
+   "class": "Climbing Rose",
+   "color": "Soft pink",
+   "fragrance": "Medium¬Fruity",
+   "breeder_listed": "Dreer",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984997195855,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302912512079,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1930"
+  },
+  {
+   "handle": "noble-antony",
+   "product_id": 4363844845647,
+   "url": "https://davidaustinroses.com/products/noble-antony",
+   "title": "Noble Antony",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/8b580180e8c943a25da99ec748a20c32_6cefd457-bb96-4feb-890e-70c311608b0c.jpg?v=1595524419",
+   "name": "Noble Antony",
+   "class": "English Shrub Rose",
+   "color": "Deep pink",
+   "fragrance": "Medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984997490767,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1995",
+   "breeder_code": "AUSway"
+  },
+  {
+   "handle": "nye-bevan",
+   "product_id": 6923594498127,
+   "url": "https://davidaustinroses.com/products/nye-bevan",
+   "title": "Nye Bevan®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/Nye-Bevan-DA-Gardens-July-26-2.jpg?v=1787915377",
+   "name": "Nye Bevan®",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984997654607,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "old-blush-china",
+   "product_id": 4363845337167,
+   "url": "https://davidaustinroses.com/products/old-blush-china",
+   "title": "Old Blush China",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1cc90d217ca8cf74d63d56bc935a32b9.jpg?v=1595524440",
+   "name": "Old Blush China",
+   "class": "Old Rose",
+   "color": "Soft pink",
+   "fragrance": "Medium-strong¬Fruity",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984997851215,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1750"
+  },
+  {
+   "handle": "olivia-rose-austin-tree-rose",
+   "product_id": 4603076706383,
+   "url": "https://davidaustinroses.com/products/olivia-rose-austin-tree-rose",
+   "title": "Olivia Rose Austin®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/23c400b705c5d2a5023d3a058b267742_2bec5dfc-2c11-4161-8e95-2f566d410041.jpg?v=1595545799",
+   "name": "Olivia Rose Austin®",
+   "class": "",
+   "color": "Mid pink",
+   "fragrance": "Light-medium¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984998309967,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2014",
+   "breeder_code": "AUSmixture"
+  },
+  {
+   "handle": "olivia-rose-austin",
+   "product_id": 4363845894223,
+   "url": "https://davidaustinroses.com/products/olivia-rose-austin",
+   "title": "Olivia Rose Austin®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/c0e94274b136bd99c528621d5f4e01d5.jpg?v=1616604246",
+   "name": "Olivia Rose Austin®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41984998768719,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302913527887,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "pat-austin",
+   "product_id": 4453066211407,
+   "url": "https://davidaustinroses.com/products/pat-austin",
+   "title": "Pat Austin®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b7e80d657a276c8776ce9598dc1516c2.jpg?v=1595524536",
+   "name": "Pat Austin®",
+   "class": "English Shrub Rose",
+   "color": "Copper",
+   "fragrance": "Strong¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41984999718991,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1995",
+   "breeder_code": "AUSmum"
+  },
+  {
+   "handle": "penelope",
+   "product_id": 4363847336015,
+   "url": "https://davidaustinroses.com/products/penelope",
+   "title": "Penelope",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5db852783ba5b39296c425d5ec930170_189b2e90-f074-4130-95be-46c7f20019cd.jpg?v=1595524591",
+   "name": "Penelope",
+   "class": "Shrub Rose",
+   "color": "Blush white",
+   "fragrance": "Medium-strong¬Fruity/musk",
+   "breeder_listed": "Pemberton",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41985000079439,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1924"
+  },
+  {
+   "handle": "penelope-lively",
+   "product_id": 7814944555087,
+   "url": "https://davidaustinroses.com/products/penelope-lively",
+   "title": "Penelope Lively",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/DA-Penelope-Lively-August-26-11.jpg?v=1787918136",
+   "name": "Penelope Lively",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 43472852025423,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "port-sunlight",
+   "product_id": 4363848974415,
+   "url": "https://davidaustinroses.com/products/port-sunlight",
+   "title": "Port Sunlight",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/baa85ca8dc39d0e6e6defc3f68e1b4f7.jpg?v=1595524760",
+   "name": "Port Sunlight",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985000505423,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "princess-alexandra-of-kent",
+   "product_id": 4363849990223,
+   "url": "https://davidaustinroses.com/products/princess-alexandra-of-kent",
+   "title": "Princess Alexandra of Kent™",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/c46e529a710196ddf3169a6fd5854025.jpg?v=1629732858",
+   "name": "Princess Alexandra of Kent™",
+   "class": "English Shrub Rose",
+   "color": "Bright pink",
+   "fragrance": "Strong¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985001128015,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302915199055,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2007",
+   "breeder_code": "AUSmerchant"
+  },
+  {
+   "handle": "princess-anne™",
+   "product_id": 4748279185487,
+   "url": "https://davidaustinroses.com/products/princess-anne™",
+   "title": "Princess Anne™",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/320c5452a7356961873dd0c9c53e2afc_130be6ab-ba8e-4214-855d-675e92c5e88c.jpg?v=1595892056",
+   "name": "Princess Anne™",
+   "class": "",
+   "color": "Rich pink",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985001685071,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2010",
+   "breeder_code": "AUSkitchen"
+  },
+  {
+   "handle": "princess-anne",
+   "product_id": 4453067980879,
+   "url": "https://davidaustinroses.com/products/princess-anne",
+   "title": "Princess Anne™",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/0be212ac16e7ed54f2881c641c330206.jpg?v=1617200994",
+   "name": "Princess Anne™",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985002274895,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "pristine",
+   "product_id": 4363850383439,
+   "url": "https://davidaustinroses.com/products/pristine",
+   "title": "Pristine",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3640a1d06e36b46c5b89c691acd51cf4.jpg?v=1595524885",
+   "name": "Pristine",
+   "class": "Hybrid Tea",
+   "color": "Blush white",
+   "fragrance": "Strong¬Sweet",
+   "breeder_listed": "Warriner",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41985002340431,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1978",
+   "breeder_code": "JACpico"
+  },
+  {
+   "handle": "queen-elizabeth",
+   "product_id": 4363851300943,
+   "url": "https://davidaustinroses.com/products/queen-elizabeth",
+   "title": "Queen Elizabeth",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/0a9f74946cdd63157b25552ad8e81874_fe4b7dba-3c76-42a4-94bd-8546d57fc51d.jpg?v=1595524929",
+   "name": "Queen Elizabeth",
+   "class": "Floribunda",
+   "color": "Clear pink",
+   "fragrance": "Light¬",
+   "breeder_listed": "Lammerts",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41985002537039,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1954"
+  },
+  {
+   "handle": "queen-of-denmark",
+   "product_id": 4363850809423,
+   "url": "https://davidaustinroses.com/products/queen-of-denmark",
+   "title": "Queen of Denmark",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f135a7a01185992bb9cc9103a3876e43_faaa1a09-e808-498a-9da3-f754a99fc035.jpg?v=1595524910",
+   "name": "Queen of Denmark",
+   "class": "Old Rose",
+   "color": "Soft pink",
+   "fragrance": "Strong¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985002799183,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1826"
+  },
+  {
+   "handle": "queen-of-sweden",
+   "product_id": 4376524554319,
+   "url": "https://davidaustinroses.com/products/queen-of-sweden",
+   "title": "Queen of Sweden®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1ce60f1521210d90000c51fb3caf0c75.jpg?v=1672913639",
+   "name": "Queen of Sweden®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985003454543,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "r-gallica-officinalis",
+   "product_id": 4363852152911,
+   "url": "https://davidaustinroses.com/products/r-gallica-officinalis",
+   "title": "R. gallica ‘Officinalis’",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/bdc15e12c50dab1e823e149453e9b23d_26793774-f675-4c8b-8186-6140ba36f33e.jpg?v=1595525076",
+   "name": "R. gallica ‘Officinalis’",
+   "class": "Old Rose",
+   "color": "Fuschia",
+   "fragrance": "Medium¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985004011599,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2000"
+  },
+  {
+   "handle": "reine-des-violettes",
+   "product_id": 4363851694159,
+   "url": "https://davidaustinroses.com/products/reine-des-violettes",
+   "title": "Reine des Violettes",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/06c130cc4eee97bd25e397c69f7523b3.jpg?v=1595525044",
+   "name": "Reine des Violettes",
+   "class": "Old Rose",
+   "color": "Magenta",
+   "fragrance": "Medium-strong¬Old Rose",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985004273743,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1860"
+  },
+  {
+   "handle": "roald-dahl®",
+   "product_id": 4748279251023,
+   "url": "https://davidaustinroses.com/products/roald-dahl®",
+   "title": "Roald Dahl®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ae4c0914c229f7c3239223a9c1711a6e_fa2e493b-fe0f-437c-932f-067291d3535d.jpg?v=1595892082",
+   "name": "Roald Dahl®",
+   "class": "",
+   "color": "Apricot",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985005584463,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2016",
+   "breeder_code": "AUSowlish"
+  },
+  {
+   "handle": "roald-dahl",
+   "product_id": 4363852677199,
+   "url": "https://davidaustinroses.com/products/roald-dahl",
+   "title": "Roald Dahl®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3883be10e26041cba525835679f4f5f4.jpg?v=1616603329",
+   "name": "Roald Dahl®",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985006862415,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302918246479,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "rosa-mundi",
+   "product_id": 4363853365327,
+   "url": "https://davidaustinroses.com/products/rosa-mundi",
+   "title": "Rosa Mundi",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/86628cdc1f5b010a1829c301e1de775e_5f96e9c5-6bd3-400f-ace0-134f82414fd2.jpg?v=1595525219",
+   "name": "Rosa Mundi",
+   "class": "Old Rose",
+   "color": "Fuchsia striped",
+   "fragrance": "Medium¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985007943759,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1200"
+  },
+  {
+   "handle": "rose-de-rescht",
+   "product_id": 4363853693007,
+   "url": "https://davidaustinroses.com/products/rose-de-rescht",
+   "title": "Rose de Rêscht",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b9c78aa3a5e0e08c2b3cddc9deb4a46f_4369061b-c0ab-40a4-98a5-942074ba9622.jpg?v=1595525242",
+   "name": "Rose de Rêscht",
+   "class": "Old Rose",
+   "color": "Bright magenta",
+   "fragrance": "Strong¬Old Rose",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985008533583,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1840"
+  },
+  {
+   "handle": "roseraie-de-l-hay",
+   "product_id": 4363853070415,
+   "url": "https://davidaustinroses.com/products/roseraie-de-l-hay",
+   "title": "Roseraie de l’Hay",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/c4db31bc5cd1165085cc641d0f73f3bb_6bc86e3e-56af-4d08-85ea-d9f22e6b6b53.jpg?v=1595525186",
+   "name": "Roseraie de l’Hay",
+   "class": "Rugosa Rose",
+   "color": "Bright magenta",
+   "fragrance": "Strong¬Old Rose",
+   "breeder_listed": "Cochet",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985008730191,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1861"
+  },
+  {
+   "handle": "royal-jubilee",
+   "product_id": 4363854086223,
+   "url": "https://davidaustinroses.com/products/royal-jubilee",
+   "title": "Royal Jubilee",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5ddcc52242f5f913f9acfa00d637274d_29abe13f-3398-46e0-afb9-9cb1aeaf079f.jpg?v=1595525267",
+   "name": "Royal Jubilee",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985009123407,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "rushing-stream",
+   "product_id": 4363854446671,
+   "url": "https://davidaustinroses.com/products/rushing-stream",
+   "title": "Rushing Stream",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/9eeada2952c75e0761cab92405ddfd54_41fcc7b0-02f3-4b7c-bece-81e917fc8763.jpg?v=1595525284",
+   "name": "Rushing Stream",
+   "class": "Ground Cover Rose",
+   "color": "White",
+   "fragrance": "Light¬Musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985009483855,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1996",
+   "breeder_code": "AUStream"
+  },
+  {
+   "handle": "sally-holmes",
+   "product_id": 4363854741583,
+   "url": "https://davidaustinroses.com/products/sally-holmes",
+   "title": "Sally Holmes",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/18724308e5e97f32fd9d7fafdb8da3eb_7268cfe6-dd02-444a-9bac-87a469af14d2.jpg?v=1595525307",
+   "name": "Sally Holmes",
+   "class": "Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985009942607,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "scarborough-fair",
+   "product_id": 4363854905423,
+   "url": "https://davidaustinroses.com/products/scarborough-fair",
+   "title": "Scarborough Fair",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ff359f3eb1f9d1ef178658c887834972_3af40270-0905-4bee-aef0-23e35e4f49d3.jpg?v=1595525355",
+   "name": "Scarborough Fair",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985010630735,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "scentimental",
+   "product_id": 4494155153487,
+   "url": "https://davidaustinroses.com/products/scentimental",
+   "title": "Scentimental™",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/e8aa1dc347c46bea71b71523357276a3.jpg?v=1595525403",
+   "name": "Scentimental™",
+   "class": "Floribunda",
+   "color": "Striped & Bi-colour",
+   "fragrance": "Strong¬Sweet",
+   "breeder_listed": "Weeks",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41985010958415,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1997",
+   "breeder_code": "WEKplapep"
+  },
+  {
+   "handle": "scepter-d-isle-tree-rose",
+   "product_id": 4731288092751,
+   "url": "https://davidaustinroses.com/products/scepter-d-isle-tree-rose",
+   "title": "Scepter'd Isle®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/40b322e49c6288f57d28f533162d6282_a28be46b-a500-4b9e-8532-8ba794cdae2c.jpg?v=1595545816",
+   "name": "Scepter'd Isle®",
+   "class": "",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985015152719,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "scepter-d-isle",
+   "product_id": 4363855298639,
+   "url": "https://davidaustinroses.com/products/scepter-d-isle",
+   "title": "Scepter'd Isle®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/568e81feb61851dd05a30ff9405c6cb4.jpg?v=1616607587",
+   "name": "Scepter'd Isle®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985015971919,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302919000143,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "sharifa-asma",
+   "product_id": 4363855626319,
+   "url": "https://davidaustinroses.com/products/sharifa-asma",
+   "title": "Sharifa Asma",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/7bc86317b58d018a89df8c848553ab17_503b8a24-7df3-4a5a-b486-bc69e760a092.jpg?v=1595525424",
+   "name": "Sharifa Asma",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985016037455,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1989",
+   "breeder_code": "AUSreef"
+  },
+  {
+   "handle": "silas-marner",
+   "product_id": 6649534742607,
+   "url": "https://davidaustinroses.com/products/silas-marner",
+   "title": "Silas Marner®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/Sophie_s-Garden-pots-Silas-Marner3.jpg?v=1787913831",
+   "name": "Silas Marner®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985017380943,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 46302919753807,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "sir-john-betjeman",
+   "product_id": 4363856347215,
+   "url": "https://davidaustinroses.com/products/sir-john-betjeman",
+   "title": "Sir John Betjeman",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5b648b1366b64ea9037131ead50384c9_fe18cfd3-deb7-4006-b958-28324dd889fe.jpg?v=1595525486",
+   "name": "Sir John Betjeman",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985018462287,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "sister-elizabeth",
+   "product_id": 4363856576591,
+   "url": "https://davidaustinroses.com/products/sister-elizabeth",
+   "title": "Sister Elizabeth",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/65872dec1a81588abbf77a3965a95398_b4d8fed5-c280-45cc-81bf-7ef7f73103b1.jpg?v=1595525507",
+   "name": "Sister Elizabeth",
+   "class": "English Shrub Rose",
+   "color": "Lilac pink",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985019084879,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2006",
+   "breeder_code": "AUSpalette"
+  },
+  {
+   "handle": "skylark",
+   "product_id": 4363856805967,
+   "url": "https://davidaustinroses.com/products/skylark",
+   "title": "Skylark",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/7cab275d3f719194208b64ae9bae48d2_1316e421-c04d-4f1a-a8e6-3f8d30f76b63.jpg?v=1595525539",
+   "name": "Skylark",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985019412559,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "snow-goose-rambling-rose",
+   "product_id": 4363857068111,
+   "url": "https://davidaustinroses.com/products/snow-goose-rambling-rose",
+   "title": "Snow Goose®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2e0b404d917ecf1b6aa0f627275e86cf_ec68cede-0231-4159-bd98-320ded1401f0.jpg?v=1595525565",
+   "name": "Snow Goose®",
+   "class": "English Rambling Rose",
+   "color": "White & Cream",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985019805775,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "sombreuil",
+   "product_id": 4363857297487,
+   "url": "https://davidaustinroses.com/products/sombreuil",
+   "title": "Sombreuil",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/db50c9bc8f4fcbb8b6f604c66e68fc84_778daaf2-e9c6-4864-b542-3974d768acb8.jpg?v=1595525586",
+   "name": "Sombreuil",
+   "class": "Climbing Rose",
+   "color": "Creamy white",
+   "fragrance": "Medium-strong¬Tea",
+   "breeder_listed": "Robert",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985020198991,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1850"
+  },
+  {
+   "handle": "sophy-s-rose-patio-tree-rose",
+   "product_id": 15656625537103,
+   "url": "https://davidaustinroses.com/products/sophy-s-rose-patio-tree-rose",
+   "title": "Sophy’s Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/40cd045ae9bdbf97a00b615b548b48d8_6d1be260-8427-432c-92d5-74810385171e.jpg?v=1595525621",
+   "name": "Sophy’s Rose",
+   "class": "",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68576084361295,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "sophy-s-rose",
+   "product_id": 4363857657935,
+   "url": "https://davidaustinroses.com/products/sophy-s-rose",
+   "title": "Sophy’s Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/40cd045ae9bdbf97a00b615b548b48d8_6d1be260-8427-432c-92d5-74810385171e.jpg?v=1595525621",
+   "name": "Sophy’s Rose",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985020624975,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "spirit-of-freedom-english-climbing-rose",
+   "product_id": 4739749707855,
+   "url": "https://davidaustinroses.com/products/spirit-of-freedom-english-climbing-rose",
+   "title": "Spirit of Freedom",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/spirit_of_freedom_clg_1_1.jpg?v=1597410350",
+   "name": "Spirit of Freedom",
+   "class": "Climbing Rose",
+   "color": "Soft glowing pink",
+   "fragrance": "Medium-strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985020887119,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2002",
+   "breeder_code": "AUSbite"
+  },
+  {
+   "handle": "st-swithun-climbing-rose",
+   "product_id": 4363858346063,
+   "url": "https://davidaustinroses.com/products/st-swithun-climbing-rose",
+   "title": "St. Swithun",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/52197656eac6a67082647e368d113ec6.jpg?v=1595525692",
+   "name": "St. Swithun",
+   "class": "English Climbing Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985021149263,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "strawberry-hill",
+   "product_id": 4363857920079,
+   "url": "https://davidaustinroses.com/products/strawberry-hill",
+   "title": "Strawberry Hill®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5a029aeb248f0b997022b290dbc97c95_655b084f-74b0-43de-9cc9-627b7d14f966.jpg?v=1595525658",
+   "name": "Strawberry Hill®",
+   "class": "English Climbing Rose",
+   "color": "Mid pink",
+   "fragrance": "Strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985021739087,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46302920802383,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2006",
+   "breeder_code": "AUSrimini"
+  },
+  {
+   "handle": "susan-williams-ellis",
+   "product_id": 4363858640975,
+   "url": "https://davidaustinroses.com/products/susan-williams-ellis",
+   "title": "Susan Williams-Ellis®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/2c5a8994009059b256d27475f8c7d1b9.jpg?v=1694694570",
+   "name": "Susan Williams-Ellis®",
+   "class": "English Shrub Rose",
+   "color": "White",
+   "fragrance": "Medium-strong¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985022099535,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2010",
+   "breeder_code": "AUSquirk"
+  },
+  {
+   "handle": "sweet-juliet",
+   "product_id": 4363858968655,
+   "url": "https://davidaustinroses.com/products/sweet-juliet",
+   "title": "Sweet Juliet",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/c30a209c9169cfeddbb7018782777604_71b6884a-b6bd-44f8-982a-b40fbf14889e.jpg?v=1595545860",
+   "name": "Sweet Juliet",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985022427215,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "tahitian-sunset",
+   "product_id": 4494156693583,
+   "url": "https://davidaustinroses.com/products/tahitian-sunset",
+   "title": "Tahitian Sunset",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b1f2ba115e5a2948a2a594f15a48eaea_17dd6e4f-d6c0-4f92-903a-cfccd3de0d3a.jpg?v=1595545872",
+   "name": "Tahitian Sunset",
+   "class": "Hybrid Tea",
+   "color": "Medium pink",
+   "fragrance": "Strong¬Licorice",
+   "breeder_listed": "Jackson & Perkins",
+   "zone_min": 7,
+   "zone_max": 11,
+   "zone_text": "7-11",
+   "offers": [
+    {
+     "variant_id": 41985022820431,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2006",
+   "breeder_code": "JACgodde"
+  },
+  {
+   "handle": "tam-o-shanter",
+   "product_id": 4363859165263,
+   "url": "https://davidaustinroses.com/products/tam-o-shanter",
+   "title": "Tam o’Shanter",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f219ca204e86ebec28991aa4c61eef3a.jpg?v=1595545908",
+   "name": "Tam o’Shanter",
+   "class": "English Shrub Rose",
+   "color": "Deep pink",
+   "fragrance": "Light¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985023344719,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2009",
+   "breeder_code": "AUScerise"
+  },
+  {
+   "handle": "tamora",
+   "product_id": 4494156791887,
+   "url": "https://davidaustinroses.com/products/tamora",
+   "title": "Tamora",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/f05576d0dc057e24bd2d320072f8db9a_f24eb4c2-64ef-4a0d-9abb-362cd735b0ec.jpg?v=1595545884",
+   "name": "Tamora",
+   "class": "English Shrub Rose",
+   "color": "Apricot peach",
+   "fragrance": "Medium¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985024720975,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1987",
+   "breeder_code": "AUStamora"
+  },
+  {
+   "handle": "tea-clipper",
+   "product_id": 4363859427407,
+   "url": "https://davidaustinroses.com/products/tea-clipper",
+   "title": "Tea Clipper",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/270b26c7f0681798e1b317669c175da6_8a48ef78-99c4-4fe5-9e3d-abd8434c59c5.jpg?v=1595545936",
+   "name": "Tea Clipper",
+   "class": "English Shrub Rose",
+   "color": "Apricot",
+   "fragrance": "Strong¬Tea/myrrh/Fruit",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985025310799,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2006",
+   "breeder_code": "AUSrover"
+  },
+  {
+   "handle": "teasing-georgia-climbing-rose",
+   "product_id": 4363859624015,
+   "url": "https://davidaustinroses.com/products/teasing-georgia-climbing-rose",
+   "title": "Teasing Georgia®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/3588b2a190282ff7b225664e6b15b58e_a067bc27-0c9e-4658-8b03-b05e15cc7375.jpg?v=1595525725",
+   "name": "Teasing Georgia®",
+   "class": "English Climbing Rose",
+   "color": "Deep yellow",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985025769551,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303072845903,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1998",
+   "breeder_code": "AUSbaker"
+  },
+  {
+   "handle": "tess-of-the-d-urbervilles-climbing-rose",
+   "product_id": 4363859951695,
+   "url": "https://davidaustinroses.com/products/tess-of-the-d-urbervilles-climbing-rose",
+   "title": "Tess of the d’Urbervilles®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/42f76a62b33e95a860a096374690ce6f.jpg?v=1595525786",
+   "name": "Tess of the d’Urbervilles®",
+   "class": "English Climbing Rose",
+   "color": "Crimson-red",
+   "fragrance": "Medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985026162767,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303078678607,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1998",
+   "breeder_code": "AUSmove"
+  },
+  {
+   "handle": "the-albrighton-rambler-rambling-rose",
+   "product_id": 4363804934223,
+   "url": "https://davidaustinroses.com/products/the-albrighton-rambler-rambling-rose",
+   "title": "The Albrighton Rambler®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/13b529f5785f5499e4177ebad8017b22.jpg?v=1595520800",
+   "name": "The Albrighton Rambler®",
+   "class": "English Rambling Rose",
+   "color": "Blush Pink",
+   "fragrance": "Light¬Musk",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985026228303,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2013",
+   "breeder_code": "AUSmobile"
+  },
+  {
+   "handle": "the-alnwickr-rose",
+   "product_id": 4368554098767,
+   "url": "https://davidaustinroses.com/products/the-alnwickr-rose",
+   "title": "The Alnwick® Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/91c23aef26a6daf36e9669874c247eac_0383d4d8-76dc-4605-80c3-a1e4ee3e1a70.jpg?v=1595520826",
+   "name": "The Alnwick® Rose",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985026850895,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46063843704911,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "the-ancient-mariner",
+   "product_id": 4453046976591,
+   "url": "https://davidaustinroses.com/products/the-ancient-mariner",
+   "title": "The Ancient Mariner®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/d31c42d6563810bdd3ce982c10a9e702_fb6c1dbc-3daa-4071-b90b-f95be4341535.jpg?v=1595520945",
+   "name": "The Ancient Mariner®",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985028161615,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303081332815,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "the-country-parson",
+   "product_id": 6649527107663,
+   "url": "https://davidaustinroses.com/products/the-country-parson",
+   "title": "The Country Parson®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/Country-Parson-DA-Gardens-July-26-8.jpg?v=1787914510",
+   "name": "The Country Parson®",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Medium-strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985028292687,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2020",
+   "breeder_code": "AUSclergy"
+  },
+  {
+   "handle": "the-countryman",
+   "product_id": 4363816304719,
+   "url": "https://davidaustinroses.com/products/the-countryman",
+   "title": "The Countryman",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2b888b6ea45b53d3b57c67f92c9f562f_f0eb0dbb-1561-436d-b73a-bc9196c2a706.jpg?v=1595521905",
+   "name": "The Countryman",
+   "class": "English Shrub Rose",
+   "color": "Rose pink",
+   "fragrance": "Strong¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985028948047,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1987",
+   "breeder_code": "AUSman"
+  },
+  {
+   "handle": "the-dark-lady",
+   "product_id": 4363818762319,
+   "url": "https://davidaustinroses.com/products/the-dark-lady",
+   "title": "The Dark Lady",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/70cfa3988058ebaca188b0cdb8d8e073_0a181729-2ef8-4605-9702-ddc82989b51d.jpg?v=1595522072",
+   "name": "The Dark Lady",
+   "class": "English Shrub Rose",
+   "color": "Dark crimson",
+   "fragrance": "Light¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985029046351,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1987",
+   "breeder_code": "AUSbloom"
+  },
+  {
+   "handle": "the-fairy",
+   "product_id": 4363821088847,
+   "url": "https://davidaustinroses.com/products/the-fairy",
+   "title": "The Fairy",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/04a37e30d7048f4a3e1ab0e30bc7ec40.jpg?v=1595522323",
+   "name": "The Fairy",
+   "class": "Shrub Rose",
+   "color": "Light pink",
+   "fragrance": "Light¬",
+   "breeder_listed": "Bentall",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985029242959,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1932"
+  },
+  {
+   "handle": "the-generous-gardener-climbing-rose",
+   "product_id": 4363824070735,
+   "url": "https://davidaustinroses.com/products/the-generous-gardener-climbing-rose",
+   "title": "The Generous Gardener®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/4840d4a82c3bac9164f3bb9e7739962c.jpg?v=1620740097",
+   "name": "The Generous Gardener®",
+   "class": "English Climbing Rose",
+   "color": "Pale pink",
+   "fragrance": "Strong¬Old Rose/musk/myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985030193231,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303082512463,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2002",
+   "breeder_code": "AUSdrawn"
+  },
+  {
+   "handle": "the-ingenious-mr-fairchild",
+   "product_id": 4363829805135,
+   "url": "https://davidaustinroses.com/products/the-ingenious-mr-fairchild",
+   "title": "The Ingenious Mr. Fairchild®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/60a421a00269a352f5b4799c3d3d724c.jpg?v=1595523226",
+   "name": "The Ingenious Mr. Fairchild®",
+   "class": "English Shrub Rose",
+   "color": "Fuchsia",
+   "fragrance": "Medium¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985030357071,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2003",
+   "breeder_code": "AUStijus"
+  },
+  {
+   "handle": "the-kings-rose",
+   "product_id": 9068393791567,
+   "url": "https://davidaustinroses.com/products/the-kings-rose",
+   "title": "The King's Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/KOS0978-3.20250512100450957.jpg?v=1789116742",
+   "name": "The King's Rose",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light-medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 46756148871247,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 45.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "the-lady-gardener",
+   "product_id": 4363834622031,
+   "url": "https://davidaustinroses.com/products/the-lady-gardener",
+   "title": "The Lady Gardener®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/94105e8eca9cd182113cd7b1b79e7d94_25f8cc20-cb49-414a-b2f0-19c40599e647.jpg?v=1595523575",
+   "name": "The Lady Gardener®",
+   "class": "English Shrub Rose",
+   "color": "Apricot",
+   "fragrance": "Medium¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985030783055,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303083200591,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2013",
+   "breeder_code": "AUSbrass"
+  },
+  {
+   "handle": "the-lady-of-the-lake-rambling-rose",
+   "product_id": 4363835408463,
+   "url": "https://davidaustinroses.com/products/the-lady-of-the-lake-rambling-rose",
+   "title": "The Lady of the Lake®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/358bc42b0d8f9ba59b76aad2d2ed90f2.jpg?v=1595523644",
+   "name": "The Lady of the Lake®",
+   "class": "English Rambling Rose",
+   "color": "Pale pink",
+   "fragrance": "Medium¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985030881359,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2014",
+   "breeder_code": "AUSherbert"
+  },
+  {
+   "handle": "the-lady-s-blush",
+   "product_id": 4363834163279,
+   "url": "https://davidaustinroses.com/products/the-lady-s-blush",
+   "title": "The Lady's Blush",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/dbb5a2dc41557710573c28e94b05f63c_5cd5fbbd-2a78-4454-baeb-a21381087886.jpg?v=1595523546",
+   "name": "The Lady's Blush",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985031110735,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "the-lark-ascending",
+   "product_id": 4363835834447,
+   "url": "https://davidaustinroses.com/products/the-lark-ascending",
+   "title": "The Lark Ascending®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/b5724ce5e4811b8c3141d4c3f0280d58.jpg?v=1617201213",
+   "name": "The Lark Ascending®",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985031864399,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303083954255,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "the-mayflower",
+   "product_id": 4363840159823,
+   "url": "https://davidaustinroses.com/products/the-mayflower",
+   "title": "The Mayflower®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/d3f81cdefd36337cd4e54461de91bdec.jpg?v=1595524045",
+   "name": "The Mayflower®",
+   "class": "English Shrub Rose",
+   "color": "Mid pink",
+   "fragrance": "Medium-strong¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985032192079,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2001",
+   "breeder_code": "AUStilly"
+  },
+  {
+   "handle": "the-mill-on-the-floss",
+   "product_id": 4494149713999,
+   "url": "https://davidaustinroses.com/products/the-mill-on-the-floss",
+   "title": "The Mill on the Floss",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/67820b44083f6457e33e8c354d7cb452_692d04ae-58fb-4c52-93a1-931fff63f888.jpg?v=1595524079",
+   "name": "The Mill on the Floss",
+   "class": "English Shrub Rose",
+   "color": "Mid pink",
+   "fragrance": "Medium-strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985032323151,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303084970063,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2018",
+   "breeder_code": "AUStulliver"
+  },
+  {
+   "handle": "the-pilgrim",
+   "product_id": 4363847827535,
+   "url": "https://davidaustinroses.com/products/the-pilgrim",
+   "title": "The Pilgrim®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/9397f95fc833efa2f74373437c61d21b_817e3eb8-91cd-4902-b15f-55ee9f60b6b9.jpg?v=1595524641",
+   "name": "The Pilgrim®",
+   "class": "English Climbing Rose",
+   "color": "Soft yellow",
+   "fragrance": "Medium¬Tea/myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985033338959,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303085625423,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1991",
+   "breeder_code": "AUSwalker"
+  },
+  {
+   "handle": "the-poets-wife",
+   "product_id": 4748279119951,
+   "url": "https://davidaustinroses.com/products/the-poets-wife",
+   "title": "The Poet's Wife",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2a994b4a45a18180fda642a56990f1c7_b9c7e481-9d3b-4984-91de-e61e90d569c7.jpg?v=1595892041",
+   "name": "The Poet's Wife",
+   "class": "",
+   "color": "Rich yellow",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985033666639,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2014",
+   "breeder_code": "AUSwhirl"
+  },
+  {
+   "handle": "the-poet-s-wife",
+   "product_id": 4453067030607,
+   "url": "https://davidaustinroses.com/products/the-poet-s-wife",
+   "title": "The Poet's Wife",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/2a994b4a45a18180fda642a56990f1c7_8cd966ec-5221-44b6-a371-40d3df6cf7bd.jpg?v=1595524724",
+   "name": "The Poet's Wife",
+   "class": "English Shrub Rose",
+   "color": "Rich yellow",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985033601103,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303086215247,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2014",
+   "breeder_code": "AUSwhirl"
+  },
+  {
+   "handle": "the-shepherdess",
+   "product_id": 4363855986767,
+   "url": "https://davidaustinroses.com/products/the-shepherdess",
+   "title": "The Shepherdess",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a13fad450e41168f8e3defdf6f1243fc_ecbfc0bf-3ec4-404a-bb25-cb9d1f9b11e2.jpg?v=1595525448",
+   "name": "The Shepherdess",
+   "class": "English Shrub Rose",
+   "color": "Apricot & Orange",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985033797711,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "the-wedgwood-rose-climbing-rose",
+   "product_id": 4363861524559,
+   "url": "https://davidaustinroses.com/products/the-wedgwood-rose-climbing-rose",
+   "title": "The Wedgwood Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1891458ac8860b1ea7365b7c55320186.jpg?v=1595525857",
+   "name": "The Wedgwood Rose",
+   "class": "English Climbing Rose",
+   "color": "Rose pink",
+   "fragrance": "Medium-strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985034354767,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303188910159,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2009",
+   "breeder_code": "AUSjosiah"
+  },
+  {
+   "handle": "thomas-a-becket",
+   "product_id": 4363860639823,
+   "url": "https://davidaustinroses.com/products/thomas-a-becket",
+   "title": "Thomas à Becket®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/0681063785176c38ba3610a1ecc5858a_6e2100ff-a91f-4426-8bfd-994b51a11cf8.jpg?v=1595545982",
+   "name": "Thomas à Becket®",
+   "class": "English Shrub Rose",
+   "color": "Crimson-red",
+   "fragrance": "Medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985035141199,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303088869455,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2013",
+   "breeder_code": "AUSwinston"
+  },
+  {
+   "handle": "therese-bugnet",
+   "product_id": 4363860344911,
+   "url": "https://davidaustinroses.com/products/therese-bugnet",
+   "title": "Thérèse Bugnet",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/5626bde5d2ffb8d17aa79b55a9d89fab_84744772-5ce9-46ff-a8d2-2c2190d410f8.jpg?v=1595545955",
+   "name": "Thérèse Bugnet",
+   "class": "Shrub Rose",
+   "color": "Rich pink",
+   "fragrance": "Medium¬Old Rose",
+   "breeder_listed": "Bugnet",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985034518607,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1950"
+  },
+  {
+   "handle": "tottering-by-gently",
+   "product_id": 4475456553039,
+   "url": "https://davidaustinroses.com/products/tottering-by-gently",
+   "title": "Tottering-by-Gently",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/e651ad2befdb07dde6c5959b6d759e61.jpg?v=1654690655",
+   "name": "Tottering-by-Gently",
+   "class": "English Shrub Rose",
+   "color": "Yellow",
+   "fragrance": "Light-medium¬Musk",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985035862095,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2018",
+   "breeder_code": "AUScartoon"
+  },
+  {
+   "handle": "tranquillity-1",
+   "product_id": 4748279382095,
+   "url": "https://davidaustinroses.com/products/tranquillity-1",
+   "title": "Tranquillity",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/435b7b789d2c2ea10750d956a525222d_70f028ab-388f-42c5-8fcd-89d934c0c5c7.jpg?v=1595892101",
+   "name": "Tranquillity",
+   "class": "",
+   "color": "White",
+   "fragrance": "Light¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985036288079,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Standard tree",
+   "year": "2012",
+   "breeder_code": "AUSnoble"
+  },
+  {
+   "handle": "tranquillity",
+   "product_id": 4363860869199,
+   "url": "https://davidaustinroses.com/products/tranquillity",
+   "title": "Tranquillity",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/9ebf0e96ffd67e987c29a9e6defd2a47_5c90c8dc-cf34-4965-9e5c-099aabd1ad80.jpg?v=1595546037",
+   "name": "Tranquillity",
+   "class": "English Shrub Rose",
+   "color": "White & Cream",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985036714063,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303089721423,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "tuscany-superb",
+   "product_id": 4363861065807,
+   "url": "https://davidaustinroses.com/products/tuscany-superb",
+   "title": "Tuscany Superb",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/ef0dbadb1f73186e884e3257f58b9c57.jpg?v=1595546067",
+   "name": "Tuscany Superb",
+   "class": "Old Rose",
+   "color": "Magenta-red",
+   "fragrance": "Medium¬Old Rose",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985036910671,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1837"
+  },
+  {
+   "handle": "vanessa-bell",
+   "product_id": 4453077614671,
+   "url": "https://davidaustinroses.com/products/vanessa-bell",
+   "title": "Vanessa Bell®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/9b7c565b08f114411d4d0bd3694bbeef.jpg?v=1620740373",
+   "name": "Vanessa Bell®",
+   "class": "English Shrub Rose",
+   "color": "Pale yellow",
+   "fragrance": "Medium-strong¬Tea",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985037402191,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303094276175,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2017",
+   "breeder_code": "AUSeasel"
+  },
+  {
+   "handle": "wildeve",
+   "product_id": 4363862048847,
+   "url": "https://davidaustinroses.com/products/wildeve",
+   "title": "Wildeve®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a8e73be99821805f60946a6270dd0952_1e4b5257-0ded-4f8b-bbf0-3ba953843a70.jpg?v=1595546151",
+   "name": "Wildeve®",
+   "class": "English Shrub Rose",
+   "color": "Light pink",
+   "fragrance": "Light¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985327136847,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303094767695,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2003",
+   "breeder_code": "AUSbonny"
+  },
+  {
+   "handle": "william-lobb",
+   "product_id": 4363862179919,
+   "url": "https://davidaustinroses.com/products/william-lobb",
+   "title": "William Lobb",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/61eda3892ca2c18212078606555916d7_c89a8aae-5ecc-4070-8a53-85aed351f03d.jpg?v=1595546178",
+   "name": "William Lobb",
+   "class": "Old Rose",
+   "color": "Purple-magenta",
+   "fragrance": "Strong¬Old Rose",
+   "breeder_listed": "Laffay",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "4-11",
+   "offers": [
+    {
+     "variant_id": 41985327824975,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "1855"
+  },
+  {
+   "handle": "winchester-cathedral",
+   "product_id": 4376546902095,
+   "url": "https://davidaustinroses.com/products/winchester-cathedral",
+   "title": "Winchester Cathedral®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/1bde44b31d90219ce813d898632de840_1da3fcef-57ea-4165-9024-f9be6a7c5a47.jpg?v=1595525893",
+   "name": "Winchester Cathedral®",
+   "class": "English Shrub Rose",
+   "color": "White & Cream",
+   "fragrance": "Medium",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985328087119,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "winchester-cathedral-tree-rose",
+   "product_id": 4363862442063,
+   "url": "https://davidaustinroses.com/products/winchester-cathedral-tree-rose",
+   "title": "Winchester Cathedral®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/a76a9b8f373860333bf5ca6152981937_6a2baa97-c5f7-4ce2-825f-07b4b80551e3.jpg?v=1595546198",
+   "name": "Winchester Cathedral®",
+   "class": "",
+   "color": "White",
+   "fragrance": "Medium¬Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985328283727,
+     "label": "Bare Root",
+     "size": "Standard tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "form": "Standard tree",
+   "year": "1988",
+   "breeder_code": "AUScat"
+  },
+  {
+   "handle": "windermere-patio-tree-rose",
+   "product_id": 15656626454607,
+   "url": "https://davidaustinroses.com/products/windermere-patio-tree-rose",
+   "title": "Windermere®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/1.jpg?v=1734693172",
+   "name": "Windermere®",
+   "class": "",
+   "color": "White & Cream",
+   "fragrance": "Strong",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 68576088358991,
+     "label": "Bare Root",
+     "size": "Patio tree Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 75.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "form": "Patio tree",
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "windermere",
+   "product_id": 4475394261071,
+   "url": "https://davidaustinroses.com/products/windermere",
+   "title": "Windermere®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/files/1.jpg?v=1734693172",
+   "name": "Windermere®",
+   "class": "English Shrub Rose",
+   "color": "White & Cream",
+   "fragrance": "Medium-strong¬Fruity",
+   "breeder_listed": "David Austin",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985330413647,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303098699855,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2007",
+   "breeder_code": "AUShomer"
+  },
+  {
+   "handle": "wisley-2008",
+   "product_id": 4363862704207,
+   "url": "https://davidaustinroses.com/products/wisley-2008",
+   "title": "Wisley 2008",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/90c8c5008d4e8ec11a15ffe73fbc1734_14ed4dee-f9d3-4f32-8e5f-23bd59a5ab95.jpg?v=1595546237",
+   "name": "Wisley 2008",
+   "class": "English Shrub Rose",
+   "color": "Pink",
+   "fragrance": "Light",
+   "zone_min": null,
+   "zone_max": null,
+   "zone_text": "",
+   "offers": [
+    {
+     "variant_id": 41985330872399,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "David Austin"
+  },
+  {
+   "handle": "wollerton-old-hall-climbing-rose",
+   "product_id": 4363863031887,
+   "url": "https://davidaustinroses.com/products/wollerton-old-hall-climbing-rose",
+   "title": "Wollerton Old Hall®",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/8e80e89ed866f3ae3637a3dd1e700c25_1fd36faf-3124-4cfc-b0ad-3e7e465d1d99.jpg?v=1595525955",
+   "name": "Wollerton Old Hall®",
+   "class": "English Climbing Rose",
+   "color": "Pale apricot",
+   "fragrance": "Strong¬Myrrh",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985331429455,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 46303099486287,
+     "label": "1-Gallon",
+     "size": "1-gal",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 70.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2011",
+   "breeder_code": "AUSblanket"
+  },
+  {
+   "handle": "young-lycidas",
+   "product_id": 4363863851087,
+   "url": "https://davidaustinroses.com/products/young-lycidas",
+   "title": "Young Lycidas",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/37bd1815bffdeb7602db8e12e5dd5330_21e8ba39-3222-4134-9adb-0b97bb230e32.jpg?v=1595546262",
+   "name": "Young Lycidas",
+   "class": "English Shrub Rose",
+   "color": "Deep pink",
+   "fragrance": "Strong¬Tea/Old Rose",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985331494991,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "2008",
+   "breeder_code": "AUSvibrant"
+  },
+  {
+   "handle": "zephirine-drouhin",
+   "product_id": 4363863982159,
+   "url": "https://davidaustinroses.com/products/zephirine-drouhin",
+   "title": "Zéphirine Drouhin",
+   "image": "https://cdn.shopify.com/s/files/1/0250/2151/3807/products/9864a403554da39dd07da2f694bc6533_5bb8a251-8ad1-4cc8-89b6-2d2a825a6421.jpg?v=1595546285",
+   "name": "Zéphirine Drouhin",
+   "class": "Climbing Rose",
+   "color": "Deep rose pink",
+   "fragrance": "Strong¬Fruity",
+   "breeder_listed": "Bizot",
+   "zone_min": 5,
+   "zone_max": 11,
+   "zone_text": "5-11",
+   "offers": [
+    {
+     "variant_id": 41985331789903,
+     "label": "Bare Root",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "vendor_default",
+     "price": 40.0,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ],
+   "year": "1868"
+  }
+ ]
+}

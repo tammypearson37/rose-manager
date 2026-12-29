@@ -1,0 +1,81 @@
+# Rose vendors to scrape. Edit this list to add, remove or pause a vendor.
+#
+#   id            short unique name, used for data/vendors/<id>.json
+#   name          display name
+#   url           site home page
+#   platform      shopify (supported) | squarespace | custom (not yet supported)
+#   adapter       which vendor-specific parser to use (see rosebrowser/vendors.py)
+#   currency      currency the site prices in
+#   default_root  OR (own root) | DH (Dr. Huey) | MF (multiflora) | G (grafted, rootstock not stated)
+#                 used when a product doesn't say; leave out for unknown ("?")
+#   grafted_root  root code to use when a product says "grafted"/"budded" without naming the rootstock
+#   detail_pages  true if zone/breeder/etc. are only on product pages (fetched weekly, slowly)
+#   enabled       false to skip without deleting
+
+- id: heirloom
+  name: Heirloom Roses
+  url: https://heirloomroses.com
+  platform: shopify
+  adapter: heirloom
+  currency: USD
+  default_root: OR
+  detail_pages: true
+  enabled: true
+
+- id: highgarden
+  name: High Garden Roses
+  url: https://highgardenroses.com
+  platform: shopify
+  adapter: highgarden
+  currency: USD
+  default_root: OR
+  grafted_root: G
+  detail_pages: true
+  enabled: true
+
+- id: edmunds
+  name: Edmunds' Roses
+  url: https://edmundsroses.com
+  platform: shopify
+  adapter: edmunds
+  currency: USD
+  grafted_root: G
+  enabled: true
+
+- id: lakeview
+  name: Lakeview Roses
+  url: https://lakeviewroses.com
+  platform: shopify
+  adapter: lakeview
+  currency: CAD
+  default_root: MF        # site FAQ: "We graft onto seed-grown Rosa multiflora understock"
+  grafted_root: MF
+  enabled: true
+
+- id: davidaustin
+  name: David Austin Roses (US)
+  url: https://davidaustinroses.com
+  platform: shopify
+  adapter: davidaustin
+  currency: USD
+  default_root: G
+  grafted_root: G
+  enabled: true
+
+- id: allmythyme
+  name: All My Thyme
+  url: https://www.allmythyme.com
+  platform: squarespace
+  enabled: false          # scraper not written yet
+
+- id: jacksonperkins
+  name: Jackson & Perkins
+  url: https://www.jacksonandperkins.com
+  platform: custom
+  enabled: false          # scraper not written yet
+
+- id: highcountry
+  name: High Country Roses
+  url: https://www.highcountryroses.com
+  platform: custom
+  enabled: false          # scraper not written yet

@@ -1,0 +1,76 @@
+# Hand-maintained corrections and lookup tables.
+
+# Registered cultivar codes start with a breeder prefix (KORfloci111 -> Kordes).
+# Prefixes not listed here show as "Unrecognized code: XXX".
+breeder_prefixes:
+  WEK: Weeks Roses
+  WEZ: Weeks Roses
+  MEI: Meilland
+  KOR: Kordes
+  HAR: Harkness
+  CLE: Heirloom's Own
+  BUC: Griffith Buck
+  AUS: David Austin
+  JAC: Jackson & Perkins
+  DEL: Delbard
+  LUD: Ludwigs Roses
+  MAC: McGredy
+  FRY: Fryer's Roses
+  TAN: Tantau
+  JAL: Jalbert
+  DIC: Dickson
+  RAD: Will Radler
+  ARO: Armstrong Roses
+  ARM: Armstrong Roses
+  LEN: Louis Lens
+  BAI: Bailey Nurseries
+  INT: Interplant
+  COC: Cocker
+  ORA: Orard
+  CHE: Chris Warner
+  MOR: Ralph Moore
+  HEL: Hetzel
+  POU: Poulsen
+  ZLE: David Zlesak
+  HOR: Horner
+  SCR: Scrivens
+  KEI: Keisei
+
+# Different spellings of the same breeder, mapped to one display name.
+# Matching ignores case, ®/™ and a trailing "Roses".
+breeder_aliases:
+  DA: David Austin
+  Austin: David Austin
+  David Austin Roses: David Austin
+  Weeks: Weeks Roses
+  Carruth: Weeks Roses
+  Kordes Rosen: Kordes
+  Meilland International: Meilland
+  Interplant Roses: Interplant
+  Ludwigs: Ludwigs Roses
+  Fryer: Fryer's Roses
+  Fryers: Fryer's Roses
+  Buck: Griffith Buck
+  Dr. Griffith Buck: Griffith Buck
+  Bedard: Christian Bédard
+  Bédard: Christian Bédard
+  Christian Bedard: Christian Bédard
+
+# "Breeder Code" values some sites use that are really breeder names.
+breeder_code_names:
+  weeks: Weeks Roses
+  lindquist: Lindquist
+  boerner: Boerner
+  levet: Levet
+  kern: Kern
+  van houtte: Van Houtte
+  morey: Morey
+
+# Force two vendor products to count as the same rose: [vendor:handle, vendor:handle, ...]
+same_rose: []
+
+# Force a product to be its own rose even if its name or code matches another.
+separate_rose: []
+
+# Fix a product's root type: "vendor:handle": OR | DH | MF | G
+root: {}

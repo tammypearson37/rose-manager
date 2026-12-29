@@ -1,0 +1,5007 @@
+{
+ "vendor": "edmunds",
+ "name": "Edmunds' Roses",
+ "url": "https://edmundsroses.com",
+ "currency": "USD",
+ "prices_checked_at": "2026-12-29T15:06:26+00:00",
+ "details_checked_at": null,
+ "listings": [
+  {
+   "handle": "rose-hybrid-tea-adolf-horstmann",
+   "product_id": 10122298360057,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-adolf-horstmann",
+   "title": "Rose, Hybrid Tea, Adolf Horstmann",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2e60c87a-9a5a-f111-8432-126ad4ca5ceb_23506BD_..jpg?v=1783430411",
+   "name": "Adolf Horstmann",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644457988345,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-aint-she-sweet",
+   "product_id": 10122298425593,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-aint-she-sweet",
+   "title": "Rose, Hybrid Tea, Ain't She Sweet",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/97a0c780-9a5a-f111-8432-126ad4ca5ceb_23507BD_..jpg?v=1783430819",
+   "name": "Ain't She Sweet",
+   "class": "Hybrid Tea",
+   "year": "1994",
+   "breeder_listed": "Winchel",
+   "offers": [
+    {
+     "variant_id": 48644458250489,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-all-dressed-up™",
+   "product_id": 10122298491129,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-all-dressed-up™",
+   "title": "Rose, Grandiflora, All Dressed Up™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6bac1b26-f655-f111-8432-126ad4ca5ceb_23509BD_..jpg?v=1783430413",
+   "name": "All Dressed Up™",
+   "class": "Grandiflora",
+   "year": "2019",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644458316025,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-all-dressed-up™",
+   "product_id": 10122315366649,
+   "url": "https://edmundsroses.com/products/rose-36-tree-all-dressed-up™",
+   "title": "Rose, 36\" Tree, All Dressed Up™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/95e46668-f655-f111-8432-126ad4ca5ceb_25800BD_..jpg?v=1783431452",
+   "name": "All Dressed Up™",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "2019",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644497703161,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-america-1",
+   "product_id": 15261014196473,
+   "url": "https://edmundsroses.com/products/rose-climbing-america-1",
+   "title": "Rose, Climbing, America",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7872aac6-8abb-f111-bb15-12241a88fabd_25307_..jpg?v=1790634478",
+   "name": "America",
+   "class": "Climbing",
+   "zone_min": 4,
+   "zone_max": 9,
+   "zone_text": "Zones 4-9",
+   "offers": [
+    {
+     "variant_id": 67242811457785,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 33.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-angel-face",
+   "product_id": 10122306027769,
+   "url": "https://edmundsroses.com/products/rose-floribunda-angel-face",
+   "title": "Rose, Floribunda, Angel Face",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7b4d3b4a-f655-f111-8432-126ad4ca5ceb_24307BD_..jpg?v=1783430651",
+   "name": "Angel Face",
+   "class": "Floribunda",
+   "year": "1969",
+   "breeder_listed": "Swim and Weeks",
+   "offers": [
+    {
+     "variant_id": 48644469260537,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-angelic-veil™",
+   "product_id": 10122298753273,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-angelic-veil™",
+   "title": "Rose, Hybrid Tea, Angelic Veil™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/60b3ec92-9a5a-f111-8432-126ad4ca5ceb_23522BD_..jpg?v=1783430835",
+   "name": "Angelic Veil™",
+   "class": "Hybrid Tea",
+   "year": "2024",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644459036921,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-annas-promise®",
+   "product_id": 10122298523897,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-annas-promise®",
+   "title": "Rose, Grandiflora, Anna's Promise®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/eb2abb80-dc59-f111-8432-126ad4ca5ceb_23513BD_..jpg?v=1783430415",
+   "name": "Anna's Promise®",
+   "class": "Grandiflora",
+   "year": "2015",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644458348793,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-apricot-candy™",
+   "product_id": 10122298556665,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-apricot-candy™",
+   "title": "Rose, Hybrid Tea, Apricot Candy™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/ed1ec78c-9a5a-f111-8432-126ad4ca5ceb_23517OR_..jpg?v=1783430419",
+   "name": "Apricot Candy™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644458381561,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-arborose®-florentina",
+   "product_id": 10122310189305,
+   "url": "https://edmundsroses.com/products/rose-climbing-arborose®-florentina",
+   "title": "Rose, Climbing, Arborose® Florentina",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/bb9e168b-de59-f111-8432-126ad4ca5ceb_25432OR_..jpg?v=1783430775",
+   "name": "Arborose® Florentina",
+   "class": "Climbing",
+   "year": "2012",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644476961017,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-arizona",
+   "product_id": 10122298720505,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-arizona",
+   "title": "Rose, Grandiflora, Arizona",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a4c0cd86-dc59-f111-8432-126ad4ca5ceb_23521BD_..jpg?v=1783430421",
+   "name": "Arizona",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 48644458971385,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-at-last®",
+   "product_id": 10122314907897,
+   "url": "https://edmundsroses.com/products/rose-floribunda-at-last®",
+   "title": "Rose, Floribunda, At Last®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/250fb639-555f-f111-8432-126ad4ca5ceb_24309OR_..jpg?v=1783431508",
+   "name": "At Last®",
+   "class": "Floribunda",
+   "zone_min": 4,
+   "zone_max": 9,
+   "zone_text": "Zones 4-9",
+   "offers": [
+    {
+     "variant_id": 67250039816441,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 31.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-barbra-streisand",
+   "product_id": 10122298818809,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-barbra-streisand",
+   "title": "Rose, Hybrid Tea, Barbra Streisand",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/70170eb1-9a5a-f111-8432-126ad4ca5ceb_23540BD_..jpg?v=1783430424",
+   "name": "Barbra Streisand",
+   "class": "Hybrid Tea",
+   "year": "2001",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644459135225,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-barbras-baby™",
+   "product_id": 10122298786041,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-barbras-baby™",
+   "title": "Rose, Hybrid Tea, Barbra's Baby™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d28f0fab-9a5a-f111-8432-126ad4ca5ceb_23538BD_..jpg?v=1783430817",
+   "name": "Barbra's Baby™",
+   "class": "Hybrid Tea",
+   "year": "2024",
+   "breeder_listed": "Streisand",
+   "offers": [
+    {
+     "variant_id": 48644459069689,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-be-good™",
+   "product_id": 10122298917113,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-be-good™",
+   "title": "Rose, Grandiflora, Be Good™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f8c2dd92-dc59-f111-8432-126ad4ca5ceb_23551OR_..jpg?v=1783430854",
+   "name": "Be Good™",
+   "class": "Grandiflora",
+   "year": "2027",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644459299065,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-belindas-dream",
+   "product_id": 10122306060537,
+   "url": "https://edmundsroses.com/products/rose-shrub-belindas-dream",
+   "title": "Rose, Shrub, Belinda's Dream",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d7abbf9a-9e5a-f111-8432-126ad4ca5ceb_24316OR_..jpg?v=1783430654",
+   "name": "Belinda's Dream",
+   "class": "Shrub",
+   "year": "1988",
+   "breeder_listed": "Basye",
+   "offers": [
+    {
+     "variant_id": 48644469293305,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-big-purple",
+   "product_id": 10122298884345,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-big-purple",
+   "title": "Rose, Hybrid Tea, Big Purple",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/698824c9-9a5a-f111-8432-126ad4ca5ceb_23548BD_..jpg?v=1783430428",
+   "name": "Big Purple",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644459233529,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 38.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-black-baccara®",
+   "product_id": 10122298949881,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-black-baccara®",
+   "title": "Rose, Hybrid Tea, Black Baccara®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/eb8b27cf-9a5a-f111-8432-126ad4ca5ceb_23555BD_..jpg?v=1783430431",
+   "name": "Black Baccara®",
+   "class": "Hybrid Tea",
+   "year": "2000",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644459331833,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-black-magic",
+   "product_id": 10122314678521,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-black-magic",
+   "title": "Rose, Hybrid Tea, Black Magic",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/4b615ae1-9a5a-f111-8432-126ad4ca5ceb_23558BD_..jpg?v=1783431506",
+   "name": "Black Magic",
+   "class": "Hybrid Tea",
+   "year": "2001",
+   "breeder_listed": "Tantau",
+   "offers": [
+    {
+     "variant_id": 48644497015033,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-blanc-double-de-coubert",
+   "product_id": 15260157214969,
+   "url": "https://edmundsroses.com/products/rose-shrub-blanc-double-de-coubert",
+   "title": "Rose, Shrub, Blanc Double de Coubert",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/4ad032ef-9e5a-f111-8432-126ad4ca5ceb_24810BD_..jpg?v=1790623137",
+   "name": "Blanc Double de Coubert",
+   "class": "Shrub",
+   "offers": [
+    {
+     "variant_id": 67241421734137,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-bolero™",
+   "product_id": 10122306093305,
+   "url": "https://edmundsroses.com/products/rose-floribunda-bolero™",
+   "title": "Rose, Floribunda, Bolero™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5cd44150-f655-f111-8432-126ad4ca5ceb_24328OR_..jpg?v=1783430656",
+   "name": "Bolero™",
+   "class": "Floribunda",
+   "year": "2004",
+   "breeder_listed": "Meilland®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644469326073,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-bonica®",
+   "product_id": 10122307600633,
+   "url": "https://edmundsroses.com/products/rose-shrub-bonica®",
+   "title": "Rose, Shrub, Bonica®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5db453fb-9e5a-f111-8432-126ad4ca5ceb_24820BD_..jpg?v=1783430837",
+   "name": "Bonica®",
+   "class": "Shrub",
+   "year": "1987",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644472832249,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": null,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 48644472865017,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-brides-dream",
+   "product_id": 10122298982649,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-brides-dream",
+   "title": "Rose, Hybrid Tea, Bride's Dream",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/59c17ded-9a5a-f111-8432-126ad4ca5ceb_23571BD_..jpg?v=1783430433",
+   "name": "Bride's Dream",
+   "class": "Hybrid Tea",
+   "year": "1984",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644459364601,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-brindabella-roses™-crimson-knight™",
+   "product_id": 15259490255097,
+   "url": "https://edmundsroses.com/products/rose-shrub-brindabella-roses™-crimson-knight™",
+   "title": "Rose, Shrub, Brindabella Roses™ Crimson Knight™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2092f5e4-75b7-f111-bb15-12241a88fabd_24817OR_..jpg?v=1790612093",
+   "name": "Brindabella Roses™ Crimson Knight™",
+   "class": "Shrub",
+   "offers": [
+    {
+     "variant_id": 67240336883961,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 32.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-california-dreamin™",
+   "product_id": 10122299015417,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-california-dreamin™",
+   "title": "Rose, Hybrid Tea, California Dreamin'™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/35fc94f9-9a5a-f111-8432-126ad4ca5ceb_23580BD_..jpg?v=1783430435",
+   "name": "California Dreamin'™",
+   "class": "Hybrid Tea",
+   "year": "2009",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644459626745,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-cathedral-bells™",
+   "product_id": 10122307698937,
+   "url": "https://edmundsroses.com/products/rose-shrub-cathedral-bells™",
+   "title": "Rose, Shrub, Cathedral Bells™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/25599a19-9f5a-f111-8432-126ad4ca5ceb_24836BD_..jpg?v=1783430729",
+   "name": "Cathedral Bells™",
+   "class": "Shrub",
+   "year": "2022",
+   "breeder_listed": "Delbard",
+   "offers": [
+    {
+     "variant_id": 48644473225465,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-celestial-night™",
+   "product_id": 10122306158841,
+   "url": "https://edmundsroses.com/products/rose-floribunda-celestial-night™",
+   "title": "Rose, Floribunda, Celestial Night™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/abe89629-dd59-f111-8432-126ad4ca5ceb_24345BD_..jpg?v=1783430658",
+   "name": "Celestial Night™",
+   "class": "Floribunda",
+   "year": "2019",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644469391609,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-centennial-star™",
+   "product_id": 10122299048185,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-centennial-star™",
+   "title": "Rose, Hybrid Tea, Centennial Star™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0e93b4ff-9a5a-f111-8432-126ad4ca5ceb_23590BD_..jpg?v=1783430437",
+   "name": "Centennial Star™",
+   "class": "Hybrid Tea",
+   "year": "1997",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644459659513,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-cherry-parfait™-1",
+   "product_id": 15260349169913,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-cherry-parfait™-1",
+   "title": "Rose, Grandiflora, Cherry Parfait™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/c764753b-89bb-f111-bb15-12241a88fabd_23595_..jpg?v=1790634453",
+   "name": "Cherry Parfait™",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 67241663987961,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-chicago-peace",
+   "product_id": 10122299113721,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-chicago-peace",
+   "title": "Rose, Hybrid Tea, Chicago Peace",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/528fce11-9b5a-f111-8432-126ad4ca5ceb_23599BD_..jpg?v=1783430442",
+   "name": "Chicago Peace",
+   "class": "Hybrid Tea",
+   "year": "1962",
+   "breeder_listed": "Johnston",
+   "offers": [
+    {
+     "variant_id": 48644459921657,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-chrysler-imperial",
+   "product_id": 10122299212025,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-chrysler-imperial",
+   "title": "Rose, Hybrid Tea, Chrysler Imperial",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8bf5f71d-9b5a-f111-8432-126ad4ca5ceb_23603BD_..jpg?v=1783430444",
+   "name": "Chrysler Imperial",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644460347641,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-color-magic",
+   "product_id": 10122299244793,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-color-magic",
+   "title": "Rose, Hybrid Tea, Color Magic",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/9cf6fc29-9b5a-f111-8432-126ad4ca5ceb_23618BD_..jpg?v=1783430447",
+   "name": "Color Magic",
+   "class": "Hybrid Tea",
+   "year": "1975",
+   "breeder_listed": "Warriner",
+   "offers": [
+    {
+     "variant_id": 48644460413177,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-commonwealth-glory",
+   "product_id": 10122299277561,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-commonwealth-glory",
+   "title": "Rose, Hybrid Tea, Commonwealth Glory",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/85a00936-9b5a-f111-8432-126ad4ca5ceb_23620BD_..jpg?v=1783430449",
+   "name": "Commonwealth Glory",
+   "class": "Hybrid Tea",
+   "year": "1998",
+   "breeder_listed": "Harkness",
+   "offers": [
+    {
+     "variant_id": 48644460445945,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 38.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-coral-knock-out®",
+   "product_id": 10122307633401,
+   "url": "https://edmundsroses.com/products/rose-shrub-coral-knock-out®",
+   "title": "Rose, Shrub, Coral Knock Out®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a02f890d-9f5a-f111-8432-126ad4ca5ceb_24825OR_..jpg?v=1783430727",
+   "name": "Coral Knock Out®",
+   "class": "Shrub",
+   "year": "2007",
+   "breeder_listed": "Radler",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644472897785,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-cosmic-clouds™",
+   "product_id": 10122307731705,
+   "url": "https://edmundsroses.com/products/rose-shrub-cosmic-clouds™",
+   "title": "Rose, Shrub, Cosmic Clouds™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/4156901f-9f5a-f111-8432-126ad4ca5ceb_24849BD_..jpg?v=1783430731",
+   "name": "Cosmic Clouds™",
+   "class": "Shrub",
+   "year": "2023",
+   "breeder_listed": "Bédard",
+   "zone_min": 8,
+   "zone_max": 10,
+   "zone_text": "Zones 8-10",
+   "offers": [
+    {
+     "variant_id": 48644473291001,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-cutie-pie™",
+   "product_id": 10122307305721,
+   "url": "https://edmundsroses.com/products/rose-miniature-cutie-pie™",
+   "title": "Rose, Miniature, Cutie Pie™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6fccc5a0-9e5a-f111-8432-126ad4ca5ceb_24716OR_..jpg?v=1783430712",
+   "name": "Cutie Pie™",
+   "class": "Miniature",
+   "year": "2016",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644472242425,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-dainty-bess",
+   "product_id": 10122299343097,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-dainty-bess",
+   "title": "Rose, Hybrid Tea, Dainty Bess",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8dd51842-9b5a-f111-8432-126ad4ca5ceb_23640BD_..jpg?v=1783430453",
+   "name": "Dainty Bess",
+   "class": "Hybrid Tea",
+   "year": "1925",
+   "breeder_listed": "Archer",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644460544249,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-dark-night™",
+   "product_id": 10122299375865,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-dark-night™",
+   "title": "Rose, Hybrid Tea, Dark Night™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0ee9535b-9b5a-f111-8432-126ad4ca5ceb_23642BD_..jpg?v=1783430456",
+   "name": "Dark Night™",
+   "class": "Hybrid Tea",
+   "year": "2012",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644460577017,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-de-colores®",
+   "product_id": 10319134982393,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-de-colores®",
+   "title": "Rose, Hybrid Tea, De Colores®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a00a3187-5eb7-f111-bb15-12241a88fabd_23650BD_..jpg?v=1790271993",
+   "name": "De Colores®",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 50530958049529,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-diamond-eyes™",
+   "product_id": 10122307338489,
+   "url": "https://edmundsroses.com/products/rose-miniature-diamond-eyes™",
+   "title": "Rose, Miniature, Diamond Eyes™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f678d1ac-9e5a-f111-8432-126ad4ca5ceb_24724OR_..jpg?v=1783430715",
+   "name": "Diamond Eyes™",
+   "class": "Miniature",
+   "year": "2013",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644472275193,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-distant-drums",
+   "product_id": 10122307797241,
+   "url": "https://edmundsroses.com/products/rose-shrub-distant-drums",
+   "title": "Rose, Shrub, Distant Drums",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f95ec231-9f5a-f111-8432-126ad4ca5ceb_24871BD_..jpg?v=1783430736",
+   "name": "Distant Drums",
+   "class": "Shrub",
+   "year": "1985",
+   "breeder_listed": "Buck",
+   "offers": [
+    {
+     "variant_id": 48644473356537,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-don-juan",
+   "product_id": 10122309927161,
+   "url": "https://edmundsroses.com/products/rose-climbing-don-juan",
+   "title": "Rose, Climbing, Don Juan",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f04ff978-de59-f111-8432-126ad4ca5ceb_25406BD_..jpg?v=1783430770",
+   "name": "Don Juan",
+   "class": "Climbing",
+   "year": "1958",
+   "breeder_listed": "Malandrone",
+   "offers": [
+    {
+     "variant_id": 48644476633337,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-doris-day",
+   "product_id": 10122306257145,
+   "url": "https://edmundsroses.com/products/rose-floribunda-doris-day",
+   "title": "Rose, Floribunda, Doris Day",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/3a932c3c-dd59-f111-8432-126ad4ca5ceb_24376BD_..jpg?v=1783430663",
+   "name": "Doris Day",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644469588217,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-double-delight",
+   "product_id": 10122299474169,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-double-delight",
+   "title": "Rose, Hybrid Tea, Double Delight",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/9a781f2c-f655-f111-8432-126ad4ca5ceb_23656BD_..jpg?v=1783430460",
+   "name": "Double Delight",
+   "class": "Hybrid Tea",
+   "year": "1977",
+   "breeder_listed": "Swim and Ellis",
+   "offers": [
+    {
+     "variant_id": 48644460773625,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-double-delight",
+   "product_id": 10122315432185,
+   "url": "https://edmundsroses.com/products/rose-36-tree-double-delight",
+   "title": "Rose, 36\" Tree, Double Delight",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/e96e7d7a-f655-f111-8432-126ad4ca5ceb_25840BD_..jpg?v=1783431456",
+   "name": "Double Delight",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "1977",
+   "breeder_listed": "Swim and Ellis",
+   "offers": [
+    {
+     "variant_id": 48644497768697,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-double-knock-out®",
+   "product_id": 10122307928313,
+   "url": "https://edmundsroses.com/products/rose-shrub-double-knock-out®",
+   "title": "Rose, Shrub, Double Knock Out®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5a85bb48-de59-f111-8432-126ad4ca5ceb_24880OR_..jpg?v=1790365301",
+   "name": "Double Knock Out®",
+   "class": "Shrub",
+   "zone_min": 5,
+   "zone_max": 9,
+   "zone_text": "Zones 5-9",
+   "offers": [
+    {
+     "variant_id": 48644473553145,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 29.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-dream-come-true™",
+   "product_id": 10122299506937,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-dream-come-true™",
+   "title": "Rose, Grandiflora, Dream Come True™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a1e3fbaa-dc59-f111-8432-126ad4ca5ceb_23660BD_..jpg?v=1783430462",
+   "name": "Dream Come True™",
+   "class": "Grandiflora",
+   "year": "2008",
+   "breeder_listed": "Pottschmidt",
+   "offers": [
+    {
+     "variant_id": 48644460839161,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-dreaming-of-you™",
+   "product_id": 10319135015161,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-dreaming-of-you™",
+   "title": "Rose, Hybrid Tea, Dreaming of You™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d2ac6e11-5fb7-f111-bb15-12241a88fabd_23661BD_..jpg?v=1790271995",
+   "name": "Dreaming of You™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 50530958082297,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-drop-dead-red™",
+   "product_id": 10122306289913,
+   "url": "https://edmundsroses.com/products/rose-floribunda-drop-dead-red™",
+   "title": "Rose, Floribunda, Drop Dead Red™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/537a5642-dd59-f111-8432-126ad4ca5ceb_24379BD_..jpg?v=1783430665",
+   "name": "Drop Dead Red™",
+   "class": "Floribunda",
+   "year": "2010",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644469620985,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-earth-angel™",
+   "product_id": 10122306322681,
+   "url": "https://edmundsroses.com/products/rose-floribunda-earth-angel™",
+   "title": "Rose, Floribunda, Earth Angel™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5148794e-dd59-f111-8432-126ad4ca5ceb_24384OR_..jpg?v=1783430667",
+   "name": "Earth Angel™",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 48644469686521,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-easy-does-it®",
+   "product_id": 10122306355449,
+   "url": "https://edmundsroses.com/products/rose-floribunda-easy-does-it®",
+   "title": "Rose, Floribunda, Easy Does It®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/35b8365b-dd59-f111-8432-126ad4ca5ceb_24388BD_..jpg?v=1783430669",
+   "name": "Easy Does It®",
+   "class": "Floribunda",
+   "year": "2010",
+   "breeder_listed": "Harkness",
+   "offers": [
+    {
+     "variant_id": 48644469719289,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-easy-elegance®-music-box-1",
+   "product_id": 15261013147897,
+   "url": "https://edmundsroses.com/products/rose-shrub-easy-elegance®-music-box-1",
+   "title": "Rose, Shrub, Easy Elegance® Music Box",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7ca0cf84-8abb-f111-bb15-12241a88fabd_25045_..jpg?v=1790634473",
+   "name": "Easy Elegance® Music Box",
+   "class": "Shrub",
+   "zone_min": 4,
+   "zone_max": 9,
+   "zone_text": "Zones 4-9",
+   "offers": [
+    {
+     "variant_id": 67242810278137,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 33.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-twofer™-tree-easy-going™-livin-easy™",
+   "product_id": 10122316120313,
+   "url": "https://edmundsroses.com/products/rose-twofer™-tree-easy-going™-livin-easy™",
+   "title": "Rose, Twofer™ Tree, Easy Going™ & Livin' Easy™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2a1774c0-555f-f111-8432-126ad4ca5ceb_25994BD_..jpg?v=1783431488",
+   "name": "Easy Going™ & Livin' Easy™",
+   "form": "Twofer™ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 48644498653433,
+     "label": "",
+     "size": "Twofer™ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 114.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-easy-on-the-eyes™",
+   "product_id": 10122308059385,
+   "url": "https://edmundsroses.com/products/rose-shrub-easy-on-the-eyes™",
+   "title": "Rose, Shrub, Easy on the Eyes™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/dd56e93d-9f5a-f111-8432-126ad4ca5ceb_24882OR_..jpg?v=1783430839",
+   "name": "Easy on the Eyes™",
+   "class": "Shrub",
+   "year": "2016",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644473684217,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-ebb-tide®",
+   "product_id": 15260130935033,
+   "url": "https://edmundsroses.com/products/rose-36-tree-ebb-tide®",
+   "title": "Rose, 36\" Tree, Ebb Tide®.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/fdb15079-df59-f111-8432-126ad4ca5ceb_25855BD_..jpg?v=1790623157",
+   "name": "Ebb Tide®",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "2006",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 67241383592185,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-ebb-tide®",
+   "product_id": 10122306420985,
+   "url": "https://edmundsroses.com/products/rose-floribunda-ebb-tide®",
+   "title": "Rose, Floribunda, Ebb Tide®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/838f5b6d-dd59-f111-8432-126ad4ca5ceb_24395BD_..jpg?v=1790365311",
+   "name": "Ebb Tide®",
+   "class": "Floribunda",
+   "zone_min": 5,
+   "zone_max": 9,
+   "zone_text": "Zones 5-9",
+   "offers": [
+    {
+     "variant_id": 67658106175737,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 36.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-twofer™-tree-ebb-tide®-julia-child",
+   "product_id": 10122316087545,
+   "url": "https://edmundsroses.com/products/rose-twofer™-tree-ebb-tide®-julia-child",
+   "title": "Rose, Twofer™ Tree, Ebb Tide® & Julia Child",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b4224ab4-555f-f111-8432-126ad4ca5ceb_25993BD_..jpg?v=1783431486",
+   "name": "Ebb Tide® & Julia Child",
+   "form": "Twofer™ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 48644498620665,
+     "label": "",
+     "size": "Twofer™ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 114.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-eden®",
+   "product_id": 10122310025465,
+   "url": "https://edmundsroses.com/products/rose-climbing-eden®",
+   "title": "Rose, Climbing, Eden®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/aeda077f-de59-f111-8432-126ad4ca5ceb_25420OR_..jpg?v=1783430772",
+   "name": "Eden®",
+   "class": "Climbing",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644476764409,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-electron",
+   "product_id": 10122299539705,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-electron",
+   "title": "Rose, Hybrid Tea, Electron",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/69dc796e-9b5a-f111-8432-126ad4ca5ceb_23670BD_..jpg?v=1783430465",
+   "name": "Electron",
+   "class": "Hybrid Tea",
+   "year": "1973",
+   "breeder_listed": "McGredy",
+   "offers": [
+    {
+     "variant_id": 48644460871929,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-elina",
+   "product_id": 10122299572473,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-elina",
+   "title": "Rose, Hybrid Tea, Elina",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/c2c07c7a-9b5a-f111-8432-126ad4ca5ceb_23674BD_..jpg?v=1783430467",
+   "name": "Elina",
+   "class": "Hybrid Tea",
+   "year": "1984",
+   "breeder_listed": "Dickson",
+   "offers": [
+    {
+     "variant_id": 48644460937465,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-elle®",
+   "product_id": 10122299605241,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-elle®",
+   "title": "Rose, Hybrid Tea, Elle®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7ff20cb1-dc59-f111-8432-126ad4ca5ceb_23680BD_..jpg?v=1783430470",
+   "name": "Elle®",
+   "class": "Hybrid Tea",
+   "year": "2005",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644461003001,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-elle®",
+   "product_id": 10122315497721,
+   "url": "https://edmundsroses.com/products/rose-36-tree-elle®",
+   "title": "Rose, 36\" Tree, Elle®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/ebd24e7f-df59-f111-8432-126ad4ca5ceb_25856BD_..jpg?v=1783431513",
+   "name": "Elle®",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "2005",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644497834233,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-enchanted-meadow™",
+   "product_id": 15259490713849,
+   "url": "https://edmundsroses.com/products/rose-shrub-enchanted-meadow™",
+   "title": "Rose, Shrub, Enchanted Meadow™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/4799fb1d-76b7-f111-bb15-12241a88fabd_24885OR_..jpg?v=1790612080",
+   "name": "Enchanted Meadow™",
+   "class": "Shrub",
+   "offers": [
+    {
+     "variant_id": 67240340357369,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-enchanted-peace™-1",
+   "product_id": 15261009412345,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-enchanted-peace™-1",
+   "title": "Rose, Hybrid Tea, Enchanted Peace™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/39396b5f-89bb-f111-bb15-12241a88fabd_23682_..jpg?v=1790634455",
+   "name": "Enchanted Peace™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 67242805494009,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 36.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-eternal-flame™",
+   "product_id": 10122299670777,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-eternal-flame™",
+   "title": "Rose, Hybrid Tea, Eternal Flame™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/3ab3add0-9b5a-f111-8432-126ad4ca5ceb_23685OR_..jpg?v=1783430472",
+   "name": "Eternal Flame™",
+   "class": "Hybrid Tea",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644461068537,
+     "label": "1 Gallon Pot",
+     "size": "1-gal",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-falling-in-love™",
+   "product_id": 10122299703545,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-falling-in-love™",
+   "title": "Rose, Hybrid Tea, Falling in Love™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a68324dd-9b5a-f111-8432-126ad4ca5ceb_23703BD_..jpg?v=1783430474",
+   "name": "Falling in Love™",
+   "class": "Hybrid Tea",
+   "year": "2007",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644461199609,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-fashion-forward™",
+   "product_id": 15259492483321,
+   "url": "https://edmundsroses.com/products/rose-36-tree-fashion-forward™",
+   "title": "Rose, 36\" Tree, Fashion Forward™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2ddbe476-4cb8-f111-bb15-12241a88fabd_25864BD_..jpg?v=1790612132",
+   "name": "Fashion Forward™",
+   "form": "36″ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 67240342159609,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-fashion-forward™",
+   "product_id": 15259488059641,
+   "url": "https://edmundsroses.com/products/rose-floribunda-fashion-forward™",
+   "title": "Rose, Floribunda, Fashion Forward™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/03ccc6e7-72b7-f111-bb15-12241a88fabd_24411BD_..jpg?v=1790612095",
+   "name": "Fashion Forward™",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 67240334524665,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-flavorette-honey-apricot®-1",
+   "product_id": 15261011738873,
+   "url": "https://edmundsroses.com/products/rose-shrub-flavorette-honey-apricot®-1",
+   "title": "Rose, Shrub, Flavorette Honey-Apricot®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5680f73c-8abb-f111-bb15-12241a88fabd_24902._..jpg?v=1790634484",
+   "name": "Flavorette Honey-Apricot®",
+   "class": "Shrub",
+   "year": "2023",
+   "breeder_listed": "Pheno Geno Roses",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "Zone 4 hardy",
+   "offers": [
+    {
+     "variant_id": 67242808410361,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 32.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-flavorette-peard®",
+   "product_id": 10122308157689,
+   "url": "https://edmundsroses.com/products/rose-shrub-flavorette-peard®",
+   "title": "Rose, Shrub, Flavorette Pear'd®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/4d5d544d-555f-f111-8432-126ad4ca5ceb_24893OR_..jpg?v=1783430740",
+   "name": "Flavorette Pear'd®",
+   "class": "Shrub",
+   "year": "2020",
+   "breeder_listed": "Pheno Geno Roses",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "Zone 4 hardy",
+   "offers": [
+    {
+     "variant_id": 48644473749753,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-fly-so-high™",
+   "product_id": 10122310320377,
+   "url": "https://edmundsroses.com/products/rose-climbing-fly-so-high™",
+   "title": "Rose, Climbing, Fly So High™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f9db2091-de59-f111-8432-126ad4ca5ceb_25434BD_..jpg?v=1783430843",
+   "name": "Fly So High™",
+   "class": "Climbing",
+   "year": "2024",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644477190393,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-folklore",
+   "product_id": 10122299834617,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-folklore",
+   "title": "Rose, Hybrid Tea, Folklore",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b67dfdef-9b5a-f111-8432-126ad4ca5ceb_23720BD_..jpg?v=1783430479",
+   "name": "Folklore",
+   "class": "Hybrid Tea",
+   "year": "1977",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644461396217,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-fourth-of-july®",
+   "product_id": 15259491434745,
+   "url": "https://edmundsroses.com/products/rose-climbing-fourth-of-july®",
+   "title": "Rose, Climbing, Fourth of July®.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b3c55ed2-76b7-f111-bb15-12241a88fabd_25435BD_..jpg?v=1790612098",
+   "name": "Fourth of July®",
+   "class": "Climbing",
+   "offers": [
+    {
+     "variant_id": 67240341111033,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-fragrant-cloud-1",
+   "product_id": 15261009772793,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-fragrant-cloud-1",
+   "title": "Rose, Hybrid Tea, Fragrant Cloud",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7de5587d-89bb-f111-bb15-12241a88fabd_23723_..jpg?v=1790634457",
+   "name": "Fragrant Cloud",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 67242805952761,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-fragrant-plum-1",
+   "product_id": 15261010034937,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-fragrant-plum-1",
+   "title": "Rose, Grandiflora, Fragrant Plum.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f4d44c95-89bb-f111-bb15-12241a88fabd_23726_..jpg?v=1790634459",
+   "name": "Fragrant Plum",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 67242806247673,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-francis-meilland®",
+   "product_id": 10122299867385,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-francis-meilland®",
+   "title": "Rose, Hybrid Tea, Francis Meilland®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b281e208-9c5a-f111-8432-126ad4ca5ceb_23732BD_..jpg?v=1783430481",
+   "name": "Francis Meilland®",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644461461753,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-frau-dagmar-hartopp",
+   "product_id": 10122308321529,
+   "url": "https://edmundsroses.com/products/rose-shrub-frau-dagmar-hartopp",
+   "title": "Rose, Shrub, Frau Dagmar Hartopp",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/bd5f2150-9f5a-f111-8432-126ad4ca5ceb_24897BD_..jpg?v=1783430742",
+   "name": "Frau Dagmar Hartopp",
+   "class": "Shrub",
+   "zone_min": 3,
+   "zone_max": null,
+   "zone_text": "Zone 3 hardy",
+   "offers": [
+    {
+     "variant_id": 48644474306809,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-full-sail",
+   "product_id": 10122299900153,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-full-sail",
+   "title": "Rose, Hybrid Tea, Full Sail",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7043f714-9c5a-f111-8432-126ad4ca5ceb_23746BD_..jpg?v=1783430484",
+   "name": "Full Sail",
+   "class": "Hybrid Tea",
+   "year": "1999",
+   "breeder_listed": "McGredy",
+   "offers": [
+    {
+     "variant_id": 48644461527289,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-twofer™-tree-full-sail-new-zealand",
+   "product_id": 10122316349689,
+   "url": "https://edmundsroses.com/products/rose-twofer™-tree-full-sail-new-zealand",
+   "title": "Rose, Twofer™ Tree, Full Sail & New Zealand",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/c3e1b342-565f-f111-8432-126ad4ca5ceb_25997BD_..jpg?v=1783431495",
+   "name": "Full Sail & New Zealand",
+   "form": "Twofer™ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 48644498882809,
+     "label": "",
+     "size": "Twofer™ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 114.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-gemini™",
+   "product_id": 10122299932921,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-gemini™",
+   "title": "Rose, Hybrid Tea, Gemini™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/300a001b-9c5a-f111-8432-126ad4ca5ceb_23755BD_..jpg?v=1783430487",
+   "name": "Gemini™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644461592825,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-george-burns™",
+   "product_id": 15259488420089,
+   "url": "https://edmundsroses.com/products/rose-floribunda-george-burns™",
+   "title": "Rose, Floribunda, George Burns™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2884ba10-74b7-f111-bb15-12241a88fabd_24450BD_..jpg?v=1790612100",
+   "name": "George Burns™",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 67240334950649,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-gold-medal",
+   "product_id": 10122299965689,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-gold-medal",
+   "title": "Rose, Grandiflora, Gold Medal",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0f3406c9-dc59-f111-8432-126ad4ca5ceb_23780BD_..jpg?v=1783430489",
+   "name": "Gold Medal",
+   "class": "Grandiflora",
+   "year": "1983",
+   "breeder_listed": "Christensen",
+   "offers": [
+    {
+     "variant_id": 48644461658361,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-golden-opportunity™",
+   "product_id": 10122310549753,
+   "url": "https://edmundsroses.com/products/rose-climbing-golden-opportunity™",
+   "title": "Rose, Climbing, Golden Opportunity™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2c0f3daf-de59-f111-8432-126ad4ca5ceb_25444BD_..jpg?v=1783430777",
+   "name": "Golden Opportunity™",
+   "class": "Climbing",
+   "year": "2021",
+   "breeder_listed": "Carruth",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644477419769,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-good-as-gold™",
+   "product_id": 10122300031225,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-good-as-gold™",
+   "title": "Rose, Hybrid Tea, Good As Gold™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a8251627-9c5a-f111-8432-126ad4ca5ceb_23782BD_..jpg?v=1783430492",
+   "name": "Good As Gold™",
+   "class": "Hybrid Tea",
+   "year": "2014",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644461756665,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-hansa-1",
+   "product_id": 15261012197625,
+   "url": "https://edmundsroses.com/products/rose-shrub-hansa-1",
+   "title": "Rose, Shrub, Hansa",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/180fe560-8abb-f111-bb15-12241a88fabd_24925_..jpg?v=1790634468",
+   "name": "Hansa",
+   "class": "Shrub",
+   "zone_min": 3,
+   "zone_max": 9,
+   "zone_text": "Zones 3-9",
+   "offers": [
+    {
+     "variant_id": 67242808901881,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 33.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-heavenly-scented™",
+   "product_id": 10122300063993,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-heavenly-scented™",
+   "title": "Rose, Hybrid Tea, Heavenly Scented™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8609222d-9c5a-f111-8432-126ad4ca5ceb_23806BD_..jpg?v=1783430494",
+   "name": "Heavenly Scented™",
+   "class": "Hybrid Tea",
+   "year": "2022",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644461789433,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-honey-dijon™",
+   "product_id": 10122300096761,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-honey-dijon™",
+   "title": "Rose, Grandiflora, Honey Dijon™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d5963839-9c5a-f111-8432-126ad4ca5ceb_23824BD_..jpg?v=1783430497",
+   "name": "Honey Dijon™",
+   "class": "Grandiflora",
+   "year": "2005",
+   "breeder_listed": "Sprout",
+   "offers": [
+    {
+     "variant_id": 48644461822201,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-honeymoon™",
+   "product_id": 10122310582521,
+   "url": "https://edmundsroses.com/products/rose-climbing-honeymoon™",
+   "title": "Rose, Climbing, Honeymoon™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/13ac46b5-de59-f111-8432-126ad4ca5ceb_25466OR_..jpg?v=1783430780",
+   "name": "Honeymoon™",
+   "class": "Climbing",
+   "year": "2013",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644477452537,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-hot-cocoa®",
+   "product_id": 15259488813305,
+   "url": "https://edmundsroses.com/products/rose-floribunda-hot-cocoa®",
+   "title": "Rose, Floribunda, Hot Cocoa®.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6cfcd6fa-74b7-f111-bb15-12241a88fabd_24490BD_..jpg?v=1790612110",
+   "name": "Hot Cocoa®",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 67240335376633,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-iceberg",
+   "product_id": 10122306519289,
+   "url": "https://edmundsroses.com/products/rose-floribunda-iceberg",
+   "title": "Rose, Floribunda, Iceberg",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f12bd17f-dd59-f111-8432-126ad4ca5ceb_24503BD_..jpg?v=1783430675",
+   "name": "Iceberg",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 48644470079737,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-iceberg",
+   "product_id": 10122315596025,
+   "url": "https://edmundsroses.com/products/rose-36-tree-iceberg",
+   "title": "Rose, 36\" Tree, Iceberg",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a4a37f97-df59-f111-8432-126ad4ca5ceb_25905BD_..jpg?v=1783431458",
+   "name": "Iceberg",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "1958",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644497932537,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-icecap™",
+   "product_id": 10122308387065,
+   "url": "https://edmundsroses.com/products/rose-shrub-icecap™",
+   "title": "Rose, Shrub, Icecap™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/cea5467a-9f5a-f111-8432-126ad4ca5ceb_24947OR_..jpg?v=1783430745",
+   "name": "Icecap™",
+   "class": "Shrub",
+   "breeder_listed": "Meilland®",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "Zone 4 hardy",
+   "offers": [
+    {
+     "variant_id": 48644474372345,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-in-love-again™",
+   "product_id": 10122300129529,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-in-love-again™",
+   "title": "Rose, Hybrid Tea, In Love Again™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/76343e3f-9c5a-f111-8432-126ad4ca5ceb_23840BD_..jpg?v=1783430845",
+   "name": "In Love Again™",
+   "class": "Hybrid Tea",
+   "year": "2023",
+   "breeder_listed": "Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644461854969,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-island-in-the-sun™",
+   "product_id": 10319135146233,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-island-in-the-sun™",
+   "title": "Rose, Hybrid Tea, Island in the Sun™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/208c737b-66b7-f111-bb15-12241a88fabd_23849BD_..jpg?v=1790271997",
+   "name": "Island in the Sun™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 50530958377209,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-josephs-coat",
+   "product_id": 10122310811897,
+   "url": "https://edmundsroses.com/products/rose-climbing-josephs-coat",
+   "title": "Rose, Climbing, Joseph's Coat",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a94552c1-de59-f111-8432-126ad4ca5ceb_25503BD_..jpg?v=1783430782",
+   "name": "Joseph's Coat",
+   "class": "Climbing",
+   "year": "1964",
+   "breeder_listed": "Swim & Armstrong",
+   "offers": [
+    {
+     "variant_id": 48644477649145,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-julia-child",
+   "product_id": 10122315727097,
+   "url": "https://edmundsroses.com/products/rose-36-tree-julia-child",
+   "title": "Rose, 36\" Tree, Julia Child",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b1b698b5-df59-f111-8432-126ad4ca5ceb_25912BD_..jpg?v=1783431468",
+   "name": "Julia Child",
+   "form": "36″ Tree",
+   "class": "",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644498063609,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-julia-child",
+   "product_id": 10122314940665,
+   "url": "https://edmundsroses.com/products/rose-floribunda-julia-child",
+   "title": "Rose, Floribunda, Julia Child",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/cd09d085-dd59-f111-8432-126ad4ca5ceb_24525BD_..jpg?v=1790365304",
+   "name": "Julia Child",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 67250059051257,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 36.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-just-joey",
+   "product_id": 10122300162297,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-just-joey",
+   "title": "Rose, Hybrid Tea, Just Joey",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/57422cd5-dc59-f111-8432-126ad4ca5ceb_23870BD_..jpg?v=1783430499",
+   "name": "Just Joey",
+   "class": "Hybrid Tea",
+   "year": "1972",
+   "breeder_listed": "Cants",
+   "offers": [
+    {
+     "variant_id": 48644461920505,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-kardinal",
+   "product_id": 10122300195065,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-kardinal",
+   "title": "Rose, Hybrid Tea, Kardinal",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0f50454b-9c5a-f111-8432-126ad4ca5ceb_23885BD_..jpg?v=1783430501",
+   "name": "Kardinal",
+   "class": "Hybrid Tea",
+   "year": "1985",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644461953273,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-ketchup-mustard™",
+   "product_id": 10122306552057,
+   "url": "https://edmundsroses.com/products/rose-floribunda-ketchup-mustard™",
+   "title": "Rose, Floribunda, Ketchup & Mustard™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/81ab30a5-dd59-f111-8432-126ad4ca5ceb_24530BD_..jpg?v=1783430678",
+   "name": "Ketchup & Mustard™",
+   "class": "Floribunda",
+   "year": "2012",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644470145273,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-kiss-me-kate™",
+   "product_id": 10122310942969,
+   "url": "https://edmundsroses.com/products/rose-climbing-kiss-me-kate™",
+   "title": "Rose, Climbing, Kiss Me Kate™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6e5564cd-de59-f111-8432-126ad4ca5ceb_25506OR_..jpg?v=1783430785",
+   "name": "Kiss Me Kate™",
+   "class": "Climbing",
+   "year": "2016",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644477845753,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-koko-loko™",
+   "product_id": 10122306584825,
+   "url": "https://edmundsroses.com/products/rose-floribunda-koko-loko™",
+   "title": "Rose, Floribunda, Koko-Loko™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/af6752b1-dd59-f111-8432-126ad4ca5ceb_24535BD_..jpg?v=1783430680",
+   "name": "Koko-Loko™",
+   "class": "Floribunda",
+   "year": "2012",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644470178041,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-lagerfeld™",
+   "product_id": 10122300260601,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-lagerfeld™",
+   "title": "Rose, Grandiflora, Lagerfeld™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/015c5357-9c5a-f111-8432-126ad4ca5ceb_23911BD_..jpg?v=1783430504",
+   "name": "Lagerfeld™",
+   "class": "Grandiflora",
+   "year": "1986",
+   "breeder_listed": "Christensen",
+   "offers": [
+    {
+     "variant_id": 48644462149881,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-laguna™",
+   "product_id": 10122311074041,
+   "url": "https://edmundsroses.com/products/rose-climbing-laguna™",
+   "title": "Rose, Climbing, Laguna™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6c9c66d3-de59-f111-8432-126ad4ca5ceb_25515OR_..jpg?v=1783430787",
+   "name": "Laguna™",
+   "class": "Climbing",
+   "year": "2004",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644477944057,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-lasting-love®",
+   "product_id": 10122300293369,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-lasting-love®",
+   "title": "Rose, Hybrid Tea, Lasting Love®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a7385b5d-9c5a-f111-8432-126ad4ca5ceb_23914BD_..jpg?v=1783430506",
+   "name": "Lasting Love®",
+   "class": "Hybrid Tea",
+   "year": "1993",
+   "breeder_listed": "Adam",
+   "offers": [
+    {
+     "variant_id": 48644462215417,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-leann-rimes",
+   "product_id": 10122300326137,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-leann-rimes",
+   "title": "Rose, Hybrid Tea, LeAnn Rimes",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/bf6a5669-9c5a-f111-8432-126ad4ca5ceb_23918BD_..jpg?v=1783430509",
+   "name": "LeAnn Rimes",
+   "class": "Hybrid Tea",
+   "year": "1998",
+   "breeder_listed": "Harkness",
+   "offers": [
+    {
+     "variant_id": 48644462248185,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 38.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-lemon-frost™",
+   "product_id": 15259491795193,
+   "url": "https://edmundsroses.com/products/rose-climbing-lemon-frost™",
+   "title": "Rose, Climbing, Lemon Frost™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2d601875-76b7-f111-bb15-12241a88fabd_25518OR_..jpg?v=1790612070",
+   "name": "Lemon Frost™",
+   "class": "Climbing",
+   "offers": [
+    {
+     "variant_id": 67240341471481,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-lemontini™",
+   "product_id": 10122300358905,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-lemontini™",
+   "title": "Rose, Hybrid Tea, Lemontini™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/44d98975-9c5a-f111-8432-126ad4ca5ceb_23922BD_..jpg?v=1783430512",
+   "name": "Lemontini™",
+   "class": "Hybrid Tea",
+   "year": "2023",
+   "breeder_listed": "Kenny",
+   "offers": [
+    {
+     "variant_id": 48644462280953,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-life-of-the-party™",
+   "product_id": 10122306650361,
+   "url": "https://edmundsroses.com/products/rose-floribunda-life-of-the-party™",
+   "title": "Rose, Floribunda, Life of the Party™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/ca3c565c-f655-f111-8432-126ad4ca5ceb_24549BD_..jpg?v=1783430682",
+   "name": "Life of the Party™",
+   "class": "Floribunda",
+   "year": "2019",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644470276345,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-light-years-away™",
+   "product_id": 15259492811001,
+   "url": "https://edmundsroses.com/products/rose-36-tree-light-years-away™",
+   "title": "Rose, 36\" Tree, Light Years Away™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/4830f794-4cb8-f111-bb15-12241a88fabd_25899BD_..jpg?v=1790612134",
+   "name": "Light Years Away™",
+   "form": "36″ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 67240342520057,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-light-years-away™",
+   "product_id": 15259489140985,
+   "url": "https://edmundsroses.com/products/rose-floribunda-light-years-away™",
+   "title": "Rose, Floribunda, Light Years Away™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8ef3e31e-75b7-f111-bb15-12241a88fabd_24547BD_..jpg?v=1790612119",
+   "name": "Light Years Away™",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 67240335671545,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-living-the-dream™",
+   "product_id": 10319135179001,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-living-the-dream™",
+   "title": "Rose, Grandiflora, Living the Dream™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/49aa2f59-74b7-f111-bb15-12241a88fabd_23934BD_..jpg?v=1790272019",
+   "name": "Living the Dream™",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 50530958442745,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-love",
+   "product_id": 10122300489977,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-love",
+   "title": "Rose, Grandiflora, Love",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5e07a18d-9c5a-f111-8432-126ad4ca5ceb_23947BD_..jpg?v=1783430519",
+   "name": "Love",
+   "class": "Grandiflora",
+   "year": "1980",
+   "breeder_listed": "Warriner",
+   "offers": [
+    {
+     "variant_id": 48644462477561,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-love-peace®",
+   "product_id": 10122300522745,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-love-peace®",
+   "title": "Rose, Hybrid Tea, Love & Peace®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/98b9aa93-9c5a-f111-8432-126ad4ca5ceb_23949BD_..jpg?v=1783430521",
+   "name": "Love & Peace®",
+   "class": "Hybrid Tea",
+   "year": "2002",
+   "breeder_listed": "Lim & Twomey",
+   "offers": [
+    {
+     "variant_id": 48644462510329,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-love-song™",
+   "product_id": 10122306683129,
+   "url": "https://edmundsroses.com/products/rose-floribunda-love-song™",
+   "title": "Rose, Floribunda, Love Song™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/e9c05ab7-dd59-f111-8432-126ad4ca5ceb_24570BD_..jpg?v=1783430685",
+   "name": "Love Song™",
+   "class": "Floribunda",
+   "year": "2013",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644470309113,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-loves-promise™",
+   "product_id": 10122300555513,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-loves-promise™",
+   "title": "Rose, Grandiflora, Love's Promise™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/85c1c29f-9c5a-f111-8432-126ad4ca5ceb_23951BD_..jpg?v=1783430524",
+   "name": "Love's Promise™",
+   "class": "Grandiflora",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644462543097,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-loves-me-loves-me-not™",
+   "product_id": 10122300424441,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-loves-me-loves-me-not™",
+   "title": "Rose, Hybrid Tea, Loves Me, Loves Me Not™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/cf8a927b-9c5a-f111-8432-126ad4ca5ceb_23944OR_..jpg?v=1783430514",
+   "name": "Loves Me, Loves Me Not™",
+   "class": "Hybrid Tea",
+   "breeder_listed": "Meilland®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644462412025,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-lynn-anderson",
+   "product_id": 10122300457209,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-lynn-anderson",
+   "title": "Rose, Hybrid Tea, Lynn Anderson",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/243f9a87-9c5a-f111-8432-126ad4ca5ceb_23946BD_..jpg?v=1783430516",
+   "name": "Lynn Anderson",
+   "class": "Hybrid Tea",
+   "year": "1995",
+   "breeder_listed": "Winchel",
+   "offers": [
+    {
+     "variant_id": 48644462444793,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-main-attraction™",
+   "product_id": 15259486191865,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-main-attraction™",
+   "title": "Rose, Hybrid Tea, Main Attraction™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/cdd08bf6-66b7-f111-bb15-12241a88fabd_23993OR_..jpg?v=1790612084",
+   "name": "Main Attraction™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 67240332165369,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-maria-shriver",
+   "product_id": 10122300653817,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-maria-shriver",
+   "title": "Rose, Grandiflora, Maria Shriver",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7a1ad0b1-9c5a-f111-8432-126ad4ca5ceb_23960BD_..jpg?v=1783430528",
+   "name": "Maria Shriver",
+   "class": "Grandiflora",
+   "year": "2004",
+   "breeder_listed": "Dorieux",
+   "offers": [
+    {
+     "variant_id": 48644462641401,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-marilyn-monroe™",
+   "product_id": 10122300686585,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-marilyn-monroe™",
+   "title": "Rose, Hybrid Tea, Marilyn Monroe™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a153e2b7-9c5a-f111-8432-126ad4ca5ceb_23966BD_..jpg?v=1783430532",
+   "name": "Marilyn Monroe™",
+   "class": "Hybrid Tea",
+   "year": "2002",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644462870777,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 40.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-martha-stewart™",
+   "product_id": 10122300719353,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-martha-stewart™",
+   "title": "Rose, Hybrid Tea, Martha Stewart™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d146ecc3-9c5a-f111-8432-126ad4ca5ceb_23968OR_..jpg?v=1783430534",
+   "name": "Martha Stewart™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644462936313,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-matrimony™",
+   "product_id": 15259493204217,
+   "url": "https://edmundsroses.com/products/rose-36-tree-matrimony™",
+   "title": "Rose, 36\" Tree, Matrimony™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/ec7910c5-4cb8-f111-bb15-12241a88fabd_25900BD_..jpg?v=1790612140",
+   "name": "Matrimony™",
+   "form": "36″ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 67240342880505,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-matrimony™",
+   "product_id": 10319135211769,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-matrimony™",
+   "title": "Rose, Hybrid Tea, Matrimony™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2fa1b8b7-66b7-f111-bb15-12241a88fabd_23971BD_..jpg?v=1790272022",
+   "name": "Matrimony™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 50530958475513,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-maui-sunrise™",
+   "product_id": 10122300752121,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-maui-sunrise™",
+   "title": "Rose, Hybrid Tea, Maui Sunrise™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/bdf6fdc9-9c5a-f111-8432-126ad4ca5ceb_23972BD_..jpg?v=1783430536",
+   "name": "Maui Sunrise™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644462969081,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-medallion",
+   "product_id": 10122300784889,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-medallion",
+   "title": "Rose, Hybrid Tea, Medallion",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/522c01d0-9c5a-f111-8432-126ad4ca5ceb_23976BD_..jpg?v=1783430538",
+   "name": "Medallion",
+   "class": "Hybrid Tea",
+   "year": "1973",
+   "breeder_listed": "Warriner",
+   "offers": [
+    {
+     "variant_id": 48644463034617,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-meidiland®-fire-1",
+   "product_id": 15261010886905,
+   "url": "https://edmundsroses.com/products/rose-groundcover-meidiland®-fire-1",
+   "title": "Rose, Groundcover, Meidiland® Fire",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/140b2dd7-89bb-f111-bb15-12241a88fabd_24890_..jpg?v=1790634464",
+   "name": "Meidiland® Fire",
+   "class": "Groundcover",
+   "zone_min": 5,
+   "zone_max": 9,
+   "zone_text": "Zones 5-9",
+   "offers": [
+    {
+     "variant_id": 67242807329017,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 29.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-meidiland®-white-1",
+   "product_id": 15261013770489,
+   "url": "https://edmundsroses.com/products/rose-groundcover-meidiland®-white-1",
+   "title": "Rose, Groundcover, Meidiland® White",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/11dfb8ae-8abb-f111-bb15-12241a88fabd_25210_..jpg?v=1790634476",
+   "name": "Meidiland® White",
+   "class": "Groundcover",
+   "zone_min": 4,
+   "zone_max": 9,
+   "zone_text": "Zones 4-9",
+   "offers": [
+    {
+     "variant_id": 67242810966265,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 29.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-memorial-day®",
+   "product_id": 10122300817657,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-memorial-day®",
+   "title": "Rose, Hybrid Tea, Memorial Day®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/320e31db-dc59-f111-8432-126ad4ca5ceb_23982BD_..jpg?v=1783430541",
+   "name": "Memorial Day®",
+   "class": "Hybrid Tea",
+   "year": "2004",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644463132921,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-memorial-day®",
+   "product_id": 10122315759865,
+   "url": "https://edmundsroses.com/products/rose-36-tree-memorial-day®",
+   "title": "Rose, 36\" Tree, Memorial Day®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0d2eb5c1-df59-f111-8432-126ad4ca5ceb_25920BD_..jpg?v=1783431470",
+   "name": "Memorial Day®",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "2004",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644498096377,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-meredith",
+   "product_id": 10122300850425,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-meredith",
+   "title": "Rose, Hybrid Tea, Meredith",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8a59ffdb-9c5a-f111-8432-126ad4ca5ceb_23984BD_..jpg?v=1783430543",
+   "name": "Meredith",
+   "class": "Hybrid Tea",
+   "year": "2001",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644463165689,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-midas-touch™",
+   "product_id": 10122300883193,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-midas-touch™",
+   "title": "Rose, Hybrid Tea, Midas Touch™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d16b18ee-9c5a-f111-8432-126ad4ca5ceb_23991BD_..jpg?v=1783430546",
+   "name": "Midas Touch™",
+   "class": "Hybrid Tea",
+   "year": "1994",
+   "breeder_listed": "Christensen",
+   "offers": [
+    {
+     "variant_id": 48644463198457,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-midnight-blue",
+   "product_id": 10122308518137,
+   "url": "https://edmundsroses.com/products/rose-shrub-midnight-blue",
+   "title": "Rose, Shrub, Midnight Blue",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/98eb4780-9f5a-f111-8432-126ad4ca5ceb_25018BD_..jpg?v=1783430747",
+   "name": "Midnight Blue",
+   "class": "Shrub",
+   "year": "2004",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644474503417,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-midnight-fire®",
+   "product_id": 10122307371257,
+   "url": "https://edmundsroses.com/products/rose-miniature-midnight-fire®",
+   "title": "Rose, Miniature, Midnight Fire®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/1679f1b8-9e5a-f111-8432-126ad4ca5ceb_24762OR_..jpg?v=1783430717",
+   "name": "Midnight Fire®",
+   "class": "Miniature",
+   "year": "2021",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644472307961,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-mister-lincoln",
+   "product_id": 10122301997305,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-mister-lincoln",
+   "title": "Rose, Hybrid Tea, Mister Lincoln",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/71a525e7-dc59-f111-8432-126ad4ca5ceb_23999BD_..jpg?v=1790365319",
+   "name": "Mister Lincoln",
+   "class": "Hybrid Tea",
+   "zone_min": 5,
+   "zone_max": 10,
+   "zone_text": "Zones 5-10",
+   "offers": [
+    {
+     "variant_id": 48644464312569,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 33.95,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 48644464345337,
+     "label": "1 Gallon Pot",
+     "size": "1-gal",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-mister-lincoln",
+   "product_id": 10122315563257,
+   "url": "https://edmundsroses.com/products/rose-36-tree-mister-lincoln",
+   "title": "Rose, 36\" Tree, Mister Lincoln",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/71376c8b-df59-f111-8432-126ad4ca5ceb_25902BD_..jpg?v=1783431511",
+   "name": "Mister Lincoln",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "1965",
+   "breeder_listed": "Swim & Weeks",
+   "offers": [
+    {
+     "variant_id": 48644497899769,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-moonstone®",
+   "product_id": 10122302226681,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-moonstone®",
+   "title": "Rose, Hybrid Tea, Moonstone®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/595e28f4-9c5a-f111-8432-126ad4ca5ceb_24013BD_..jpg?v=1783430550",
+   "name": "Moonstone®",
+   "class": "Hybrid Tea",
+   "year": "1999",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644464574713,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-twofer™-tree-moonstone®-olympiad",
+   "product_id": 10122316284153,
+   "url": "https://edmundsroses.com/products/rose-twofer™-tree-moonstone®-olympiad",
+   "title": "Rose, Twofer™ Tree, Moonstone® & Olympiad",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f2de393c-565f-f111-8432-126ad4ca5ceb_25996BD_..jpg?v=1783431493",
+   "name": "Moonstone® & Olympiad",
+   "form": "Twofer™ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 48644498817273,
+     "label": "",
+     "size": "Twofer™ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 114.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-neil-diamond",
+   "product_id": 10122302456057,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-neil-diamond",
+   "title": "Rose, Hybrid Tea, Neil Diamond",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/acc414f3-dc59-f111-8432-126ad4ca5ceb_24026BD_..jpg?v=1783430553",
+   "name": "Neil Diamond",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644464804089,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-neptune™",
+   "product_id": 10122302587129,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-neptune™",
+   "title": "Rose, Hybrid Tea, Neptune™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f91a3100-9d5a-f111-8432-126ad4ca5ceb_24030BD_..jpg?v=1783430555",
+   "name": "Neptune™",
+   "class": "Hybrid Tea",
+   "year": "2004",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644464967929,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 43.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-new-dawn-1",
+   "product_id": 15261014458617,
+   "url": "https://edmundsroses.com/products/rose-climbing-new-dawn-1",
+   "title": "Rose, Climbing, New Dawn",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/fcd6a0de-8abb-f111-bb15-12241a88fabd_25553_..jpg?v=1790634480",
+   "name": "New Dawn",
+   "class": "Climbing",
+   "zone_min": 5,
+   "zone_max": 9,
+   "zone_text": "Zones 5-9",
+   "offers": [
+    {
+     "variant_id": 67242811851001,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 32.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-new-day",
+   "product_id": 10122302652665,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-new-day",
+   "title": "Rose, Hybrid Tea, New Day",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/ae283506-9d5a-f111-8432-126ad4ca5ceb_24032BD_..jpg?v=1783430557",
+   "name": "New Day",
+   "class": "Hybrid Tea",
+   "year": "1972",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644465033465,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-new-zealand",
+   "product_id": 10122302718201,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-new-zealand",
+   "title": "Rose, Hybrid Tea, New Zealand",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/d6cb4212-9d5a-f111-8432-126ad4ca5ceb_24033BD_..jpg?v=1783430559",
+   "name": "New Zealand",
+   "class": "Hybrid Tea",
+   "year": "1995",
+   "breeder_listed": "McGredy",
+   "offers": [
+    {
+     "variant_id": 48644465131769,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-nothing-but-class™",
+   "product_id": 15259486617849,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-nothing-but-class™",
+   "title": "Rose, Hybrid Tea, Nothing But Class™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/36b27a0f-72b7-f111-bb15-12241a88fabd_24050BD_..jpg?v=1790612127",
+   "name": "Nothing But Class™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 67240332656889,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-papa-meilland®",
+   "product_id": 10122303766777,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-papa-meilland®",
+   "title": "Rose, Hybrid Tea, Papa Meilland®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7196662a-9d5a-f111-8432-126ad4ca5ceb_24079BD_..jpg?v=1783430567",
+   "name": "Papa Meilland®",
+   "class": "Hybrid Tea",
+   "year": "1963",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644466442489,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-paradise",
+   "product_id": 10122303996153,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-paradise",
+   "title": "Rose, Hybrid Tea, Paradise",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/1c566e30-9d5a-f111-8432-126ad4ca5ceb_24080BD_..jpg?v=1783430569",
+   "name": "Paradise",
+   "class": "Hybrid Tea",
+   "year": "1979",
+   "breeder_listed": "Weeks",
+   "offers": [
+    {
+     "variant_id": 48644466671865,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-parfuma®-sunrise",
+   "product_id": 10122304749817,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-parfuma®-sunrise",
+   "title": "Rose, Hybrid Tea, Parfuma® Sunrise",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/992bce6c-9d5a-f111-8432-126ad4ca5ceb_24112OR_..jpg?v=1783430830",
+   "name": "Parfuma® Sunrise",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Kordes®",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "Zone 4 hardy",
+   "offers": [
+    {
+     "variant_id": 48644467458297,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-peace",
+   "product_id": 10122304356601,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-peace",
+   "title": "Rose, Hybrid Tea, Peace",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8eea793c-9d5a-f111-8432-126ad4ca5ceb_24085BD_..jpg?v=1783430572",
+   "name": "Peace",
+   "class": "Hybrid Tea",
+   "year": "1945",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644467032313,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-peach-drift®-1",
+   "product_id": 15261013541113,
+   "url": "https://edmundsroses.com/products/rose-groundcover-peach-drift®-1",
+   "title": "Rose, Groundcover, Peach Drift®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/fb25c1a2-8abb-f111-bb15-12241a88fabd_25067_..jpg?v=1790634475",
+   "name": "Peach Drift®",
+   "class": "Groundcover",
+   "zone_min": 4,
+   "zone_max": 11,
+   "zone_text": "Zones 4-11",
+   "offers": [
+    {
+     "variant_id": 67242810704121,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-peach-swirl™",
+   "product_id": 10122304487673,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-peach-swirl™",
+   "title": "Rose, Hybrid Tea, Peach Swirl™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/458e8642-9d5a-f111-8432-126ad4ca5ceb_24086BD_..jpg?v=1783430575",
+   "name": "Peach Swirl™",
+   "class": "Hybrid Tea",
+   "year": "2017",
+   "breeder_listed": "Certified Roses",
+   "offers": [
+    {
+     "variant_id": 48644467163385,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-pearly-gates™",
+   "product_id": 10122311172345,
+   "url": "https://edmundsroses.com/products/rose-climbing-pearly-gates™",
+   "title": "Rose, Climbing, Pearly Gates™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/60298aeb-de59-f111-8432-126ad4ca5ceb_25570BD_..jpg?v=1783430789",
+   "name": "Pearly Gates™",
+   "class": "Climbing",
+   "year": "1999",
+   "breeder_listed": "Meyer",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644478075129,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-perfume-delight",
+   "product_id": 10122304618745,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-perfume-delight",
+   "title": "Rose, Hybrid Tea, Perfume Delight",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/e58dab5a-9d5a-f111-8432-126ad4ca5ceb_24096BD_..jpg?v=1783430580",
+   "name": "Perfume Delight",
+   "class": "Hybrid Tea",
+   "year": "1974",
+   "breeder_listed": "Weeks",
+   "offers": [
+    {
+     "variant_id": 48644467294457,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-perfume-factory™",
+   "product_id": 10122304520441,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-perfume-factory™",
+   "title": "Rose, Hybrid Tea, Perfume Factory™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8b189e4e-9d5a-f111-8432-126ad4ca5ceb_24094BD_..jpg?v=1783430577",
+   "name": "Perfume Factory™",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644467196153,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-petite-knock-out®",
+   "product_id": 10122314973433,
+   "url": "https://edmundsroses.com/products/rose-miniature-petite-knock-out®",
+   "title": "Rose, Miniature, Petite Knock Out®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0ac9f7be-9e5a-f111-8432-126ad4ca5ceb_24771OR_..jpg?v=1783431421",
+   "name": "Petite Knock Out®",
+   "class": "Miniature",
+   "zone_min": 4,
+   "zone_max": 9,
+   "zone_text": "Zones 4-9",
+   "offers": [
+    {
+     "variant_id": 67250073436409,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 27.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-pinkerbelle™",
+   "product_id": 10122304684281,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-pinkerbelle™",
+   "title": "Rose, Hybrid Tea, Pinkerbelle™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8bd7b660-9d5a-f111-8432-126ad4ca5ceb_24102OR_..jpg?v=1783430584",
+   "name": "Pinkerbelle™",
+   "class": "Hybrid Tea",
+   "year": "2019",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644467392761,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-playful-happy-trails™",
+   "product_id": 10122308911353,
+   "url": "https://edmundsroses.com/products/rose-groundcover-playful-happy-trails™",
+   "title": "Rose, Groundcover, Playful Happy Trails™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2c869dda-9f5a-f111-8432-126ad4ca5ceb_25081OR_..jpg?v=1783430754",
+   "name": "Playful Happy Trails™",
+   "class": "Groundcover",
+   "year": "2021",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644475158777,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-plum-perfect™",
+   "product_id": 10122306781433,
+   "url": "https://edmundsroses.com/products/rose-floribunda-plum-perfect™",
+   "title": "Rose, Floribunda, Plum Perfect™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/e2b3fac9-dd59-f111-8432-126ad4ca5ceb_24613OR_..jpg?v=1783430687",
+   "name": "Plum Perfect™",
+   "class": "Floribunda",
+   "year": "2010",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644470407417,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-pop-art™",
+   "product_id": 10122304717049,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-pop-art™",
+   "title": "Rose, Grandiflora, Pop Art™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/de9714ff-dc59-f111-8432-126ad4ca5ceb_24106BD_..jpg?v=1783430586",
+   "name": "Pop Art™",
+   "class": "Grandiflora",
+   "year": "2020",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644467425529,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-popcorn-drift®",
+   "product_id": 10122308747513,
+   "url": "https://edmundsroses.com/products/rose-groundcover-popcorn-drift®",
+   "title": "Rose, Groundcover, Popcorn Drift®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/40c1a1d4-9f5a-f111-8432-126ad4ca5ceb_25080OR_..jpg?v=1783430752",
+   "name": "Popcorn Drift®",
+   "class": "Groundcover",
+   "year": "2012",
+   "breeder_listed": "Novaflora",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "Zone 4 hardy",
+   "offers": [
+    {
+     "variant_id": 48644474732793,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-pretty-in-pink-eden®",
+   "product_id": 10122311696633,
+   "url": "https://edmundsroses.com/products/rose-climbing-pretty-in-pink-eden®",
+   "title": "Rose, Climbing, Pretty In Pink Eden®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6a40a1fd-de59-f111-8432-126ad4ca5ceb_25579OR_..jpg?v=1783430794",
+   "name": "Pretty In Pink Eden®",
+   "class": "Climbing",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644478632185,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-princesse-charlene-de-monaco®",
+   "product_id": 10122304651513,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-princesse-charlene-de-monaco®",
+   "title": "Rose, Hybrid Tea, Princesse Charlene de Monaco®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/62992c3e-f655-f111-8432-126ad4ca5ceb_24101GP_..jpg?v=1790365317",
+   "name": "Princesse Charlene de Monaco®",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644467359993,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 36.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-princesse-charlene-de-monaco®",
+   "product_id": 10122315530489,
+   "url": "https://edmundsroses.com/products/rose-36-tree-princesse-charlene-de-monaco®",
+   "title": "Rose, 36\" Tree, Princesse Charlene de Monaco®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/fee29686-f655-f111-8432-126ad4ca5ceb_25901BD_..jpg?v=1783431515",
+   "name": "Princesse Charlene de Monaco®",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "2012",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644497867001,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-prom-night™",
+   "product_id": 15259487011065,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-prom-night™",
+   "title": "Rose, Hybrid Tea, Prom Night™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/965f9148-72b7-f111-bb15-12241a88fabd_24114BD_..jpg?v=1790612086",
+   "name": "Prom Night™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 67240333082873,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-purple-aura™",
+   "product_id": 10122306846969,
+   "url": "https://edmundsroses.com/products/rose-floribunda-purple-aura™",
+   "title": "Rose, Floribunda, Purple Aura™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/834417e2-dd59-f111-8432-126ad4ca5ceb_24634BD_..jpg?v=1783430828",
+   "name": "Purple Aura™",
+   "class": "Floribunda",
+   "year": "2025",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644470472953,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-queen-elizabeth",
+   "product_id": 10122304782585,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-queen-elizabeth",
+   "title": "Rose, Grandiflora, Queen Elizabeth",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/ec1ec772-9d5a-f111-8432-126ad4ca5ceb_24120BD_..jpg?v=1783430588",
+   "name": "Queen Elizabeth",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 48644467491065,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-quicksilver™",
+   "product_id": 10122311729401,
+   "url": "https://edmundsroses.com/products/rose-climbing-quicksilver™",
+   "title": "Rose, Climbing, Quicksilver™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/9b7ba703-df59-f111-8432-126ad4ca5ceb_25583OR_..jpg?v=1783430796",
+   "name": "Quicksilver™",
+   "class": "Climbing",
+   "year": "2016",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644478828793,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-rainbow-happy-trails™",
+   "product_id": 10122309075193,
+   "url": "https://edmundsroses.com/products/rose-groundcover-rainbow-happy-trails™",
+   "title": "Rose, Groundcover, Rainbow Happy Trails™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b036c5f2-9f5a-f111-8432-126ad4ca5ceb_25103OR_..jpg?v=1783430757",
+   "name": "Rainbow Happy Trails™",
+   "class": "Groundcover",
+   "year": "2016",
+   "breeder_listed": "Carruth",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644475322617,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 38.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-rainbows-end™",
+   "product_id": 10122307436793,
+   "url": "https://edmundsroses.com/products/rose-miniature-rainbows-end™",
+   "title": "Rose, Miniature, Rainbow's End™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8c4407cb-9e5a-f111-8432-126ad4ca5ceb_24776OR_..jpg?v=1783430720",
+   "name": "Rainbow's End™",
+   "class": "Miniature",
+   "offers": [
+    {
+     "variant_id": 48644472406265,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-raspberry-cupcake™",
+   "product_id": 10122304848121,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-raspberry-cupcake™",
+   "title": "Rose, Hybrid Tea, Raspberry Cupcake™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0495ec84-9d5a-f111-8432-126ad4ca5ceb_24132OR_..jpg?v=1783430593",
+   "name": "Raspberry Cupcake™",
+   "class": "Hybrid Tea",
+   "year": "2023",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644467589369,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-ring-of-fire™",
+   "product_id": 10122304880889,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-ring-of-fire™",
+   "title": "Rose, Hybrid Tea, Ring of Fire™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/6ce1f590-9d5a-f111-8432-126ad4ca5ceb_24152BD_..jpg?v=1783430595",
+   "name": "Ring of Fire™",
+   "class": "Hybrid Tea",
+   "year": "2017",
+   "breeder_listed": "Greenwood",
+   "offers": [
+    {
+     "variant_id": 48644467622137,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-rio-samba",
+   "product_id": 10122304913657,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-rio-samba",
+   "title": "Rose, Hybrid Tea, Rio Samba",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0f8ee89c-9d5a-f111-8432-126ad4ca5ceb_24156BD_..jpg?v=1783430597",
+   "name": "Rio Samba",
+   "class": "Hybrid Tea",
+   "year": "1993",
+   "breeder_listed": "Warriner",
+   "offers": [
+    {
+     "variant_id": 48644467654905,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-rock-roll™",
+   "product_id": 10122304946425,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-rock-roll™",
+   "title": "Rose, Grandiflora, Rock & Roll™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0dd6e3b4-9d5a-f111-8432-126ad4ca5ceb_24160BD_..jpg?v=1783430599",
+   "name": "Rock & Roll™",
+   "class": "Grandiflora",
+   "year": "2009",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644467687673,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-romantica®-ball-gown™",
+   "product_id": 10122314645753,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-romantica®-ball-gown™",
+   "title": "Rose, Hybrid Tea, Romantica® Ball Gown™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/b828f59e-9a5a-f111-8432-126ad4ca5ceb_23532OR_..jpg?v=1783431397",
+   "name": "Romantica® Ball Gown™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644496982265,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-ruby-ruby™",
+   "product_id": 10122307502329,
+   "url": "https://edmundsroses.com/products/rose-miniature-ruby-ruby™",
+   "title": "Rose, Miniature, Ruby Ruby™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/e71517d1-9e5a-f111-8432-126ad4ca5ceb_24781OR_..jpg?v=1783430722",
+   "name": "Ruby Ruby™",
+   "class": "Miniature",
+   "year": "2004",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644472733945,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-scarlet-drift®",
+   "product_id": 15259491041529,
+   "url": "https://edmundsroses.com/products/rose-groundcover-scarlet-drift®",
+   "title": "Rose, Groundcover, Scarlet Drift®.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/134c2148-76b7-f111-bb15-12241a88fabd_25138OR_..jpg?v=1790612073",
+   "name": "Scarlet Drift®",
+   "class": "Groundcover",
+   "offers": [
+    {
+     "variant_id": 67240340717817,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 34.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-scentimental",
+   "product_id": 10122306978041,
+   "url": "https://edmundsroses.com/products/rose-floribunda-scentimental",
+   "title": "Rose, Floribunda, Scentimental",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f4a40aee-dd59-f111-8432-126ad4ca5ceb_24655BD_..jpg?v=1783430693",
+   "name": "Scentimental",
+   "class": "Floribunda",
+   "year": "1997",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644471292153,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-scentuous™",
+   "product_id": 10122309206265,
+   "url": "https://edmundsroses.com/products/rose-shrub-scentuous™",
+   "title": "Rose, Shrub, Scentuous™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/463dd1f8-9f5a-f111-8432-126ad4ca5ceb_25141BD_..jpg?v=1783430759",
+   "name": "Scentuous™",
+   "class": "Shrub",
+   "year": "2020",
+   "breeder_listed": "Evers",
+   "offers": [
+    {
+     "variant_id": 48644475486457,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-secret™",
+   "product_id": 10122305077497,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-secret™",
+   "title": "Rose, Hybrid Tea, Secret™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5f0536d3-9d5a-f111-8432-126ad4ca5ceb_24188BD_..jpg?v=1783430604",
+   "name": "Secret™",
+   "class": "Hybrid Tea",
+   "year": "1994",
+   "breeder_listed": "Tracy",
+   "offers": [
+    {
+     "variant_id": 48644467884281,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-sexy-rexy",
+   "product_id": 10122307010809,
+   "url": "https://edmundsroses.com/products/rose-floribunda-sexy-rexy",
+   "title": "Rose, Floribunda, Sexy Rexy",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a33125fa-dd59-f111-8432-126ad4ca5ceb_24658BD_..jpg?v=1783430695",
+   "name": "Sexy Rexy",
+   "class": "Floribunda",
+   "year": "1984",
+   "breeder_listed": "McGredy",
+   "offers": [
+    {
+     "variant_id": 48644471324921,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-shania-twain",
+   "product_id": 15259487305977,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-shania-twain",
+   "title": "Rose, Hybrid Tea, Shania Twain.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2ad59572-72b7-f111-bb15-12241a88fabd_24191BD_..jpg?v=1790612088",
+   "name": "Shania Twain",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 67240333771001,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-sheer-bliss",
+   "product_id": 10122305110265,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-sheer-bliss",
+   "title": "Rose, Hybrid Tea, Sheer Bliss",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f898a5d9-9d5a-f111-8432-126ad4ca5ceb_24192BD_..jpg?v=1783430606",
+   "name": "Sheer Bliss",
+   "class": "Hybrid Tea",
+   "year": "1987",
+   "breeder_listed": "Warriner",
+   "offers": [
+    {
+     "variant_id": 48644467917049,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 41.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-sheilas-perfume",
+   "product_id": 10122307043577,
+   "url": "https://edmundsroses.com/products/rose-floribunda-sheilas-perfume",
+   "title": "Rose, Floribunda, Sheila's Perfume",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a2864606-de59-f111-8432-126ad4ca5ceb_24661BD_..jpg?v=1783430697",
+   "name": "Sheila's Perfume",
+   "class": "Floribunda",
+   "year": "1985",
+   "breeder_listed": "Sheridan",
+   "offers": [
+    {
+     "variant_id": 48644471488761,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-shirleys-bouquet™",
+   "product_id": 10122305175801,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-shirleys-bouquet™",
+   "title": "Rose, Hybrid Tea, Shirley's Bouquet™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/aa93d3e5-9d5a-f111-8432-126ad4ca5ceb_24193BD_..jpg?v=1783430609",
+   "name": "Shirley's Bouquet™",
+   "class": "Hybrid Tea",
+   "year": "2015",
+   "breeder_listed": "Rosaries Orard",
+   "offers": [
+    {
+     "variant_id": 48644468146425,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-south-africa®",
+   "product_id": 10122307076345,
+   "url": "https://edmundsroses.com/products/rose-floribunda-south-africa®",
+   "title": "Rose, Floribunda, South Africa®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/f2c7450c-de59-f111-8432-126ad4ca5ceb_24668OR_..jpg?v=1783430700",
+   "name": "South Africa®",
+   "class": "Floribunda",
+   "year": "2002",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644471521529,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-st-patrick®",
+   "product_id": 10122305241337,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-st-patrick®",
+   "title": "Rose, Hybrid Tea, St. Patrick®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7983da03-9e5a-f111-8432-126ad4ca5ceb_24206BD_..jpg?v=1783430611",
+   "name": "St. Patrick®",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644468211961,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-stephen-rulo",
+   "product_id": 10122305208569,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-stephen-rulo",
+   "title": "Rose, Grandiflora, Stephen Rulo",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/36a8e7f7-9d5a-f111-8432-126ad4ca5ceb_24205BD_..jpg?v=1783430821",
+   "name": "Stephen Rulo",
+   "class": "Grandiflora",
+   "year": "2007",
+   "breeder_listed": "Chaney",
+   "offers": [
+    {
+     "variant_id": 48644468179193,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 37.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-stiletto™",
+   "product_id": 10122305306873,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-stiletto™",
+   "title": "Rose, Hybrid Tea, Stiletto™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/223e050a-9e5a-f111-8432-126ad4ca5ceb_24209BD_..jpg?v=1783430613",
+   "name": "Stiletto™",
+   "class": "Hybrid Tea",
+   "year": "2020",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644468343033,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-strike-it-rich®",
+   "product_id": 10122305339641,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-strike-it-rich®",
+   "title": "Rose, Grandiflora, Strike It Rich®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0fd31216-9e5a-f111-8432-126ad4ca5ceb_24210BD_..jpg?v=1783430616",
+   "name": "Strike It Rich®",
+   "class": "Grandiflora",
+   "year": "2007",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644468375801,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-minature-sugar-candy-rose™",
+   "product_id": 15259489894649,
+   "url": "https://edmundsroses.com/products/rose-minature-sugar-candy-rose™",
+   "title": "Rose, Minature, Sugar Candy Rose™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/00bc8a83-75b7-f111-bb15-12241a88fabd_24780OR_..jpg?v=1790612078",
+   "name": "Sugar Candy Rose™",
+   "class": "Minature",
+   "offers": [
+    {
+     "variant_id": 67240336392441,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-sugar-moon™",
+   "product_id": 10122305372409,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-sugar-moon™",
+   "title": "Rose, Hybrid Tea, Sugar Moon™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/8331070b-dd59-f111-8432-126ad4ca5ceb_24213BD_..jpg?v=1783430618",
+   "name": "Sugar Moon™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644468408569,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 36.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-sugar-moon™",
+   "product_id": 10122315858169,
+   "url": "https://edmundsroses.com/products/rose-36-tree-sugar-moon™",
+   "title": "Rose, 36\" Tree, Sugar Moon™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/5bb4c2d9-df59-f111-8432-126ad4ca5ceb_25948BD_..jpg?v=1783431477",
+   "name": "Sugar Moon™",
+   "form": "36″ Tree",
+   "class": "",
+   "offers": [
+    {
+     "variant_id": 48644498194681,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-summer-romance™",
+   "product_id": 10122307109113,
+   "url": "https://edmundsroses.com/products/rose-floribunda-summer-romance™",
+   "title": "Rose, Floribunda, Summer Romance™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/63e78518-de59-f111-8432-126ad4ca5ceb_24671OR_..jpg?v=1783430702",
+   "name": "Summer Romance™",
+   "class": "Floribunda",
+   "year": "2013",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644471554297,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-sunbelt®-crazy-love™",
+   "product_id": 10122299310329,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-sunbelt®-crazy-love™",
+   "title": "Rose, Grandiflora, Sunbelt® Crazy Love™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2cf7123c-9b5a-f111-8432-126ad4ca5ceb_23624OR_..jpg?v=1783430451",
+   "name": "Sunbelt® Crazy Love™",
+   "class": "Grandiflora",
+   "year": "2015",
+   "breeder_listed": "Kordes®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644460511481,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-sunbelt®-savannah™",
+   "product_id": 10122305044729,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-sunbelt®-savannah™",
+   "title": "Rose, Hybrid Tea, Sunbelt® Savannah™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2e10fdc6-9d5a-f111-8432-126ad4ca5ceb_24179OR_..jpg?v=1783430602",
+   "name": "Sunbelt® Savannah™",
+   "class": "Hybrid Tea",
+   "year": "2013",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644467851513,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-miniature-sunblaze®-bridal",
+   "product_id": 10122307535097,
+   "url": "https://edmundsroses.com/products/rose-miniature-sunblaze®-bridal",
+   "title": "Rose, Miniature, Sunblaze® Bridal",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/733529dd-9e5a-f111-8432-126ad4ca5ceb_24782OR_..jpg?v=1783430725",
+   "name": "Sunblaze® Bridal",
+   "class": "Miniature",
+   "year": "1996",
+   "breeder_listed": "Meilland®",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644472766713,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-surfer-girl™",
+   "product_id": 15259489534201,
+   "url": "https://edmundsroses.com/products/rose-floribunda-surfer-girl™",
+   "title": "Rose, Floribunda, Surfer Girl™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/3414e651-75b7-f111-bb15-12241a88fabd_24678BD_..jpg?v=1790612091",
+   "name": "Surfer Girl™",
+   "class": "Floribunda",
+   "offers": [
+    {
+     "variant_id": 67240336097529,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 32.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-groundcover-sweet-drift®",
+   "product_id": 10122309435641,
+   "url": "https://edmundsroses.com/products/rose-groundcover-sweet-drift®",
+   "title": "Rose, Groundcover, Sweet Drift®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/1913ef16-a05a-f111-8432-126ad4ca5ceb_25158OR_..jpg?v=1783430761",
+   "name": "Sweet Drift®",
+   "class": "Groundcover",
+   "year": "2009",
+   "breeder_listed": "Meilland®",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "Zone 4 hardy",
+   "offers": [
+    {
+     "variant_id": 48644475715833,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 38.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-sweet-mademoiselle™",
+   "product_id": 10122305437945,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-sweet-mademoiselle™",
+   "title": "Rose, Hybrid Tea, Sweet Mademoiselle™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2edc2b34-9e5a-f111-8432-126ad4ca5ceb_24228OR_..jpg?v=1783430623",
+   "name": "Sweet Mademoiselle™",
+   "class": "Hybrid Tea",
+   "year": "2018",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644468539641,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-sweet-spirit™",
+   "product_id": 10122314842361,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-sweet-spirit™",
+   "title": "Rose, Grandiflora, Sweet Spirit™.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/1b2ea444-dc9b-f111-bb13-12241a88fabd_24224_._d77163f9-627e-49ba-b7ab-dfaa9a500eea.jpg?v=1790688608",
+   "name": "Sweet Spirit™",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 67249788420345,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 36.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-tangerine-skies™",
+   "product_id": 10122311762169,
+   "url": "https://edmundsroses.com/products/rose-climbing-tangerine-skies™",
+   "title": "Rose, Climbing, Tangerine Skies™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/1a9af033-df59-f111-8432-126ad4ca5ceb_25643OR_..jpg?v=1783430798",
+   "name": "Tangerine Skies™",
+   "class": "Climbing",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644478894329,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-shrub-the-fairy",
+   "product_id": 10122309632249,
+   "url": "https://edmundsroses.com/products/rose-shrub-the-fairy",
+   "title": "Rose, Shrub, The Fairy",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/0d2d682f-a05a-f111-8432-126ad4ca5ceb_25173OR_..jpg?v=1783430768",
+   "name": "The Fairy",
+   "class": "Shrub",
+   "year": "1932",
+   "breeder_listed": "Bentall",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "Zone 5 hardy",
+   "offers": [
+    {
+     "variant_id": 48644476272889,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-the-mccartney-rose™",
+   "product_id": 10122305503481,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-the-mccartney-rose™",
+   "title": "Rose, Hybrid Tea, The McCartney Rose™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/cdaa2f3a-9e5a-f111-8432-126ad4ca5ceb_24234BD_..jpg?v=1783430626",
+   "name": "The McCartney Rose™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644468605177,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-tiffany",
+   "product_id": 10122305634553,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-tiffany",
+   "title": "Rose, Hybrid Tea, Tiffany",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/27344952-9e5a-f111-8432-126ad4ca5ceb_24240BD_..jpg?v=1783430630",
+   "name": "Tiffany",
+   "class": "Hybrid Tea",
+   "year": "1954",
+   "breeder_listed": "Lindquist",
+   "offers": [
+    {
+     "variant_id": 48644468703481,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-tineke",
+   "product_id": 10122305732857,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-tineke",
+   "title": "Rose, Hybrid Tea, Tineke",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/a7d24e58-9e5a-f111-8432-126ad4ca5ceb_24242BD_..jpg?v=1783430633",
+   "name": "Tineke",
+   "class": "Hybrid Tea",
+   "year": "1990",
+   "breeder_listed": "Select Roses B.V.",
+   "offers": [
+    {
+     "variant_id": 48644468801785,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-top-cream™",
+   "product_id": 10122305863929,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-top-cream™",
+   "title": "Rose, Hybrid Tea, Top Cream™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/13ab6f6a-9e5a-f111-8432-126ad4ca5ceb_24247OR_..jpg?v=1783430638",
+   "name": "Top Cream™",
+   "class": "Hybrid Tea",
+   "offers": [
+    {
+     "variant_id": 48644469063929,
+     "label": "Bareroot, Own Root",
+     "size": "Bare root",
+     "root": "OR",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-triple-knock-out®",
+   "product_id": 15259487764729,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-triple-knock-out®",
+   "title": "Rose, Grandiflora, Triple Knock Out®.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/64bbb29f-72b7-f111-bb15-12241a88fabd_24246OR_..jpg?v=1790612075",
+   "name": "Triple Knock Out®",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 67240334229753,
+     "label": "",
+     "size": "",
+     "root": "OR",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-tropical-lightning",
+   "product_id": 15259492155641,
+   "url": "https://edmundsroses.com/products/rose-climbing-tropical-lightning",
+   "title": "Rose, Climbing, Tropical Lightning.",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2b293bae-76b7-f111-bb15-12241a88fabd_25646BD_..jpg?v=1790612129",
+   "name": "Tropical Lightning",
+   "class": "Climbing",
+   "offers": [
+    {
+     "variant_id": 67240341831929,
+     "label": "",
+     "size": "",
+     "root": "?",
+     "root_source": "unknown",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-tropicana",
+   "product_id": 10122305798393,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-tropicana",
+   "title": "Rose, Hybrid Tea, Tropicana",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/49681311-dd59-f111-8432-126ad4ca5ceb_24244BD_..jpg?v=1783430636",
+   "name": "Tropicana",
+   "class": "Hybrid Tea",
+   "year": "1963",
+   "breeder_listed": "Tantau",
+   "offers": [
+    {
+     "variant_id": 48644468867321,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 42.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-tropicana",
+   "product_id": 10122315923705,
+   "url": "https://edmundsroses.com/products/rose-36-tree-tropicana",
+   "title": "Rose, 36\" Tree, Tropicana",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/2933b1eb-df59-f111-8432-126ad4ca5ceb_25971BD_..jpg?v=1783431479",
+   "name": "Tropicana",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "1963",
+   "breeder_listed": "Tantau",
+   "offers": [
+    {
+     "variant_id": 48644498260217,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-grandiflora-twilight-zone-1",
+   "product_id": 15260772368633,
+   "url": "https://edmundsroses.com/products/rose-grandiflora-twilight-zone-1",
+   "title": "Rose, Grandiflora, Twilight Zone",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/141b9eb4-db9b-f111-bb13-12241a88fabd_24245_._46afd101-5996-4d5e-8ff9-95ec3c442f06.jpg?v=1790634461",
+   "name": "Twilight Zone",
+   "class": "Grandiflora",
+   "offers": [
+    {
+     "variant_id": 67242806771961,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-vavoom™",
+   "product_id": 10122307272953,
+   "url": "https://edmundsroses.com/products/rose-floribunda-vavoom™",
+   "title": "Rose, Floribunda, Vavoom™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/7fc1ac3c-de59-f111-8432-126ad4ca5ceb_24690BD_..jpg?v=1783430710",
+   "name": "Vavoom™",
+   "class": "Floribunda",
+   "year": "2007",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644472176889,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "rose-36-tree-vavoom™",
+   "product_id": 10122315956473,
+   "url": "https://edmundsroses.com/products/rose-36-tree-vavoom™",
+   "title": "Rose, 36\" Tree, Vavoom™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/668c9d9e-f655-f111-8432-126ad4ca5ceb_25983BD_..jpg?v=1783431481",
+   "name": "Vavoom™",
+   "form": "36″ Tree",
+   "class": "",
+   "year": "2007",
+   "breeder_listed": "Carruth",
+   "offers": [
+    {
+     "variant_id": 48644498292985,
+     "label": "",
+     "size": "36″ Tree",
+     "root": "G",
+     "root_source": "page",
+     "price": 97.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-floribunda-violets-pride™",
+   "product_id": 10122307240185,
+   "url": "https://edmundsroses.com/products/rose-floribunda-violets-pride™",
+   "title": "Rose, Floribunda, Violet's Pride™",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/e2568f30-de59-f111-8432-126ad4ca5ceb_24689BD_..jpg?v=1783430707",
+   "name": "Violet's Pride™",
+   "class": "Floribunda",
+   "year": "2017",
+   "breeder_listed": "Bédard",
+   "offers": [
+    {
+     "variant_id": 48644471881977,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 44.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-voodoo",
+   "product_id": 10122305929465,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-voodoo",
+   "title": "Rose, Hybrid Tea, Voodoo",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/36ea8f7c-9e5a-f111-8432-126ad4ca5ceb_24255BD_..jpg?v=1783430642",
+   "name": "Voodoo",
+   "class": "Hybrid Tea",
+   "year": "1986",
+   "breeder_listed": "Christensen",
+   "offers": [
+    {
+     "variant_id": 48644469129465,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-westerland",
+   "product_id": 10122311794937,
+   "url": "https://edmundsroses.com/products/rose-climbing-westerland",
+   "title": "Rose, Climbing, Westerland",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/9df7073a-df59-f111-8432-126ad4ca5ceb_25670BD_..jpg?v=1783430800",
+   "name": "Westerland",
+   "class": "Climbing",
+   "year": "1970",
+   "breeder_listed": "Kordes®",
+   "offers": [
+    {
+     "variant_id": 48644478927097,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-hybrid-tea-yves-piaget®",
+   "product_id": 10122305995001,
+   "url": "https://edmundsroses.com/products/rose-hybrid-tea-yves-piaget®",
+   "title": "Rose, Hybrid Tea, Yves Piaget®",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/98e39b8e-9e5a-f111-8432-126ad4ca5ceb_24285BD_..jpg?v=1783430647",
+   "name": "Yves Piaget®",
+   "class": "Hybrid Tea",
+   "year": "1989",
+   "breeder_listed": "Meilland®",
+   "offers": [
+    {
+     "variant_id": 48644469227769,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 39.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-climbing-zephirine-drouhin-1",
+   "product_id": 15261014786297,
+   "url": "https://edmundsroses.com/products/rose-climbing-zephirine-drouhin-1",
+   "title": "Rose, Climbing, Zephirine Drouhin",
+   "image": "https://cdn.shopify.com/s/files/1/0816/9829/1961/files/c4ad9bf6-8abb-f111-bb15-12241a88fabd_25689_..jpg?v=1790634482",
+   "name": "Zephirine Drouhin",
+   "class": "Climbing",
+   "offers": [
+    {
+     "variant_id": 67242812211449,
+     "label": "Bareroot, Budded",
+     "size": "Bare root",
+     "root": "G",
+     "root_source": "page",
+     "price": 33.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  }
+ ]
+}

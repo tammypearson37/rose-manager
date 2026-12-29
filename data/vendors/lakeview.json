@@ -1,0 +1,5499 @@
+{
+ "vendor": "lakeview",
+ "name": "Lakeview Roses",
+ "url": "https://lakeviewroses.com",
+ "currency": "CAD",
+ "prices_checked_at": "2026-12-29T15:02:15+00:00",
+ "details_checked_at": null,
+ "listings": [
+  {
+   "handle": "a-lady-never-tells",
+   "product_id": 8244424212615,
+   "url": "https://lakeviewroses.com/products/a-lady-never-tells",
+   "title": "A Lady Never Tells",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/a-lady-never-tells_IMG_1696.jpg?v=1767905019",
+   "name": "A Lady Never Tells",
+   "class": "Hybrid Tea",
+   "year": "2018",
+   "breeder_listed": "Jalbert",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43363603742855,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "about-face",
+   "product_id": 8244449935495,
+   "url": "https://lakeviewroses.com/products/about-face",
+   "title": "About Face®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/AboutFace_ec7b140c-a812-429b-bbb3-7659e9f0f1fd.jpg?v=1767900692",
+   "name": "About Face®",
+   "class": "Grandiflora",
+   "year": "2005",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43363758047367,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "acropolis",
+   "product_id": 8776792572039,
+   "url": "https://lakeviewroses.com/products/acropolis",
+   "title": "Acropolis™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Acropolis_9.jpg?v=1788987689",
+   "name": "Acropolis™",
+   "class": "Shrub",
+   "year": "2002",
+   "breeder_listed": "Meilland",
+   "breeder_code": "MEIcrado",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727194316935,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "ac-navy-lady",
+   "product_id": 8261238128775,
+   "url": "https://lakeviewroses.com/products/ac-navy-lady",
+   "title": "AC™ Navy Lady",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/AcNavyLady_2013.jpg?v=1767905085",
+   "name": "AC™ Navy Lady",
+   "class": "Shrub",
+   "year": "2010",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 43437930741895,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "alaiza",
+   "product_id": 8244450033799,
+   "url": "https://lakeviewroses.com/products/alaiza",
+   "title": "Alaiza",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Alaiza_35fc5443-9972-41f9-888c-10b16eb43aca.jpg?v=1767815885",
+   "name": "Alaiza",
+   "class": "Hybrid Tea",
+   "year": "2020",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALalaiza",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43363758276743,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "all-dressed-up",
+   "product_id": 8244451475591,
+   "url": "https://lakeviewroses.com/products/all-dressed-up",
+   "title": "All Dressed Up™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/all_dressed_up_5584.jpg?v=1787760871",
+   "name": "All Dressed Up™",
+   "class": "Grandiflora",
+   "year": "2019",
+   "breeder_listed": "Christian Bédard",
+   "breeder_code": "WEKgrasucejuc",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43363762897031,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "angela",
+   "product_id": 8776792637575,
+   "url": "https://lakeviewroses.com/products/angela",
+   "title": "Angela®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/angela_5647.jpg?v=1788532292",
+   "name": "Angela®",
+   "class": "Floribunda",
+   "year": "1984",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORday",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727194349703,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "anglia-love",
+   "product_id": 8244451508359,
+   "url": "https://lakeviewroses.com/products/anglia-love",
+   "title": "Anglia Love",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/AngliaLove.jpg?v=1761227705",
+   "name": "Anglia Love",
+   "class": "Floribunda",
+   "year": "2017",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALlove",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43363762929799,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "anne-marie",
+   "product_id": 8244451541127,
+   "url": "https://lakeviewroses.com/products/anne-marie",
+   "title": "Anne Marie",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/AnneMarie.jpg?v=1767815347",
+   "name": "Anne Marie",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43363762962567,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "florentina-arborose",
+   "product_id": 8259970859143,
+   "url": "https://lakeviewroses.com/products/florentina-arborose",
+   "title": "Arborose® Florentina™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Florentina_1.jpg?v=1762374219",
+   "name": "Arborose® Florentina™",
+   "class": "Climber",
+   "year": "2017",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773741703,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "hella",
+   "product_id": 8259971252359,
+   "url": "https://lakeviewroses.com/products/hella",
+   "title": "Arborose® Hella™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Hella.jpg?v=1767808714",
+   "name": "Arborose® Hella™",
+   "class": "Climber",
+   "year": "2011",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774298759,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "arborose-honeymoon",
+   "product_id": 8776792801415,
+   "url": "https://lakeviewroses.com/products/arborose-honeymoon",
+   "title": "Arborose® Honeymoon™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Honeymoon_1.jpg?v=1787761267",
+   "name": "Arborose® Honeymoon™",
+   "class": "Climber",
+   "year": "2017",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORhemtra",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727194480775,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "arborose-jasmina",
+   "product_id": 8776792834183,
+   "url": "https://lakeviewroses.com/products/arborose-jasmina",
+   "title": "Arborose® Jasmina™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Jasmina_3.jpg?v=1787761278",
+   "name": "Arborose® Jasmina™",
+   "class": "Climber",
+   "year": "2005",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727194579079,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "arborose-kiss-me-kate",
+   "product_id": 8776792899719,
+   "url": "https://lakeviewroses.com/products/arborose-kiss-me-kate",
+   "title": "Arborose® Kiss Me Kate™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Kiss_Me_Kate_4.jpg?v=1787761313",
+   "name": "Arborose® Kiss Me Kate™",
+   "class": "Climber",
+   "year": "2016",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORnagelio",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727194611847,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "arborose-moonlight",
+   "product_id": 8776792932487,
+   "url": "https://lakeviewroses.com/products/arborose-moonlight",
+   "title": "Arborose® Moonlight™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Kordes_Moonlight_2.jpg?v=1787761277",
+   "name": "Arborose® Moonlight™",
+   "class": "Climber",
+   "year": "2004",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORklemol",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727194644615,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "arborose-peach-melba",
+   "product_id": 8776792965255,
+   "url": "https://lakeviewroses.com/products/arborose-peach-melba",
+   "title": "Arborose® Peach Melba®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Peach_Melba_111.jpg?v=1787761748",
+   "name": "Arborose® Peach Melba®",
+   "class": "Climber",
+   "year": "2018",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORmelpea",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727194677383,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "quicksilver-arborose",
+   "product_id": 8259972235399,
+   "url": "https://lakeviewroses.com/products/quicksilver-arborose",
+   "title": "Arborose® Quicksilver™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Quicksilver_5.jpg?v=1767805534",
+   "name": "Arborose® Quicksilver™",
+   "class": "Climber",
+   "year": "2016",
+   "breeder_listed": "Kordes",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43434780950663,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "tangerine-skies",
+   "product_id": 8261240619143,
+   "url": "https://lakeviewroses.com/products/tangerine-skies",
+   "title": "Arborose® Tangerine Skies™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TangerineSkies.jpg?v=1762542505",
+   "name": "Arborose® Tangerine Skies™",
+   "class": "Climber",
+   "year": "2017",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437935493255,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "aurora-borealis",
+   "product_id": 8727085940871,
+   "url": "https://lakeviewroses.com/products/aurora-borealis",
+   "title": "Aurora Borealis®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Aurora_Borealis_2.jpg?v=1787352040",
+   "name": "Aurora Borealis®",
+   "class": "Shrub",
+   "year": "2021",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 45517478658183,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "belindas-blush",
+   "product_id": 8244451573895,
+   "url": "https://lakeviewroses.com/products/belindas-blush",
+   "title": "Belinda's Blush™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/BelindasBlush.jpg?v=1761227856",
+   "name": "Belinda's Blush™",
+   "class": "Shrub",
+   "year": "2015",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43363762995335,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "belle-danielle",
+   "product_id": 8244451606663,
+   "url": "https://lakeviewroses.com/products/belle-danielle",
+   "title": "Belle Danielle",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/BelleDanielle.jpg?v=1761227850",
+   "name": "Belle Danielle",
+   "class": "Floribunda",
+   "year": "1999",
+   "breeder_listed": "Fryer's Roses",
+   "breeder_code": "FRYdabble",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43363763028103,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "beloved",
+   "product_id": 8244451639431,
+   "url": "https://lakeviewroses.com/products/beloved",
+   "title": "Beloved",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Beloved_ce7406d0-45d9-40d7-93d2-fc3b3086fbf9.jpg?v=1768235247",
+   "name": "Beloved",
+   "class": "Hybrid Tea",
+   "year": "2015",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALclassic",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43363763060871,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "bentheimer-gold",
+   "product_id": 8776793063559,
+   "url": "https://lakeviewroses.com/products/bentheimer-gold",
+   "title": "Bentheimer Gold™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Bentheimer_Gold_1.jpg?v=1787770971",
+   "name": "Bentheimer Gold™",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORbentgol",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727194906759,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "berry-fragrant-showpiece",
+   "product_id": 8667152875655,
+   "url": "https://lakeviewroses.com/products/berry-fragrant-showpiece",
+   "title": "Berry Fragrant Showpiece™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/BerryShowpeice_2.jpg?v=1783711939",
+   "name": "Berry Fragrant Showpiece™",
+   "class": "Shrub",
+   "year": "2016",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45206948085895,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "beverly-anne-clay",
+   "product_id": 8244888928391,
+   "url": "https://lakeviewroses.com/products/beverly-anne-clay",
+   "title": "Beverly Anne Clay",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/BeverlyAnneClay.jpg?v=1767814333",
+   "name": "Beverly Anne Clay",
+   "class": "Grandiflora",
+   "year": "2019",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALcitrus",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43365427675271,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "blush-fragrant-showpiece",
+   "product_id": 8667155923079,
+   "url": "https://lakeviewroses.com/products/blush-fragrant-showpiece",
+   "title": "Blush Fragrant Showpiece™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/blush2.webp?v=1783713076",
+   "name": "Blush Fragrant Showpiece™",
+   "class": "Shrub",
+   "year": "2020",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45207503044743,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "bolero",
+   "product_id": 8261238259847,
+   "url": "https://lakeviewroses.com/products/bolero",
+   "title": "Bolero™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Bolero_Bloom_001.jpg?v=1790182091",
+   "name": "Bolero™",
+   "class": "Floribunda",
+   "year": "2004",
+   "breeder_listed": "Meilland",
+   "breeder_code": "MEIdelweis",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437931397255,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "bonica",
+   "product_id": 8776793194631,
+   "url": "https://lakeviewroses.com/products/bonica",
+   "title": "Bonica®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Bonica_002.jpg?v=1787760917",
+   "name": "Bonica®",
+   "class": "Shrub",
+   "year": "1983",
+   "breeder_listed": "Meilland",
+   "breeder_code": "MEIdomonac",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727195037831,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "boscobel",
+   "product_id": 8261238292615,
+   "url": "https://lakeviewroses.com/products/boscobel",
+   "title": "Boscobel™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Boscobel.jpg?v=1762539806",
+   "name": "Boscobel™",
+   "class": "Shrub",
+   "year": "2012",
+   "breeder_listed": "David Austin",
+   "breeder_code": "AUScousin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437931430023,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "burning-glow",
+   "product_id": 8776793260167,
+   "url": "https://lakeviewroses.com/products/burning-glow",
+   "title": "Burning Glow",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/burning_glow_6170.jpg?v=1787939917",
+   "name": "Burning Glow",
+   "class": "Floribunda",
+   "year": "1990",
+   "breeder_listed": "Poulsen",
+   "breeder_code": "POUlglo",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727195267207,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "canada-blooms",
+   "product_id": 8776793292935,
+   "url": "https://lakeviewroses.com/products/canada-blooms",
+   "title": "Canada Blooms",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/CanadaBloomsRose_2019.jpg?v=1788533028",
+   "name": "Canada Blooms",
+   "class": "Hybrid Tea",
+   "year": "2014",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727195299975,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "canadian-glory",
+   "product_id": 8776793325703,
+   "url": "https://lakeviewroses.com/products/canadian-glory",
+   "title": "Canadian Glory™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/canadian_glory_6300.jpg?v=1787939917",
+   "name": "Canadian Glory™",
+   "class": "Shrub",
+   "year": "2021",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALglory",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727195332743,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "canadian-shield",
+   "product_id": 8744855109767,
+   "url": "https://lakeviewroses.com/products/canadian-shield",
+   "title": "Canadian Shield®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Canadian_Sheild_5.jpg?v=1787346566",
+   "name": "Canadian Shield®",
+   "class": "Shrub",
+   "year": "2021",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 45556897382535,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "canadian-white-star",
+   "product_id": 8259969908871,
+   "url": "https://lakeviewroses.com/products/canadian-white-star",
+   "title": "Canadian White Star®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/CanadianWhiteStar.jpg?v=1767904090",
+   "name": "Canadian White Star®",
+   "class": "Hybrid Tea",
+   "year": "1980",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434772430983,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "candelabra",
+   "product_id": 8776793424007,
+   "url": "https://lakeviewroses.com/products/candelabra",
+   "title": "Candelabra®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/candelabra_5672.jpg?v=1787939923",
+   "name": "Candelabra®",
+   "class": "Grandiflora",
+   "year": "1999",
+   "breeder_code": "JACcingo",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727195529351,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "caramel-kiss",
+   "product_id": 8776793489543,
+   "url": "https://lakeviewroses.com/products/caramel-kiss",
+   "title": "Caramel Kiss™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Caramel_Kiss.jpg?v=1787939910",
+   "name": "Caramel Kiss™",
+   "class": "Hybrid Tea",
+   "year": "2022",
+   "breeder_listed": "Jalbert",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727195594887,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "catherine-hershey",
+   "product_id": 8259969974407,
+   "url": "https://lakeviewroses.com/products/catherine-hershey",
+   "title": "Catherine Hershey™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/CatherineHershey.jpg?v=1762368692",
+   "name": "Catherine Hershey™",
+   "class": "Floribunda",
+   "year": "2020",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434772562055,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "celestial-night",
+   "product_id": 8261238358151,
+   "url": "https://lakeviewroses.com/products/celestial-night",
+   "title": "Celestial Night®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/CelestialNight_7c94f03b-5c19-4381-a18b-deed8affaedc.jpg?v=1767813272",
+   "name": "Celestial Night®",
+   "class": "Floribunda",
+   "year": "2017",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437931528327,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "champagne-fragrant-showpiece",
+   "product_id": 8667164573831,
+   "url": "https://lakeviewroses.com/products/champagne-fragrant-showpiece",
+   "title": "Champagne Fragrant Showpiece™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Rose-Showpiece-Champagne.jpg?v=1791476198",
+   "name": "Champagne Fragrant Showpiece™",
+   "class": "Shrub",
+   "year": "2024",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45208692850823,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "champlain",
+   "product_id": 8261238456455,
+   "url": "https://lakeviewroses.com/products/champlain",
+   "title": "Champlain",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Champlain_6966.jpg?v=1767813226",
+   "name": "Champlain",
+   "class": "Shrub",
+   "year": "1982",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437931856007,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "chandos-beauty",
+   "product_id": 8259970072711,
+   "url": "https://lakeviewroses.com/products/chandos-beauty",
+   "title": "Chandos Beauty",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/chandosbeauty_7ed825fe-6418-4c09-9abf-88f01032ac09.jpg?v=1767905368",
+   "name": "Chandos Beauty",
+   "class": "Hybrid Tea",
+   "year": "2005",
+   "breeder_listed": "Harkness",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434772725895,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "chinook-sunrise",
+   "product_id": 8744793669767,
+   "url": "https://lakeviewroses.com/products/chinook-sunrise",
+   "title": "Chinook Sunrise®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/chinook_sunrise_5026.jpg?v=1787337747",
+   "name": "Chinook Sunrise®",
+   "class": "Shrub",
+   "year": "2021",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 45556660797575,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "cinco-de-mayo",
+   "product_id": 8776793620615,
+   "url": "https://lakeviewroses.com/products/cinco-de-mayo",
+   "title": "Cinco de Mayo™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/cinco_de_mayo_7563.jpg?v=1791485055",
+   "name": "Cinco de Mayo™",
+   "class": "Floribunda",
+   "year": "2009",
+   "breeder_listed": "Weeks Roses",
+   "breeder_code": "WEKcobeju",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727195758727,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "bordeaux-citiscape",
+   "product_id": 8259969843335,
+   "url": "https://lakeviewroses.com/products/bordeaux-citiscape",
+   "title": "Citiscape® Bordeaux™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Bordeaux_5.jpg?v=1767814196",
+   "name": "Citiscape® Bordeaux™",
+   "class": "Floribunda",
+   "year": "2016",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORelamba",
+   "offers": [
+    {
+     "variant_id": 43434772299911,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "city-of-windsor",
+   "product_id": 8776793653383,
+   "url": "https://lakeviewroses.com/products/city-of-windsor",
+   "title": "City of Windsor",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/city_of_windsor_43c55e77-48d3-4370-8d8f-40b5d85570dc.jpg?v=1791471529",
+   "name": "City of Windsor",
+   "class": "Hybrid Tea",
+   "year": "1991",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORmiach",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727195791495,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "coconut-ice",
+   "product_id": 8776793686151,
+   "url": "https://lakeviewroses.com/products/coconut-ice",
+   "title": "Coconut Ice™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Coconut_Ice_2.jpg?v=1787768781",
+   "name": "Coconut Ice™",
+   "class": "Grandiflora",
+   "year": "2010",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORallister",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727195922567,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "coral-dawn",
+   "product_id": 8776793751687,
+   "url": "https://lakeviewroses.com/products/coral-dawn",
+   "title": "Coral Dawn",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/coral_dawn_5615.jpg?v=1787939923",
+   "name": "Coral Dawn",
+   "class": "Climber",
+   "year": "1952",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727195988103,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "cosmic-clouds",
+   "product_id": 8333852049543,
+   "url": "https://lakeviewroses.com/products/cosmic-clouds",
+   "title": "Cosmic Clouds™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/CosmicClouds_2.webp?v=1767901345",
+   "name": "Cosmic Clouds™",
+   "class": "Shrub",
+   "year": "2003",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43743121080455,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "crown-princess-margareta",
+   "product_id": 8259970171015,
+   "url": "https://lakeviewroses.com/products/crown-princess-margareta",
+   "title": "Crown Princess Margareta®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/CrownPrincessMargareta.jpg?v=1762368714",
+   "name": "Crown Princess Margareta®",
+   "class": "Shrub",
+   "year": "2007",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434772824199,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "darcey-bussell",
+   "product_id": 8261238554759,
+   "url": "https://lakeviewroses.com/products/darcey-bussell",
+   "title": "Darcey Bussell™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DarceyBussell_3.jpg?v=1767903272",
+   "name": "Darcey Bussell™",
+   "class": "Shrub",
+   "year": "2006",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437932052615,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "day-breaker",
+   "product_id": 8776793817223,
+   "url": "https://lakeviewroses.com/products/day-breaker",
+   "title": "Day Breaker™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/day_breaker_5720.jpg?v=1787939918",
+   "name": "Day Breaker™",
+   "class": "Floribunda",
+   "year": "2004",
+   "breeder_listed": "Fryer's Roses",
+   "breeder_code": "FRYcentury",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727196053639,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "dee-lish",
+   "product_id": 8259970302087,
+   "url": "https://lakeviewroses.com/products/dee-lish",
+   "title": "Dee-Lish®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DeeLish_Blooms_008.jpg?v=1768240061",
+   "name": "Dee-Lish®",
+   "class": "Hybrid Tea",
+   "year": "2005",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434772988039,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "desdemona",
+   "product_id": 8261238587527,
+   "url": "https://lakeviewroses.com/products/desdemona",
+   "title": "Desdemona®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Desdemona_2.jpg?v=1767903211",
+   "name": "Desdemona®",
+   "class": "Shrub",
+   "year": "2015",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437932085383,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "devotion",
+   "product_id": 8261238653063,
+   "url": "https://lakeviewroses.com/products/devotion",
+   "title": "Devotion",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Devotion.jpg?v=1767810370",
+   "name": "Devotion",
+   "class": "Hybrid Tea",
+   "year": "2014",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437932281991,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "dick-clark",
+   "product_id": 8261238685831,
+   "url": "https://lakeviewroses.com/products/dick-clark",
+   "title": "Dick Clark",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DickClark.jpg?v=1762540974",
+   "name": "Dick Clark",
+   "class": "Grandiflora",
+   "year": "2011",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437932314759,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "distant-drums",
+   "product_id": 8259970367623,
+   "url": "https://lakeviewroses.com/products/distant-drums",
+   "title": "Distant Drums",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DistantDrum.jpg?v=1768235374",
+   "name": "Distant Drums",
+   "class": "Shrub",
+   "year": "1984",
+   "breeder_listed": "Griffith Buck",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43434773053575,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "double-ambre",
+   "product_id": 8259970465927,
+   "url": "https://lakeviewroses.com/products/double-ambre",
+   "title": "Double Ambre",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DoubleAmbre.jpg?v=1762368741",
+   "name": "Double Ambre",
+   "class": "Floribunda",
+   "year": "2021",
+   "breeder_listed": "Jalbert",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434773151879,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "double-delight",
+   "product_id": 8261238751367,
+   "url": "https://lakeviewroses.com/products/double-delight",
+   "title": "Double Delight",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Double_Delight_fd224c63-2794-4ef3-a420-1d8bf41347b6.jpg?v=1768235449",
+   "name": "Double Delight",
+   "class": "Hybrid Tea",
+   "year": "1977",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437932544135,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "dylan-rose",
+   "product_id": 8259970531463,
+   "url": "https://lakeviewroses.com/products/dylan-rose",
+   "title": "Dylan Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DylanRose.jpg?v=1762368748",
+   "name": "Dylan Rose",
+   "class": "Floribunda",
+   "year": "2017",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773250183,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "easy-does-it",
+   "product_id": 8259970564231,
+   "url": "https://lakeviewroses.com/products/easy-does-it",
+   "title": "Easy Does It®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/EasyDoesIt.jpg?v=1762368755",
+   "name": "Easy Does It®",
+   "class": "Floribunda",
+   "year": "2010",
+   "breeder_listed": "Harkness",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43434773282951,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "easy-going",
+   "product_id": 8776793882759,
+   "url": "https://lakeviewroses.com/products/easy-going",
+   "title": "Easy Going™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/easy-going-5.jpg?v=1787776898",
+   "name": "Easy Going™",
+   "class": "Floribunda",
+   "year": "1998",
+   "breeder_listed": "Harkness",
+   "breeder_code": "HARflow",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727196283015,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "easy-spirit",
+   "product_id": 8776793948295,
+   "url": "https://lakeviewroses.com/products/easy-spirit",
+   "title": "Easy Spirit™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/easy_spirit_5380.jpg?v=1787761170",
+   "name": "Easy Spirit™",
+   "class": "Floribunda",
+   "year": "2018",
+   "breeder_listed": "Weeks Roses",
+   "breeder_code": "WEKmereadoit",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727196512391,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "ebb-tide",
+   "product_id": 8261238784135,
+   "url": "https://lakeviewroses.com/products/ebb-tide",
+   "title": "Ebb Tide®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/EbbTide.jpg?v=1762540992",
+   "name": "Ebb Tide®",
+   "class": "Floribunda",
+   "year": "2006",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437932576903,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eden-climber",
+   "product_id": 8259970629767,
+   "url": "https://lakeviewroses.com/products/eden-climber",
+   "title": "Eden Climber®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/EdenClimber_b9c5e48c-268b-4072-8e56-de00872062e4.webp?v=1768235672",
+   "name": "Eden Climber®",
+   "class": "Climber",
+   "year": "1987",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773348487,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eden-climber-pretty-in-pink",
+   "product_id": 8261238816903,
+   "url": "https://lakeviewroses.com/products/eden-climber-pretty-in-pink",
+   "title": "Eden Climber® Pretty In Pink",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/EdenClimberPrettyInPink.jpg?v=1762541009",
+   "name": "Eden Climber® Pretty In Pink",
+   "class": "Climber",
+   "year": "2015",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437932609671,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eden-climber-white",
+   "product_id": 8261238882439,
+   "url": "https://lakeviewroses.com/products/eden-climber-white",
+   "title": "Eden Climber® White",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/EdenWhite2.jpg?v=1768337897",
+   "name": "Eden Climber® White",
+   "class": "Climber",
+   "year": "2004",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437932675207,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-athena",
+   "product_id": 8776793981063,
+   "url": "https://lakeviewroses.com/products/eleganza-athena",
+   "title": "Eleganza® Athena®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Athena_8.jpg?v=1787760890",
+   "name": "Eleganza® Athena®",
+   "class": "Hybrid Tea",
+   "year": "2014",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORcripoco",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727196545159,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-better-times",
+   "product_id": 8776794046599,
+   "url": "https://lakeviewroses.com/products/eleganza-better-times",
+   "title": "Eleganza® Better Times®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Better_Times_2_46f2b57f-a7fa-4d9d-a41b-4f56602dcbe6.jpg?v=1790275112",
+   "name": "Eleganza® Better Times®",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORtimbett",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727196708999,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-buxom-beauty",
+   "product_id": 8776794079367,
+   "url": "https://lakeviewroses.com/products/eleganza-buxom-beauty",
+   "title": "Eleganza® Buxom Beauty™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Buxom_beauty.jpg?v=1787767862",
+   "name": "Eleganza® Buxom Beauty™",
+   "class": "Hybrid Tea",
+   "year": "2001",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORbilant",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727196741767,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-courage",
+   "product_id": 8776794144903,
+   "url": "https://lakeviewroses.com/products/eleganza-courage",
+   "title": "Eleganza® Courage®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Courage_4.jpg?v=1787760921",
+   "name": "Eleganza® Courage®",
+   "class": "Hybrid Tea",
+   "year": "2015",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORvesumi",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727196971143,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "fiji-eleganza",
+   "product_id": 8261238947975,
+   "url": "https://lakeviewroses.com/products/fiji-eleganza",
+   "title": "Eleganza® Fiji™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/FijiEleganza_3.jpg?v=1767809951",
+   "name": "Eleganza® Fiji™",
+   "class": "Hybrid Tea",
+   "year": "2013",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437932773511,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-meine-rose",
+   "product_id": 8776794177671,
+   "url": "https://lakeviewroses.com/products/eleganza-meine-rose",
+   "title": "Eleganza® Meine Rose®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Meine_Rose_1.jpg?v=1787768296",
+   "name": "Eleganza® Meine Rose®",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORethoro",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197003911,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-pink-enchantment",
+   "product_id": 8776794210439,
+   "url": "https://lakeviewroses.com/products/eleganza-pink-enchantment",
+   "title": "Eleganza® Pink Enchantment™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Pink_Enchantment_3.jpg?v=1787768572",
+   "name": "Eleganza® Pink Enchantment™",
+   "class": "Hybrid Tea",
+   "year": "2018",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORsouba",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197036679,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-sunny-sky",
+   "product_id": 8776794243207,
+   "url": "https://lakeviewroses.com/products/eleganza-sunny-sky",
+   "title": "Eleganza® Sunny Sky™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sunny_Sky_5.jpg?v=1787767100",
+   "name": "Eleganza® Sunny Sky™",
+   "class": "Hybrid Tea",
+   "year": "1996",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORvestavi",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197069447,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eleganza-sweet-beauty",
+   "product_id": 8776794275975,
+   "url": "https://lakeviewroses.com/products/eleganza-sweet-beauty",
+   "title": "Eleganza® Sweet Beauty™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sweet_Beauty_3.jpg?v=1787761843",
+   "name": "Eleganza® Sweet Beauty™",
+   "class": "Hybrid Tea",
+   "year": "2013",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORspobux",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197102215,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "winter-sun-eleganza",
+   "product_id": 8261241110663,
+   "url": "https://lakeviewroses.com/products/winter-sun-eleganza",
+   "title": "Eleganza® Winter Sun™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/WinterSun_5.jpg?v=1767803717",
+   "name": "Eleganza® Winter Sun™",
+   "class": "Hybrid Tea",
+   "year": "2010",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437936246919,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "eliza",
+   "product_id": 8776794341511,
+   "url": "https://lakeviewroses.com/products/eliza",
+   "title": "Eliza™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Eliza_4.jpg?v=1787761183",
+   "name": "Eliza™",
+   "class": "Hybrid Tea",
+   "year": "2004",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORaburg",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197167751,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "eustacia-vye",
+   "product_id": 8259970728071,
+   "url": "https://lakeviewroses.com/products/eustacia-vye",
+   "title": "Eustacia Vye™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/EustaciaVye_3.jpg?v=1767903159",
+   "name": "Eustacia Vye™",
+   "class": "Shrub",
+   "year": "2021",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773512327,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "fairytale-caramella",
+   "product_id": 8776794374279,
+   "url": "https://lakeviewroses.com/products/fairytale-caramella",
+   "title": "Fairytale® Caramella",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Caramella_15.jpg?v=1787771448",
+   "name": "Fairytale® Caramella",
+   "class": "Shrub",
+   "year": "2001",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORkinteral",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197233287,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "cinderella-fairytale",
+   "product_id": 8261238489223,
+   "url": "https://lakeviewroses.com/products/cinderella-fairytale",
+   "title": "Fairytale® Cinderella®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Cinderella_5.jpg?v=1767812735",
+   "name": "Fairytale® Cinderella®",
+   "class": "Floribunda",
+   "year": "2008",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437931987079,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "elegant-fairytale",
+   "product_id": 8259970695303,
+   "url": "https://lakeviewroses.com/products/elegant-fairytale",
+   "title": "Fairytale® Elegant™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/ElegantFairytale.jpg?v=1762368769",
+   "name": "Fairytale® Elegant™",
+   "class": "Floribunda",
+   "year": "2000",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434773479559,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "fairytale-home-garden",
+   "product_id": 8776794407047,
+   "url": "https://lakeviewroses.com/products/fairytale-home-garden",
+   "title": "Fairytale® Home & Garden™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Home_und_Garden_10.jpg?v=1790279602",
+   "name": "Fairytale® Home & Garden™",
+   "class": "Floribunda",
+   "year": "2001",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORgrasotra",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197266055,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "fairytale-kosmos",
+   "product_id": 8776794472583,
+   "url": "https://lakeviewroses.com/products/fairytale-kosmos",
+   "title": "Fairytale® Kosmos™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Kosmos_2.jpg?v=1787761287",
+   "name": "Fairytale® Kosmos™",
+   "class": "Floribunda",
+   "year": "2006",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORpriggos",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197331591,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "fairytale-pomponella",
+   "product_id": 8776794505351,
+   "url": "https://lakeviewroses.com/products/fairytale-pomponella",
+   "title": "Fairytale® Pomponella™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Pomponella_6.jpg?v=1787767670",
+   "name": "Fairytale® Pomponella™",
+   "class": "Floribunda",
+   "year": "2005",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORpompan",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197397127,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "fairytale-wellenspiel",
+   "product_id": 8776794538119,
+   "url": "https://lakeviewroses.com/products/fairytale-wellenspiel",
+   "title": "Fairytale® Wellenspiel™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Wellenspiel_2.jpg?v=1787761994",
+   "name": "Fairytale® Wellenspiel™",
+   "class": "Shrub",
+   "year": "2016",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORwimcres",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197429895,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "flora-colonia",
+   "product_id": 8776794603655,
+   "url": "https://lakeviewroses.com/products/flora-colonia",
+   "title": "Flora Colonia™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Flora_Colonia_2.jpg?v=1787769113",
+   "name": "Flora Colonia™",
+   "class": "Shrub",
+   "year": "2004",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORmahensi",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727197659271,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "forever-amber",
+   "product_id": 8259970957447,
+   "url": "https://lakeviewroses.com/products/forever-amber",
+   "title": "Forever Amber™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/ForeverAmber.jpg?v=1762368797",
+   "name": "Forever Amber™",
+   "class": "Floribunda",
+   "year": "2021",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773840007,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "foxy-lady",
+   "product_id": 8259971022983,
+   "url": "https://lakeviewroses.com/products/foxy-lady",
+   "title": "Foxy Lady",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/FoxyLady.jpg?v=1762368804",
+   "name": "Foxy Lady",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773938311,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "fur-elise",
+   "product_id": 8705175847047,
+   "url": "https://lakeviewroses.com/products/fur-elise",
+   "title": "Für Elise®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Fur_Elise_5.jpg?v=1787761175",
+   "name": "Für Elise®",
+   "class": "Floribunda",
+   "year": "2020",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORelifur",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45379133767815,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "gabriel-oak",
+   "product_id": 8259971088519,
+   "url": "https://lakeviewroses.com/products/gabriel-oak",
+   "title": "Gabriel Oak™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/GabrielOak.jpg?v=1762368810",
+   "name": "Gabriel Oak™",
+   "class": "Shrub",
+   "year": "2021",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774003847,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "garden-delight",
+   "product_id": 8776794734727,
+   "url": "https://lakeviewroses.com/products/garden-delight",
+   "title": "Garden Delight™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Garden_Delight_7.jpg?v=1787770453",
+   "name": "Garden Delight™",
+   "class": "Floribunda",
+   "year": "2001",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORgohowa",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727198216327,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "gentle-hermoine",
+   "product_id": 8261239013511,
+   "url": "https://lakeviewroses.com/products/gentle-hermoine",
+   "title": "Gentle Hermione®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/GentleHermione.jpg?v=1762541062",
+   "name": "Gentle Hermione®",
+   "class": "Shrub",
+   "year": "2005",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437932904583,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "gertrude-jekyll",
+   "product_id": 8261239079047,
+   "url": "https://lakeviewroses.com/products/gertrude-jekyll",
+   "title": "Gertrude Jekyll®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/GertrudeJekyll.jpg?v=1762541068",
+   "name": "Gertrude Jekyll®",
+   "class": "Shrub",
+   "year": "1986",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437933068423,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "glowing-inspiration",
+   "product_id": 8259971121287,
+   "url": "https://lakeviewroses.com/products/glowing-inspiration",
+   "title": "Glowing Inspiration™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/GoldandGreat.jpg?v=1762368817",
+   "name": "Glowing Inspiration™",
+   "class": "Floribunda",
+   "year": "2020",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774102151,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "golden-showers",
+   "product_id": 8259971219591,
+   "url": "https://lakeviewroses.com/products/golden-showers",
+   "title": "Golden Showers",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/GoldenShowers.jpg?v=1762368823",
+   "name": "Golden Showers",
+   "class": "Climber",
+   "year": "1956",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774265991,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "honey-dijon",
+   "product_id": 8261239210119,
+   "url": "https://lakeviewroses.com/products/honey-dijon",
+   "title": "Honey Dijon®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/HoneyDijon_4231a003-bdea-42ae-97e4-46545d058066.jpg?v=1767906497",
+   "name": "Honey Dijon®",
+   "class": "Grandiflora",
+   "year": "2005",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437933330567,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "honey-perfume",
+   "product_id": 8261239242887,
+   "url": "https://lakeviewroses.com/products/honey-perfume",
+   "title": "Honey Perfume™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/HoneyPerfume_66882cf8-ef6b-44d6-9658-57551ef84125.jpg?v=1762541422",
+   "name": "Honey Perfume™",
+   "class": "Floribunda",
+   "year": "2004",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437933363335,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "icecap",
+   "product_id": 8259971317895,
+   "url": "https://lakeviewroses.com/products/icecap",
+   "title": "Icecap™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Icecap_Blooms_010.jpg?v=1768239802",
+   "name": "Icecap™",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774429831,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "j-p-connell",
+   "product_id": 8259971448967,
+   "url": "https://lakeviewroses.com/products/j-p-connell",
+   "title": "J.P. Connell",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/jp_connell_7186.jpg?v=1791231157",
+   "name": "J.P. Connell",
+   "class": "Shrub",
+   "year": "1986",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 43434774626439,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "james-galway",
+   "product_id": 8259971514503,
+   "url": "https://lakeviewroses.com/products/james-galway",
+   "title": "James Galway®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/JamesGalway_2.jpg?v=1767902988",
+   "name": "James Galway®",
+   "class": "Shrub",
+   "year": "2001",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774691975,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "james-l-austin",
+   "product_id": 8259971580039,
+   "url": "https://lakeviewroses.com/products/james-l-austin",
+   "title": "James L. Austin™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/JamesLAustin_1.jpg?v=1767902949",
+   "name": "James L. Austin™",
+   "class": "Shrub",
+   "year": "2017",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774790279,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "jasons-resolve",
+   "product_id": 8333945766023,
+   "url": "https://lakeviewroses.com/products/jasons-resolve",
+   "title": "Jason's Resolve",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Jason_s_Resolve.jpg?v=1768854603",
+   "name": "Jason's Resolve",
+   "class": "Floribunda",
+   "year": "2016",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALsunny",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43743335547015,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "john-s-armstrong",
+   "product_id": 8776794898567,
+   "url": "https://lakeviewroses.com/products/john-s-armstrong",
+   "title": "John S. Armstrong",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/john_s_armstrong_5958.jpg?v=1787939921",
+   "name": "John S. Armstrong",
+   "class": "Grandiflora",
+   "year": "1961",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727198806151,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "julia-child",
+   "product_id": 8259971645575,
+   "url": "https://lakeviewroses.com/products/julia-child",
+   "title": "Julia Child®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/JuliaChild.jpg?v=1767906540",
+   "name": "Julia Child®",
+   "class": "Floribunda",
+   "year": "2006",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43434774855815,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "kathy-dembroski",
+   "product_id": 8630426730631,
+   "url": "https://lakeviewroses.com/products/kathy-dembroski",
+   "title": "Kathy Dembroski",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/kathy_1.jpg?v=1782326324",
+   "name": "Kathy Dembroski",
+   "class": "Shrub",
+   "year": "2025",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 44972870598791,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "kencara-sunrise",
+   "product_id": 8259971678343,
+   "url": "https://lakeviewroses.com/products/kencara-sunrise",
+   "title": "Kencara Sunrise",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/KencaraSunrise.jpg?v=1762368873",
+   "name": "Kencara Sunrise",
+   "class": "Grandiflora",
+   "year": "2014",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434774888583,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "koko-loko",
+   "product_id": 8259971776647,
+   "url": "https://lakeviewroses.com/products/koko-loko",
+   "title": "Koko Loko®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/KokoLoko1.webp?v=1767803028",
+   "name": "Koko Loko®",
+   "class": "Floribunda",
+   "year": "2012",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434775150727,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "kolorscape-lemon-fizz",
+   "product_id": 8776794996871,
+   "url": "https://lakeviewroses.com/products/kolorscape-lemon-fizz",
+   "title": "Kolorscape® Lemon Fizz™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Lemon_Fizz_15.jpg?v=1787761554",
+   "name": "Kolorscape® Lemon Fizz™",
+   "class": "Shrub",
+   "year": "2014",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORfizzlem",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727199232135,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "lady-b",
+   "product_id": 8259971809415,
+   "url": "https://lakeviewroses.com/products/lady-b",
+   "title": "Lady B",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/LadyEmily.jpg?v=1762368887",
+   "name": "Lady B",
+   "class": "Floribunda",
+   "year": "2018",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434775183495,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "lady-of-shalott",
+   "product_id": 8261239373959,
+   "url": "https://lakeviewroses.com/products/lady-of-shalott",
+   "title": "Lady of Shalott™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/LadyofShalott_2.jpg?v=1767902918",
+   "name": "Lady of Shalott™",
+   "class": "Shrub",
+   "year": "2009",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437933756551,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "lambert-closse",
+   "product_id": 8259971874951,
+   "url": "https://lakeviewroses.com/products/lambert-closse",
+   "title": "Lambert Closse",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/lambert_closse_7320.jpg?v=1792441991",
+   "name": "Lambert Closse",
+   "class": "Shrub",
+   "year": "1994",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 43434775314567,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "larissa",
+   "product_id": 8776795029639,
+   "url": "https://lakeviewroses.com/products/larissa",
+   "title": "Larissa™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Larissa_2.jpg?v=1787761523",
+   "name": "Larissa™",
+   "class": "Floribunda",
+   "year": "1998",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORdodo",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727199264903,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "leap-of-faith",
+   "product_id": 8776795062407,
+   "url": "https://lakeviewroses.com/products/leap-of-faith",
+   "title": "Leap of Faith™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/leap_of_faith_5996.jpg?v=1790277754",
+   "name": "Leap of Faith™",
+   "class": "Floribunda",
+   "year": "2025",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALsummerbeauty",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727199297671,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "liberty",
+   "product_id": 8776795095175,
+   "url": "https://lakeviewroses.com/products/liberty",
+   "title": "Liberty™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/liberty_2739.jpg?v=1788534432",
+   "name": "Liberty™",
+   "class": "Shrub",
+   "year": "2019",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALliberty",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727199330439,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "lifes-little-pleasures",
+   "product_id": 8259971940487,
+   "url": "https://lakeviewroses.com/products/lifes-little-pleasures",
+   "title": "Life's Little Pleasures®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/LifesLittlePleasures.jpg?v=1762368901",
+   "name": "Life's Little Pleasures®",
+   "class": "Floribunda",
+   "year": "2018",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434775511175,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "lipstick-fragrant-showpiece",
+   "product_id": 8667167129735,
+   "url": "https://lakeviewroses.com/products/lipstick-fragrant-showpiece",
+   "title": "Lipstick Fragrant Showpiece™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/lipstick_1_square.jpg?v=1783711483",
+   "name": "Lipstick Fragrant Showpiece™",
+   "class": "Shrub",
+   "year": "2024",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45208698028167,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "marilyn-monroe",
+   "product_id": 8261239439495,
+   "url": "https://lakeviewroses.com/products/marilyn-monroe",
+   "title": "Marilyn Monroe™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Marilyn_Monroe.jpg?v=1768237031",
+   "name": "Marilyn Monroe™",
+   "class": "Hybrid Tea",
+   "year": "2001",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437933822087,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "martin-frobisher",
+   "product_id": 8261239505031,
+   "url": "https://lakeviewroses.com/products/martin-frobisher",
+   "title": "Martin Frobisher",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/martin_frobisher_6956.jpg?v=1791233655",
+   "name": "Martin Frobisher",
+   "class": "Shrub",
+   "year": "1968",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437933953159,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "mary-alana",
+   "product_id": 8776795226247,
+   "url": "https://lakeviewroses.com/products/mary-alana",
+   "title": "Mary Alana™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/mary_alana_3.jpg?v=1787939971",
+   "name": "Mary Alana™",
+   "class": "Hybrid Tea",
+   "year": "2025",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALalana",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727199592583,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "marylou-whitney",
+   "product_id": 8776795259015,
+   "url": "https://lakeviewroses.com/products/marylou-whitney",
+   "title": "Marylou Whitney™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/marylou_whitney_5979.jpg?v=1787939969",
+   "name": "Marylou Whitney™",
+   "class": "Hybrid Tea",
+   "year": "2011",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALwhitney",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727199625351,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "melissa-darling",
+   "product_id": 8776795291783,
+   "url": "https://lakeviewroses.com/products/melissa-darling",
+   "title": "Melissa Darling™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Melissa_Darling-2.jpg?v=1787773841",
+   "name": "Melissa Darling™",
+   "class": "Floribunda",
+   "year": "2020",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALmelissa",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727199658119,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "miss-congeniality",
+   "product_id": 8776795324551,
+   "url": "https://lakeviewroses.com/products/miss-congeniality",
+   "title": "Miss Congeniality™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/MissCongeniality_Bakker.jpg?v=1787761530",
+   "name": "Miss Congeniality™",
+   "class": "Grandiflora",
+   "year": "2015",
+   "breeder_listed": "Christian Bédard",
+   "breeder_code": "WEKpurmebep",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727199690887,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "molineux",
+   "product_id": 8261239570567,
+   "url": "https://lakeviewroses.com/products/molineux",
+   "title": "Molineux®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Molineux_effe2ade-4610-4e49-9693-be171eb39476.jpg?v=1762541429",
+   "name": "Molineux®",
+   "class": "Shrub",
+   "year": "1996",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437934018695,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "moonlight-romantica",
+   "product_id": 8261239603335,
+   "url": "https://lakeviewroses.com/products/moonlight-romantica",
+   "title": "Moonlight Romantica®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Moonlight_Romantica_002.jpg?v=1767908417",
+   "name": "Moonlight Romantica®",
+   "class": "Hybrid Tea",
+   "year": "2017",
+   "breeder_listed": "Meilland",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934051463,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "moonstone",
+   "product_id": 8776795422855,
+   "url": "https://lakeviewroses.com/products/moonstone",
+   "title": "Moonstone®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Moonstone_4.jpg?v=1787773006",
+   "name": "Moonstone®",
+   "class": "Hybrid Tea",
+   "year": "1998",
+   "breeder_listed": "Weeks Roses",
+   "breeder_code": "WEKcryland",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727200051335,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "mt-hood",
+   "product_id": 8259972038791,
+   "url": "https://lakeviewroses.com/products/mt-hood",
+   "title": "Mt. Hood",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/MtHood.jpg?v=1762368915",
+   "name": "Mt. Hood",
+   "class": "Grandiflora",
+   "year": "1991",
+   "breeder_listed": "McGredy",
+   "breeder_code": "MCGredy",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434780491911,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "nautica",
+   "product_id": 8708930666631,
+   "url": "https://lakeviewroses.com/products/nautica",
+   "title": "Nautica®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Nautica_1.jpg?v=1785866885",
+   "name": "Nautica®",
+   "class": "Floribunda",
+   "year": "2017",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORcharblu",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45393916461191,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "neptune",
+   "product_id": 8261239636103,
+   "url": "https://lakeviewroses.com/products/neptune",
+   "title": "Neptune®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Neptune.jpg?v=1762541222",
+   "name": "Neptune®",
+   "class": "Hybrid Tea",
+   "year": "2011",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934084231,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "niagara-blush",
+   "product_id": 8712155791495,
+   "url": "https://lakeviewroses.com/products/niagara-blush",
+   "title": "Niagara Blush®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/niagara_blush_5127.jpg?v=1787341125",
+   "name": "Niagara Blush®",
+   "class": "Shrub",
+   "year": "2027",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 45400497717383,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "night-owl",
+   "product_id": 8776795586695,
+   "url": "https://lakeviewroses.com/products/night-owl",
+   "title": "Night Owl™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/NightOwl2.jpg?v=1787761490",
+   "name": "Night Owl™",
+   "class": "Climber",
+   "year": "2007",
+   "breeder_listed": "Weeks Roses",
+   "breeder_code": "WEKpurosot",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727200313479,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "olivia-rose",
+   "product_id": 8261239734407,
+   "url": "https://lakeviewroses.com/products/olivia-rose",
+   "title": "Olivia Rose®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/OlivaRose_1.jpg?v=1767902825",
+   "name": "Olivia Rose®",
+   "class": "Shrub",
+   "year": "2014",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437934182535,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "our-anniversary",
+   "product_id": 8776795619463,
+   "url": "https://lakeviewroses.com/products/our-anniversary",
+   "title": "Our Anniversary™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/our_anniversary_2.png?v=1794424310",
+   "name": "Our Anniversary™",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALamazing",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727200346247,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "outta-the-blue",
+   "product_id": 8261239767175,
+   "url": "https://lakeviewroses.com/products/outta-the-blue",
+   "title": "Outta The Blue™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/OuttaTheBlue_2018.jpg?v=1764878110",
+   "name": "Outta The Blue™",
+   "class": "Shrub",
+   "year": "2000",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934215303,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "painted-porcelain",
+   "product_id": 8776795652231,
+   "url": "https://lakeviewroses.com/products/painted-porcelain",
+   "title": "Painted Porcelain™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Painted_Porcelain.jpg?v=1787761669",
+   "name": "Painted Porcelain™",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Christian Bédard",
+   "breeder_code": "WEKmostadabre",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727200379015,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "parfuma-adorable",
+   "product_id": 8776795684999,
+   "url": "https://lakeviewroses.com/products/parfuma-adorable",
+   "title": "Parfuma® Adorable®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Adorable_7815.jpg?v=1787770758",
+   "name": "Parfuma® Adorable®",
+   "class": "Floribunda",
+   "year": "2018",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORjupvio",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727200411783,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "parfuma-bliss",
+   "product_id": 8614242713735,
+   "url": "https://lakeviewroses.com/products/parfuma-bliss",
+   "title": "Parfuma® Bliss",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/bliss_parfuma.jpg?v=1781205924",
+   "name": "Parfuma® Bliss",
+   "class": "Floribunda",
+   "year": "2019",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 44844882854023,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "dark-desire-parfuma",
+   "product_id": 8259970236551,
+   "url": "https://lakeviewroses.com/products/dark-desire-parfuma",
+   "title": "Parfuma® Dark Desire™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/DarkDesire_1.jpg?v=1767811865",
+   "name": "Parfuma® Dark Desire™",
+   "class": "Grandiflora",
+   "year": "2015",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434772922503,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "parfuma-earth-angel",
+   "product_id": 8614291308679,
+   "url": "https://lakeviewroses.com/products/parfuma-earth-angel",
+   "title": "Parfuma® Earth Angel™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/earth_angel_parfuma.jpg?v=1781211067",
+   "name": "Parfuma® Earth Angel™",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 44845019725959,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "first-crush-parfuma",
+   "product_id": 8259970826375,
+   "url": "https://lakeviewroses.com/products/first-crush-parfuma",
+   "title": "Parfuma® First Crush™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/FirstCrush_7.jpg?v=1767809764",
+   "name": "Parfuma® First Crush™",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434773708935,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "summer-romance",
+   "product_id": 8259972825223,
+   "url": "https://lakeviewroses.com/products/summer-romance",
+   "title": "Parfuma® Summer Romance™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/SummerRomance.jpg?v=1762369008",
+   "name": "Parfuma® Summer Romance™",
+   "class": "Floribunda",
+   "year": "2014",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434781769863,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "parfuma-sunrise",
+   "product_id": 8615908769927,
+   "url": "https://lakeviewroses.com/products/parfuma-sunrise",
+   "title": "Parfuma® Sunrise",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sunrise_parfuma_4.webp?v=1781278320",
+   "name": "Parfuma® Sunrise",
+   "class": "Hybrid Tea",
+   "year": "2021",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 44849161470087,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "peace",
+   "product_id": 8261239799943,
+   "url": "https://lakeviewroses.com/products/peace",
+   "title": "Peace",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Peace_012.jpg?v=1768239712",
+   "name": "Peace",
+   "class": "Hybrid Tea",
+   "year": "1945",
+   "breeder_listed": "Meilland",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934248071,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "peach-glory",
+   "product_id": 8776795881607,
+   "url": "https://lakeviewroses.com/products/peach-glory",
+   "title": "Peach Glory™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/peach_glory.jpg?v=1787939957",
+   "name": "Peach Glory™",
+   "class": "Grandiflora",
+   "year": "2020",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALpeachglory",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727200772231,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "perfect-moment",
+   "product_id": 8259972137095,
+   "url": "https://lakeviewroses.com/products/perfect-moment",
+   "title": "Perfect Moment",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/PerfectMoment.jpg?v=1762368928",
+   "name": "Perfect Moment",
+   "class": "Hybrid Tea",
+   "year": "1991",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434780655751,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "perfume-factory",
+   "product_id": 8261239832711,
+   "url": "https://lakeviewroses.com/products/perfume-factory",
+   "title": "Perfume Factory™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/PerfumeFactory.jpg?v=1762541238",
+   "name": "Perfume Factory™",
+   "class": "Hybrid Tea",
+   "year": "2020",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934280839,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "perfumed-kiss",
+   "product_id": 8776795947143,
+   "url": "https://lakeviewroses.com/products/perfumed-kiss",
+   "title": "Perfumed Kiss™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Perfumed_Kiss_2.jpg?v=1787765865",
+   "name": "Perfumed Kiss™",
+   "class": "Hybrid Tea",
+   "year": "2016",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALmauvedelicious",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727200936071,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "pink-promise",
+   "product_id": 8261239898247,
+   "url": "https://lakeviewroses.com/products/pink-promise",
+   "title": "Pink Promise",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Pink_Promise09.jpg?v=1762541243",
+   "name": "Pink Promise",
+   "class": "Hybrid Tea",
+   "year": "2005",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934346375,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "pink-ruffles",
+   "product_id": 8776795979911,
+   "url": "https://lakeviewroses.com/products/pink-ruffles",
+   "title": "Pink Ruffles™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Pink_Ruffles_1.jpg?v=1788531583",
+   "name": "Pink Ruffles™",
+   "class": "Floribunda",
+   "year": "2027",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALpinkruffles",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727200968839,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "pinkerbelle",
+   "product_id": 8776796012679,
+   "url": "https://lakeviewroses.com/products/pinkerbelle",
+   "title": "Pinkerbelle™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Pinkerbelle.jpg?v=1787774736",
+   "name": "Pinkerbelle™",
+   "class": "Hybrid Tea",
+   "year": "2019",
+   "breeder_listed": "Meilland",
+   "breeder_code": "MEIvanae",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201001607,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "pompeji",
+   "product_id": 8688920100999,
+   "url": "https://lakeviewroses.com/products/pompeji",
+   "title": "Pompeji™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Pompeji_4.jpg?v=1784837287",
+   "name": "Pompeji™",
+   "class": "Floribunda",
+   "year": "2022",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORmilrein",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45320505458823,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "poseidon",
+   "product_id": 8259972169863,
+   "url": "https://lakeviewroses.com/products/poseidon",
+   "title": "Poseidon™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Poseidon.jpg?v=1762368936",
+   "name": "Poseidon™",
+   "class": "Floribunda",
+   "year": "2014",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434780819591,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "princess-alexandra-of-kent",
+   "product_id": 8261239963783,
+   "url": "https://lakeviewroses.com/products/princess-alexandra-of-kent",
+   "title": "Princess Alexandra Of Kent™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/PrincessAlexandraOfKent.jpg?v=1762541275",
+   "name": "Princess Alexandra Of Kent™",
+   "class": "Shrub",
+   "year": "2007",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437934542983,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "princess-anne",
+   "product_id": 8261239996551,
+   "url": "https://lakeviewroses.com/products/princess-anne",
+   "title": "Princess Anne™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/PrincessAnne.jpg?v=1762541281",
+   "name": "Princess Anne™",
+   "class": "Shrub",
+   "year": "2010",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437934575751,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "princesse-charlene-de-monaco",
+   "product_id": 8261240029319,
+   "url": "https://lakeviewroses.com/products/princesse-charlene-de-monaco",
+   "title": "Princesse Charlene de Monaco®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Princesse_Charlene_DeMonaco.jpg?v=1767906930",
+   "name": "Princesse Charlene de Monaco®",
+   "class": "Hybrid Tea",
+   "year": "2012",
+   "breeder_listed": "Meilland",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437934608519,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "queen-of-elegance",
+   "product_id": 8776796110983,
+   "url": "https://lakeviewroses.com/products/queen-of-elegance",
+   "title": "Queen of Elegance™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/queen_of_elegance_5893.jpg?v=1787939969",
+   "name": "Queen of Elegance™",
+   "class": "Floribunda",
+   "year": "2019",
+   "breeder_listed": "Weeks Roses",
+   "breeder_code": "WEKjucstokol",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201198215,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "queen-of-sweden",
+   "product_id": 8261240160391,
+   "url": "https://lakeviewroses.com/products/queen-of-sweden",
+   "title": "Queen of Sweden®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/QueenofSweden.webp?v=1767906793",
+   "name": "Queen of Sweden®",
+   "class": "Shrub",
+   "year": "2004",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437934805127,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rainbow-niagara",
+   "product_id": 8261240225927,
+   "url": "https://lakeviewroses.com/products/rainbow-niagara",
+   "title": "Rainbow Niagara",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Rainbow_Niagara_3.jpg?v=1768237906",
+   "name": "Rainbow Niagara",
+   "class": "Hybrid Tea",
+   "year": "1998",
+   "breeder_listed": "McGredy",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437935034503,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "reflecting-glory",
+   "product_id": 8261240258695,
+   "url": "https://lakeviewroses.com/products/reflecting-glory",
+   "title": "Reflecting Glory™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/reflecting_glory.jpg?v=1782334000",
+   "name": "Reflecting Glory™",
+   "class": "Floribunda",
+   "year": "2024",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 43437935100039,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "roald-dahl",
+   "product_id": 8261240291463,
+   "url": "https://lakeviewroses.com/products/roald-dahl",
+   "title": "Roald Dahl™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/RoaldDahl.jpg?v=1762541297",
+   "name": "Roald Dahl™",
+   "class": "Shrub",
+   "year": "2016",
+   "breeder_listed": "David Austin",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437935132807,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rosanna",
+   "product_id": 8261240356999,
+   "url": "https://lakeviewroses.com/products/rosanna",
+   "title": "Rosanna™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Rosanna_1.jpg?v=1767804948",
+   "name": "Rosanna™",
+   "class": "Climber",
+   "year": "1982",
+   "breeder_listed": "Kordes",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437935198343,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rose-of-rosalie",
+   "product_id": 8776796143751,
+   "url": "https://lakeviewroses.com/products/rose-of-rosalie",
+   "title": "Rose of Rosalie™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/rose_of_rosalie_5245_2.jpg?v=1787761687",
+   "name": "Rose of Rosalie™",
+   "class": "Hybrid Tea",
+   "year": "2026",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALjason",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727201230983,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rosemary-harkness",
+   "product_id": 8776796209287,
+   "url": "https://lakeviewroses.com/products/rosemary-harkness",
+   "title": "Rosemary Harkness™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Rosemary_Harkness_2.jpg?v=1787761743",
+   "name": "Rosemary Harkness™",
+   "class": "Hybrid Tea",
+   "year": "1985",
+   "breeder_listed": "Harkness",
+   "breeder_code": "HARrowbond",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201591431,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "rosenfaszination",
+   "product_id": 8705229914247,
+   "url": "https://lakeviewroses.com/products/rosenfaszination",
+   "title": "Rosenfaszination®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Rosenfaszination.webp?v=1785527347",
+   "name": "Rosenfaszination®",
+   "class": "Floribunda",
+   "year": "2013",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORglojaka",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45379323920519,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "royal-bonica",
+   "product_id": 8261240422535,
+   "url": "https://lakeviewroses.com/products/royal-bonica",
+   "title": "Royal Bonica",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/royal_bonica_4821_456a2a67-d50c-414b-962d-1af6dc5db541.jpg?v=1788282434",
+   "name": "Royal Bonica",
+   "class": "Shrub",
+   "year": "1993",
+   "breeder_listed": "Meilland",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437935296647,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "royal-city",
+   "product_id": 8776796274823,
+   "url": "https://lakeviewroses.com/products/royal-city",
+   "title": "Royal City™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Royal_City_4.jpg?v=1787761728",
+   "name": "Royal City™",
+   "class": "Floribunda",
+   "year": "2009",
+   "breeder_listed": "Jalbert",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727201656967,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sceptered-isle",
+   "product_id": 8259972268167,
+   "url": "https://lakeviewroses.com/products/sceptered-isle",
+   "title": "Scepter'd Isle®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/ScepterdIsle.jpg?v=1762369207",
+   "name": "Scepter'd Isle®",
+   "class": "Shrub",
+   "year": "1996",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434780983431,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sexy-rexy",
+   "product_id": 8776796307591,
+   "url": "https://lakeviewroses.com/products/sexy-rexy",
+   "title": "Sexy Rexy®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sexy_Rexy.jpg?v=1787761833",
+   "name": "Sexy Rexy®",
+   "class": "Floribunda",
+   "year": "1984",
+   "breeder_listed": "McGredy",
+   "breeder_code": "MACrexy",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201689735,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sheer-elegance",
+   "product_id": 8776796340359,
+   "url": "https://lakeviewroses.com/products/sheer-elegance",
+   "title": "Sheer Elegance™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/SheerElegance.jpg?v=1787761829",
+   "name": "Sheer Elegance™",
+   "class": "Hybrid Tea",
+   "year": "1990",
+   "breeder_code": "TWObe",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201722503,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sight-saver",
+   "product_id": 8776796373127,
+   "url": "https://lakeviewroses.com/products/sight-saver",
+   "title": "Sight Saver",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/sight_saver_5794.jpg?v=1787939969",
+   "name": "Sight Saver",
+   "class": "Hybrid Tea",
+   "year": "1997",
+   "breeder_listed": "Fryer's Roses",
+   "breeder_code": "FRYaffair",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201755271,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "soft-and-sweet",
+   "product_id": 8259972333703,
+   "url": "https://lakeviewroses.com/products/soft-and-sweet",
+   "title": "Soft & Sweet",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/SoftSweet.jpg?v=1762368957",
+   "name": "Soft & Sweet",
+   "class": "Floribunda",
+   "year": "2020",
+   "breeder_listed": "Jalbert",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434781114503,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sonnenwelt",
+   "product_id": 8259972366471,
+   "url": "https://lakeviewroses.com/products/sonnenwelt",
+   "title": "Sonnenwelt™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sonnenwelt.jpg?v=1767804776",
+   "name": "Sonnenwelt™",
+   "class": "Shrub",
+   "year": "2013",
+   "breeder_listed": "Kordes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434781147271,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "special-occasion",
+   "product_id": 8776796405895,
+   "url": "https://lakeviewroses.com/products/special-occasion",
+   "title": "Special Occasion",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Special_Occasion.jpg?v=1789069913",
+   "name": "Special Occasion",
+   "class": "Hybrid Tea",
+   "year": "1995",
+   "breeder_listed": "Fryer's Roses",
+   "breeder_code": "FRYyoung",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727201788039,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "state-of-grace",
+   "product_id": 8261240520839,
+   "url": "https://lakeviewroses.com/products/state-of-grace",
+   "title": "State of Grace™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/StateOfGraceRose.jpg?v=1762541362",
+   "name": "State of Grace™",
+   "class": "Grandiflora",
+   "year": "2011",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43437935394951,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "stephens-big-purple",
+   "product_id": 8776796471431,
+   "url": "https://lakeviewroses.com/products/stephens-big-purple",
+   "title": "Stephen's Big Purple",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Stephen_Big_Purple_0488.jpg?v=1787761851",
+   "name": "Stephen's Big Purple",
+   "class": "Hybrid Tea",
+   "year": "1985",
+   "breeder_code": "STEbigpu",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727201853575,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "strawberry-hill",
+   "product_id": 8259972661383,
+   "url": "https://lakeviewroses.com/products/strawberry-hill",
+   "title": "Strawberry Hill™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/StrawberryHill_1.jpg?v=1767902553",
+   "name": "Strawberry Hill™",
+   "class": "Shrub",
+   "year": "2006",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434781540487,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sugar-moon",
+   "product_id": 8259972694151,
+   "url": "https://lakeviewroses.com/products/sugar-moon",
+   "title": "Sugar Moon®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/SugarMoon.jpg?v=1762368986",
+   "name": "Sugar Moon®",
+   "class": "Hybrid Tea",
+   "year": "2012",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434781573255,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sunbelt-garden-flame",
+   "product_id": 8776796536967,
+   "url": "https://lakeviewroses.com/products/sunbelt-garden-flame",
+   "title": "Sunbelt® Garden Flame™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sunbelt_Garden_Flame_4.jpg?v=1788538908",
+   "name": "Sunbelt® Garden Flame™",
+   "class": "Floribunda",
+   "year": "2024",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORvibaex",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727202115719,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sunbelt-savannah",
+   "product_id": 8776796602503,
+   "url": "https://lakeviewroses.com/products/sunbelt-savannah",
+   "title": "Sunbelt® Savannah™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Savannah_9.jpg?v=1787761869",
+   "name": "Sunbelt® Savannah™",
+   "class": "Hybrid Tea",
+   "year": "2014",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORvioros",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727202181255,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sunbelt-soul-sister",
+   "product_id": 8776796635271,
+   "url": "https://lakeviewroses.com/products/sunbelt-soul-sister",
+   "title": "Sunbelt® Soul Sister™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Soul_Sister_3.jpg?v=1787777328",
+   "name": "Sunbelt® Soul Sister™",
+   "class": "Floribunda",
+   "year": "2015",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORconvent",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727203098759,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "south-africa-sunbelt",
+   "product_id": 8259972497543,
+   "url": "https://lakeviewroses.com/products/south-africa-sunbelt",
+   "title": "Sunbelt® South Africa®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/SouthAfricaSunbelt.jpg?v=1762368971",
+   "name": "Sunbelt® South Africa®",
+   "class": "Grandiflora",
+   "year": "2001",
+   "breeder_listed": "Kordes",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43434781311111,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sunmaid",
+   "product_id": 8776796668039,
+   "url": "https://lakeviewroses.com/products/sunmaid",
+   "title": "Sunmaid®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sunmaid_5.jpg?v=1787767326",
+   "name": "Sunmaid®",
+   "class": "Floribunda",
+   "year": "2020",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORsanhewes",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203131527,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "susan-william-ellis",
+   "product_id": 8261240553607,
+   "url": "https://lakeviewroses.com/products/susan-william-ellis",
+   "title": "Susan William-Ellis™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/SusanWilliam_4.jpg?v=1767902484",
+   "name": "Susan William-Ellis™",
+   "class": "Shrub",
+   "year": "2010",
+   "breeder_listed": "David Austin",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 43437935427719,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sweet-baby",
+   "product_id": 8776796700807,
+   "url": "https://lakeviewroses.com/products/sweet-baby",
+   "title": "Sweet Baby™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/sweet_baby_5551.jpg?v=1787761823",
+   "name": "Sweet Baby™",
+   "class": "Shrub",
+   "year": "2022",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALsweetbaby",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203164295,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "sweet-mademoiselle",
+   "product_id": 8259972890759,
+   "url": "https://lakeviewroses.com/products/sweet-mademoiselle",
+   "title": "Sweet Mademoiselle™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sweet_Mademoiselle_blooms_006.jpg?v=1787761809",
+   "name": "Sweet Mademoiselle™",
+   "class": "Hybrid Tea",
+   "year": "2017",
+   "breeder_listed": "Meilland",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434781802631,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "sweet-willamina",
+   "product_id": 8776796733575,
+   "url": "https://lakeviewroses.com/products/sweet-willamina",
+   "title": "Sweet Willamina™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Sweet_Willamina_2.jpg?v=1788531583",
+   "name": "Sweet Willamina™",
+   "class": "Hybrid Tea",
+   "year": "2027",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALlilac",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203229831,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "take-it-easy",
+   "product_id": 8259972989063,
+   "url": "https://lakeviewroses.com/products/take-it-easy",
+   "title": "Take It Easy®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TakeItEasy.jpg?v=1762369021",
+   "name": "Take It Easy®",
+   "class": "Shrub",
+   "year": "2014",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 43434782556295,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "teasing-georgia",
+   "product_id": 8261240684679,
+   "url": "https://lakeviewroses.com/products/teasing-georgia",
+   "title": "Teasing Georgia®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TeasingGeorgia.jpg?v=1762542547",
+   "name": "Teasing Georgia®",
+   "class": "Shrub",
+   "year": "1998",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437935624327,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "tess-of-the-durbervilles",
+   "product_id": 8261240815751,
+   "url": "https://lakeviewroses.com/products/tess-of-the-durbervilles",
+   "title": "Tess of the D'urbervilles®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TessoftheD_Ubervilles_3.jpg?v=1767902388",
+   "name": "Tess of the D'urbervilles®",
+   "class": "Shrub",
+   "year": "1998",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437935886471,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "the-alnwick-rose",
+   "product_id": 8261240881287,
+   "url": "https://lakeviewroses.com/products/the-alnwick-rose",
+   "title": "The Alnwick® Rose™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/the_alnwick_rose_6844.jpg?v=1790714119",
+   "name": "The Alnwick® Rose™",
+   "class": "Shrub",
+   "year": "2001",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437936017543,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "the-ancient-mariner",
+   "product_id": 8261240914055,
+   "url": "https://lakeviewroses.com/products/the-ancient-mariner",
+   "title": "The Ancient Mariner™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TheAncientMariner.jpg?v=1762541918",
+   "name": "The Ancient Mariner™",
+   "class": "Shrub",
+   "year": "2015",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437936050311,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "the-generous-gardener",
+   "product_id": 8261240979591,
+   "url": "https://lakeviewroses.com/products/the-generous-gardener",
+   "title": "The Generous Gardener®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TheGenerousGardener.jpg?v=1762541522",
+   "name": "The Generous Gardener®",
+   "class": "Shrub",
+   "year": "2002",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437936115847,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "the-lady-gardener",
+   "product_id": 8259973054599,
+   "url": "https://lakeviewroses.com/products/the-lady-gardener",
+   "title": "The Lady Gardener®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/TheLadyGardener.jpg?v=1762369028",
+   "name": "The Lady Gardener®",
+   "class": "Shrub",
+   "year": "2013",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434782687367,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "the-poets-wife",
+   "product_id": 8261241012359,
+   "url": "https://lakeviewroses.com/products/the-poets-wife",
+   "title": "The Poet's Wife™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/ThePoetsWife.jpg?v=1762541511",
+   "name": "The Poet's Wife™",
+   "class": "Shrub",
+   "year": "2014",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437936148615,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "thomas-a-becket",
+   "product_id": 8261241045127,
+   "url": "https://lakeviewroses.com/products/thomas-a-becket",
+   "title": "Thomas A Becket®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/ThomasABecket.jpg?v=1762541482",
+   "name": "Thomas A Becket®",
+   "class": "Shrub",
+   "year": "2013",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43437936181383,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "tournament-of-roses",
+   "product_id": 8776796799111,
+   "url": "https://lakeviewroses.com/products/tournament-of-roses",
+   "title": "Tournament of Roses",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Tournament_of_Roses.jpg?v=1789069913",
+   "name": "Tournament of Roses",
+   "class": "Floribunda",
+   "year": "1988",
+   "breeder_code": "JACient",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727203360903,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 48.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "tranquility",
+   "product_id": 8259973087367,
+   "url": "https://lakeviewroses.com/products/tranquility",
+   "title": "Tranquillity™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Tranquillity.jpg?v=1762369036",
+   "name": "Tranquillity™",
+   "class": "Shrub",
+   "year": "2014",
+   "breeder_listed": "David Austin",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434782720135,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "veranda-blush",
+   "product_id": 8776796831879,
+   "url": "https://lakeviewroses.com/products/veranda-blush",
+   "title": "Veranda® Blush",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Blush_Veranda_5.jpg?v=1787771284",
+   "name": "Veranda® Blush",
+   "class": "Floribunda",
+   "year": "2007",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORfloci04",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203393671,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "veranda-jolie",
+   "product_id": 8776796864647,
+   "url": "https://lakeviewroses.com/products/veranda-jolie",
+   "title": "Veranda® Jolie™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Jolie_VERANDA_3.jpg?v=1787761290",
+   "name": "Veranda® Jolie™",
+   "class": "Floribunda",
+   "year": "2013",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORfloci54",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203426439,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "veranda-orange",
+   "product_id": 8776796897415,
+   "url": "https://lakeviewroses.com/products/veranda-orange",
+   "title": "Veranda® Orange",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Orange_VERANDA_1.jpg?v=1787761528",
+   "name": "Veranda® Orange",
+   "class": "Floribunda",
+   "year": "2008",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORfloci02",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203459207,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "veranda-pompon",
+   "product_id": 8688829661319,
+   "url": "https://lakeviewroses.com/products/veranda-pompon",
+   "title": "Veranda® Pompon",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/PomponVERANDA_4.jpg?v=1784833843",
+   "name": "Veranda® Pompon",
+   "class": "Floribunda",
+   "year": "2010",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORfloci05",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45319731511431,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "vigorosa-solero",
+   "product_id": 8776796962951,
+   "url": "https://lakeviewroses.com/products/vigorosa-solero",
+   "title": "Vigorosa® Solero™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Solero_5.jpg?v=1787767467",
+   "name": "Vigorosa® Solero™",
+   "class": "Shrub",
+   "year": "2008",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORgeleflo",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203524743,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "violets-pride",
+   "product_id": 8259973152903,
+   "url": "https://lakeviewroses.com/products/violets-pride",
+   "title": "Violet's Pride™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/VioletsPride.jpg?v=1762369042",
+   "name": "Violet's Pride™",
+   "class": "Floribunda",
+   "year": "2017",
+   "breeder_listed": "Christian Bédard",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 43434782883975,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "vulcano",
+   "product_id": 8776796995719,
+   "url": "https://lakeviewroses.com/products/vulcano",
+   "title": "Vulcano™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Vulcano_5.jpg?v=1787766570",
+   "name": "Vulcano™",
+   "class": "Hybrid Tea",
+   "year": "2019",
+   "breeder_listed": "Kordes",
+   "breeder_code": "KORcolipas",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 45727203557511,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "white-licorice",
+   "product_id": 8776797094023,
+   "url": "https://lakeviewroses.com/products/white-licorice",
+   "title": "White Licorice™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/WhiteLicorice.jpg?v=1787761944",
+   "name": "White Licorice™",
+   "class": "Floribunda",
+   "year": "2009",
+   "breeder_listed": "Christian Bédard",
+   "breeder_code": "WEKdidusinra",
+   "zone_min": 5,
+   "zone_max": null,
+   "zone_text": "USDA 5+",
+   "offers": [
+    {
+     "variant_id": 45727203917959,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "wild-blue-yonder",
+   "product_id": 8261241077895,
+   "url": "https://lakeviewroses.com/products/wild-blue-yonder",
+   "title": "Wild Blue Yonder™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/WildBlueYonder_eef59cc2-64d5-43f7-8f19-2dde8b00beec.jpg?v=1762542566",
+   "name": "Wild Blue Yonder™",
+   "class": "Grandiflora",
+   "year": "2003",
+   "breeder_listed": "Weeks Roses",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437936214151,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "william-pj-mccarthy",
+   "product_id": 8776797126791,
+   "url": "https://lakeviewroses.com/products/william-pj-mccarthy",
+   "title": "William PJ McCarthy™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/wm_mccarthy_5347.jpg?v=1787764611",
+   "name": "William PJ McCarthy™",
+   "class": "Shrub",
+   "year": "2006",
+   "breeder_listed": "Jalbert",
+   "breeder_code": "JALwilliam",
+   "zone_min": 4,
+   "zone_max": null,
+   "zone_text": "USDA 4-5+",
+   "offers": [
+    {
+     "variant_id": 45727203950727,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "wollerton-old-hall",
+   "product_id": 8261241143431,
+   "url": "https://lakeviewroses.com/products/wollerton-old-hall",
+   "title": "Wollerton Old Hall™",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/WollertonOldHall.jpg?v=1762542015",
+   "name": "Wollerton Old Hall™",
+   "class": "Shrub",
+   "year": "2011",
+   "breeder_listed": "David Austin",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43437936279687,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 64.95,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ]
+  },
+  {
+   "handle": "yukon-sun",
+   "product_id": 8744689860743,
+   "url": "https://lakeviewroses.com/products/yukon-sun",
+   "title": "Yukon Sun®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/yukonsun_4982.jpg?v=1787339220",
+   "name": "Yukon Sun®",
+   "class": "Shrub",
+   "year": "2023",
+   "zone_min": 2,
+   "zone_max": null,
+   "zone_text": "USDA 2-4+",
+   "offers": [
+    {
+     "variant_id": 45556314865799,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 50.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  },
+  {
+   "handle": "yves-piaget",
+   "product_id": 8259973218439,
+   "url": "https://lakeviewroses.com/products/yves-piaget",
+   "title": "Yves Piaget®",
+   "image": "https://cdn.shopify.com/s/files/1/0689/0264/9991/files/Yves_Piaget_005.jpg?v=1767915324",
+   "name": "Yves Piaget®",
+   "class": "Hybrid Tea",
+   "year": "1985",
+   "breeder_listed": "Meilland",
+   "zone_min": 8,
+   "zone_max": null,
+   "zone_text": "USDA 8+",
+   "offers": [
+    {
+     "variant_id": 43434782982279,
+     "label": "",
+     "size": "",
+     "root": "MF",
+     "root_source": "vendor_default",
+     "price": 54.95,
+     "compare_at": null,
+     "in_stock": true
+    }
+   ]
+  }
+ ]
+}
