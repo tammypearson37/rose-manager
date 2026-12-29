@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My roses · Rose Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<style>
+  .wrap { max-width: 1360px; margin: 0 auto; padding: 0 28px 64px; }
+  @media (max-width: 860px) { .wrap { padding: 0 16px 48px; } }
+  .head-actions { display: flex; gap: 10px; }
+  [hidden] { display: none !important; }
+
+  /* sign in */
+  .signin { max-width: 420px; margin: 40px auto; background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 28px; display: grid; gap: 14px; text-align: center; }
+  .signin h2 { font-family: "Cormorant Garamond", Georgia, serif; font-size: 30px; margin: 0; font-weight: 600; }
+  .signin p { margin: 0; color: var(--muted); }
+  .signin form { display: grid; gap: 10px; text-align: left; }
+  .signin .sent { background: var(--leaf-soft); color: var(--leaf); border-radius: 10px; padding: 12px 14px; }
+  .signin .err { background: var(--rose-soft); color: var(--rose); border-radius: 10px; padding: 12px 14px; }
+
+  /* toolbar */
+  .toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; }
+  .tabs { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px; flex-wrap: wrap; }
+  .tab { border: 0; background: none; padding: 6px 12px; border-radius: 8px; cursor: pointer; color: var(--muted); font-weight: 500; }
+  .tab:hover { color: var(--ink); }
+  .tab[aria-selected="true"] { background: var(--ink); color: #fff; }
+  .tab .n { font-size: 12px; opacity: .7; margin-left: 4px; }
+  .toolbar .grow { flex: 1; }
+  .toolbar .input { width: auto; min-width: 180px; background-color: var(--surface); }
+
+  /* list */
+  .group { margin-bottom: 26px; }
+  .group h3 { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px;
+    display: flex; align-items: center; gap: 8px; }
+  .group h3 .sun { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--faint); }
+  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .pcard { display: grid; grid-template-columns: 92px 1fr; background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); overflow: hidden; cursor: pointer; text-align: left; padding: 0;
+    transition: transform .15s, box-shadow .15s, border-color .15s; }
+  .pcard:hover, .pcard:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px -12px rgba(140,47,69,.35);
+    border-color: #e2cdd1; outline: none; }
+  .pcard .ph { background: var(--rose-soft); min-height: 92px; }
+  .pcard .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .pcard .bd { padding: 11px 14px; min-width: 0; display: grid; gap: 3px; align-content: start; }
+  .pcard .nm { font-family: "Cormorant Garamond", Georgia, serif; font-size: 20px; font-weight: 600; line-height: 1.15; }
+  .pcard .meta { color: var(--muted); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pcard .row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 3px; }
+  .chip-s { font-size: 11.5px; border-radius: 999px; padding: 1px 8px; background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
+  .chip-s.wishlist { background: #fdf3e2; border-color: transparent; color: #8a5a1f; }
+  .chip-s.ordered { background: #e7eef6; border-color: transparent; color: #2f5f86; }
+  .chip-s.growing { background: var(--leaf-soft); border-color: transparent; color: var(--leaf); }
+
+  .empty { text-align: center; padding: 56px 20px; color: var(--muted); background: var(--surface);
+    border: 1px dashed var(--line); border-radius: var(--radius); display: grid; gap: 10px; justify-items: center; }
+  .empty h3 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ink); font-size: 26px; margin: 0; }
+  .empty .btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+
+  /* rose picker */
+  .picker { position: relative; }
+  .suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); background: var(--surface); border: 1px solid var(--line);
+    border-radius: 12px; box-shadow: 0 14px 30px -12px rgba(43,29,32,.3); z-index: 5; max-height: 300px; overflow: auto; padding: 4px; }
+  .suggest button { display: flex; width: 100%; gap: 10px; align-items: center; text-align: left; background: none; border: 0;
+    padding: 7px 8px; border-radius: 8px; cursor: pointer; }
+  .suggest button:hover, .suggest button.active { background: var(--bg); }
+  .suggest img, .suggest .noimg { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; background: var(--rose-soft); flex: none; }
+  .suggest small { color: var(--muted); display: block; }
+  .linked { display: flex; gap: 8px; align-items: center; font-size: 13px; color: var(--leaf); background: var(--leaf-soft);
+    border-radius: 10px; padding: 7px 10px; }
+  .linked .linkish { margin-left: auto; color: var(--leaf); }
+  .hint { font-size: 12.5px; color: var(--muted); margin-top: 5px; }
+
+  /* photos */
+  .photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 8px; }
+  .photo { position: relative; aspect-ratio: 1; border-radius: 10px; overflow: hidden; background: var(--rose-soft); }
+  .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .photo button { position: absolute; top: 4px; right: 4px; width: 24px; height: 24px; border-radius: 50%; border: 0;
+    background: rgba(43,29,32,.7); color: #fff; cursor: pointer; line-height: 1; }
+  .photo.pending { opacity: .6; }
+  .addphoto { aspect-ratio: 1; border: 1.5px dashed var(--line); border-radius: 10px; display: flex; align-items: center;
+    justify-content: center; color: var(--muted); cursor: pointer; font-size: 13px; text-align: center; padding: 6px; }
+  .addphoto:hover { border-color: var(--rose); color: var(--rose); }
+
+  /* beds dialog */
+  .bedrow { display: grid; grid-template-columns: 1fr 120px auto auto; gap: 8px; align-items: center; }
+  .bedrow .count { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+  @media (max-width: 560px) { .bedrow { grid-template-columns: 1fr auto; } .bedrow select, .bedrow .count { display: none; } }
+</style>
+</head>
+<body>
+<header class="page-head">
+  <div>
+    <p class="eyebrow">Your garden</p>
+    <h1>My roses</h1>
+  </div>
+  <div class="head-actions" id="head-actions" hidden>
+    <button class="btn" type="button" id="open-beds">Beds</button>
+    <button class="btn primary" type="button" id="add-plant">＋ Add rose</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="signin" class="signin" hidden>
+    <h2>Sign in</h2>
+    <p>Rose Manager is invite-only. Enter the email you were invited with and we'll send you a sign-in link.</p>
+    <form id="signin-form">
+      <div class="field"><label for="email">Email</label>
+        <input class="input" id="email" type="email" required autocomplete="email"></div>
+      <button class="btn primary" type="submit">Email me a sign-in link</button>
+    </form>
+    <div class="sent" id="signin-sent" hidden></div>
+    <div class="err" id="signin-err" hidden></div>
+  </section>
+
+  <section id="garden" hidden>
+    <div class="toolbar">
+      <div class="tabs" role="tablist" id="tabs"></div>
+      <div class="grow"></div>
+      <select class="input" id="bed-filter" aria-label="Bed"></select>
+      <input class="input" id="search" type="search" placeholder="Search my roses" aria-label="Search my roses">
+    </div>
+    <div id="list"></div>
+  </section>
+</main>
+
+<!-- add / edit a rose -->
+<dialog class="sheet" id="plant-dialog">
+  <form id="plant-form" method="dialog">
+    <div class="sheet-head"><h2 id="plant-title">Add a rose</h2>
+      <button class="close-x" type="button" data-close aria-label="Close">×</button></div>
+    <div class="sheet-body">
+      <div class="field picker">
+        <label for="f-name">Rose</label>
+        <input class="input" id="f-name" required autocomplete="off" placeholder="Start typing a rose name…">
+        <div class="suggest" id="suggest" hidden></div>
+        <div class="hint" id="name-hint">Pick from Find roses to link it, or type any name.</div>
+      </div>
+      <div class="linked" id="linked" hidden></div>
+      <div class="grid2">
+        <div class="field"><label for="f-breeder">Breeder</label><input class="input" id="f-breeder"></div>
+        <div class="field"><label for="f-code">Breeder code</label><input class="input" id="f-code"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="f-status">Status</label><select class="input" id="f-status"></select></div>
+        <div class="field"><label for="f-root">Root</label><select class="input" id="f-root"></select>
+          <div class="hint" id="root-hint" hidden></div></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="f-bed">Bed</label><select class="input" id="f-bed"></select></div>
+        <div class="field"><label for="f-position">Position in bed</label><input class="input" id="f-position" placeholder="e.g. row 2, spot 3"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="f-vendor">Bought from</label><input class="input" id="f-vendor" list="vendor-list"></div>
+        <div class="field"><label for="f-size">Size bought</label><input class="input" id="f-size" list="size-list" placeholder="Band, 1-gal, Bare root…"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="f-bought">Bought on</label><input class="input" id="f-bought" type="date"></div>
+        <div class="field"><label for="f-price">Price paid</label><input class="input" id="f-price" type="number" min="0" step="0.01" inputmode="decimal"></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="f-planted">Planted on</label><input class="input" id="f-planted" type="date"></div>
+        <div></div>
+      </div>
+      <div class="field"><label for="f-notes">Notes</label><textarea class="input" id="f-notes" rows="3"></textarea></div>
+      <div class="field"><span class="label">Photos</span>
+        <div class="photos" id="photos"></div>
+        <input type="file" id="photo-input" accept="image/*" multiple hidden>
+      </div>
+    </div>
+    <div class="sheet-foot">
+      <button class="btn danger" type="button" id="delete-plant" hidden>Delete</button>
+      <span class="spacer"></span>
+      <button class="btn" type="button" data-close>Cancel</button>
+      <button class="btn primary" type="submit" id="save-plant">Save</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- beds -->
+<dialog class="sheet" id="beds-dialog">
+  <div class="sheet-head"><h2>Beds</h2>
+    <button class="close-x" type="button" data-close aria-label="Close">×</button></div>
+  <div class="sheet-body">
+    <p class="hint" style="margin:0">Name the beds or areas where your roses grow. Changes save as you go.</p>
+    <div id="bed-rows" style="display:grid;gap:8px"></div>
+    <form id="new-bed" style="display:flex;gap:8px">
+      <input class="input" id="new-bed-name" placeholder="New bed, e.g. Front fence bed" required>
+      <button class="btn" type="submit">Add bed</button>
+    </form>
+  </div>
+  <div class="sheet-foot"><button class="btn primary" type="button" data-close>Done</button></div>
+</dialog>
+
+<datalist id="vendor-list"></datalist>
+<datalist id="size-list">
+  <option value="Band"><option value="1-gal"><option value="2-gal"><option value="3-gal"><option value="5-gal">
+  <option value="Bare root"><option value="Small (band)"><option value="Medium"><option value="Large">
+</datalist>
+
+<script type="module" src="js/my-roses.js"></script>
+</body>
+</html>

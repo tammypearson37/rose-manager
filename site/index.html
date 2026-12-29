@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rose Manager</title>
+<title>Find roses · Rose Manager</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
 <style>
   :root {
     --bg: #fbf7f4; --surface: #fff; --ink: #2b1d20; --muted: #7a6a6d; --faint: #a89a9c;
@@ -20,7 +21,7 @@
   a { color: inherit; }
   button, input, select { font: inherit; color: inherit; }
 
-  header { padding: 40px 28px 24px; max-width: 1360px; margin: 0 auto; display: flex;
+  header { padding: 32px 28px 22px; max-width: 1360px; margin: 0 auto; display: flex;
     align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
   .eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--rose);
     font-weight: 600; margin: 0 0 6px; }
@@ -106,6 +107,11 @@
   .more-offers { margin-top: 6px; background: none; border: 0; color: var(--rose); cursor: pointer; padding: 0; font-size: 13px; }
   @media (max-width: 560px) { .offers .vz, .offers .hide-sm { display: none; } }
 
+  .mine-btn { display: none; margin-top: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
+    padding: 3px 10px; font-size: 12px; cursor: pointer; color: var(--rose); font-weight: 500; white-space: nowrap; }
+  .mine-btn:hover { border-color: var(--rose); }
+  .mine-btn.owned { color: var(--leaf); border-color: transparent; background: var(--leaf-soft); }
+  body.signed-in .mine-btn { display: inline-block; }
   .empty { text-align: center; padding: 64px 20px; color: var(--muted); background: var(--surface);
     border: 1px dashed var(--line); border-radius: var(--radius); }
   .empty h3 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ink); font-size: 26px; margin: 0 0 4px; }
@@ -117,8 +123,8 @@
 <body>
 <header>
   <div>
-    <p class="eyebrow">Find roses</p>
-    <h1>Rose Manager</h1>
+    <p class="eyebrow">Search rose nurseries</p>
+    <h1>Find roses</h1>
   </div>
   <div class="stats" id="stats">Loading catalog…</div>
 </header>
@@ -191,6 +197,7 @@
     return;
   }
   const { roses, vendors } = catalog;
+  window.ROSE_CATALOG = catalog;
   const vendorName = id => vendors[id]?.name || id;
 
   // flatten offers once
@@ -305,13 +312,14 @@
       ...[r.class, r.color, r.year].filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`),
     ].join("");
     const nv = new Set(offers.map(o => o.vendor)).size;
-    return `<article class="card">
+    return `<article class="card" data-rose="${esc(r.id)}">
       <div class="thumb">${r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>
       <div class="main">
         <div class="head">
           <div><h3 class="name">${esc(r.name)}</h3><div class="sub">${sub}</div></div>
           <div class="price">${low ? `<small>from</small><b>${money(low.price, low.currency)}</b>` : `<small>Sold out</small>`}
-            <small>${nv} vendor${nv === 1 ? "" : "s"}</small></div>
+            <small>${nv} vendor${nv === 1 ? "" : "s"}</small>
+            <button type="button" class="mine-btn" data-add-rose="${esc(r.id)}">＋ My roses</button></div>
         </div>
         <div class="tags">${tags}</div>
         <table class="offers"><tbody>${rows.map((o, i) => tr(o, i >= MAX_ROWS)).join("")}</tbody></table>
@@ -372,5 +380,16 @@
   render();
 })();
 </script>
+<dialog class="sheet" id="quick-add" style="width:min(420px,calc(100vw - 24px))">
+  <div class="sheet-head"><h2 id="qa-title">Add to my roses</h2>
+    <button class="close-x" type="button" data-close aria-label="Close">×</button></div>
+  <div class="sheet-body"><p class="hint" style="margin:0;color:var(--muted)">Save it as:</p>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn" type="button" data-status="wishlist">Wishlist</button>
+      <button class="btn" type="button" data-status="ordered">Ordered</button>
+      <button class="btn primary" type="button" data-status="growing">Growing</button>
+    </div></div>
+</dialog>
+<script type="module" src="js/find.js"></script>
 </body>
 </html>

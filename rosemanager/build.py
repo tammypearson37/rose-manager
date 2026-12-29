@@ -112,8 +112,10 @@ def build(vendors_cfg, overrides, log=print):
         mins = [it["zone_min"] for it in members if it.get("zone_min") is not None]
         maxs = [it["zone_max"] for it in members if it.get("zone_max") is not None]
         name = first("name")
+        ckey = next((it["_code"] for it in members if it["_code"]), "")
         roses.append({
-            "id": members[0]["vendor"] + ":" + members[0]["handle"],
+            # stable across refreshes: registered code if any, else normalized name
+            "id": ("code:" + ckey) if ckey else "name:" + re.sub(r"\s+", "-", members[0]["_name"] or members[0]["handle"]),
             "name": name,
             "breeder": best[0] or "No breeder listed",
             "breeder_source": best[1],
@@ -136,6 +138,11 @@ def build(vendors_cfg, overrides, log=print):
                            for o in it.get("offers", [])],
             } for it in members],
         })
+    seen = collections.Counter()
+    for r in sorted(roses, key=lambda r: r["listings"][0]["url"]):
+        seen[r["id"]] += 1
+        if seen[r["id"]] > 1:  # rare: same name, kept apart by overrides
+            r["id"] += "~" + str(seen[r["id"]])
     roses.sort(key=lambda r: r["name"].lower())
     catalog = {"generated_at": now(), "vendors": vendors, "roses": roses}
     save_json(os.path.join(SITE, "catalog.json"), catalog, compact=True)
