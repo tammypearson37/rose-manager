@@ -9,112 +9,85 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/app.css">
 <style>
-  :root {
-    --bg: #fbf7f4; --surface: #fff; --ink: #2b1d20; --muted: #7a6a6d; --faint: #a89a9c;
-    --line: #eadfdb; --rose: #8c2f45; --rose-soft: #f6e7ea; --leaf: #4f6b4a; --leaf-soft: #e9efe6;
-    --radius: 14px;
-    --or: #4f6b4a; --dh: #8a5a1f; --mf: #2f5f86; --g: #6b5a8c; --unk: #a89a9c;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-    font: 14.5px/1.5 Inter, system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
-  a { color: inherit; }
-  button, input, select { font: inherit; color: inherit; }
-
-  header { padding: 32px 28px 22px; max-width: 1360px; margin: 0 auto; display: flex;
+  header { padding: 36px 28px 24px; max-width: 1360px; margin: 0 auto; display: flex;
     align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
-  .eyebrow { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--rose);
-    font-weight: 600; margin: 0 0 6px; }
-  h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; font-size: clamp(36px, 5vw, 52px);
-    line-height: 1; margin: 0; }
   .stats { color: var(--muted); font-size: 13px; text-align: right; }
-  .stats b { color: var(--ink); font-weight: 600; }
+  .stats b { color: var(--ink); font-weight: 500; }
 
   .layout { max-width: 1360px; margin: 0 auto; padding: 0 28px 64px; display: grid;
     grid-template-columns: 270px 1fr; gap: 28px; align-items: start; }
   @media (max-width: 860px) { .layout { grid-template-columns: 1fr; padding: 0 16px 48px; } header { padding: 28px 16px 18px; } }
 
   /* ---------- filters */
-  aside { position: sticky; top: 16px; background: var(--surface); border: 1px solid var(--line);
-    border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; gap: 18px; }
+  aside { position: sticky; top: 16px; background: transparent; border: 0;
+    padding: 2px 0 0; display: flex; flex-direction: column; gap: 20px; }
   @media (max-width: 860px) { aside { position: static; } }
-  .field > label, .field > .label { display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
-    color: var(--muted); font-weight: 600; margin-bottom: 6px; }
-  .input, select { width: 100%; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
-    padding: 9px 12px; outline: none; transition: border-color .15s, box-shadow .15s; }
-  select { appearance: none; -webkit-appearance: none; padding-right: 32px; cursor: pointer;
-    background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
-    background-position: calc(100% - 17px) 55%, calc(100% - 12px) 55%; background-size: 5px 5px; background-repeat: no-repeat; }
-  .input:focus, select:focus { border-color: var(--rose); box-shadow: 0 0 0 3px var(--rose-soft); }
   .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip { border: 1px solid var(--line); background: var(--bg); border-radius: 999px; padding: 5px 11px;
+  .chip { border: 1px solid #ddd1c7; background: var(--surface); border-radius: 999px; padding: 5px 11px;
     cursor: pointer; font-size: 13px; display: inline-flex; align-items: center; gap: 6px; user-select: none;
     transition: background .15s, border-color .15s; }
-  .chip:hover { border-color: #d9c6c1; }
-  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
-  .chip[aria-pressed="true"] .root { box-shadow: 0 0 0 1.5px #fff; }
+  .chip:hover { border-color: #c9b9ad; }
+  .chip[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
   .toggle { display: flex; align-items: center; gap: 8px; cursor: pointer; user-select: none; }
   .toggle input { accent-color: var(--rose); width: 16px; height: 16px; margin: 0; }
   .reset { background: none; border: 0; color: var(--rose); cursor: pointer; padding: 0; font-weight: 500; text-align: left; }
   .legend { font-size: 12.5px; color: var(--muted); display: grid; gap: 4px; border-top: 1px solid var(--line); padding-top: 14px; }
   .legend div { display: flex; gap: 8px; align-items: center; }
 
-  .root { display: inline-flex; align-items: center; justify-content: center; min-width: 26px; height: 20px;
-    padding: 0 5px; border-radius: 5px; font-size: 11px; font-weight: 600; letter-spacing: .03em; color: #fff; }
-  .root.OR { background: var(--or); } .root.DH { background: var(--dh); } .root.MF { background: var(--mf); }
-  .root.G { background: var(--g); } .root.unk { background: var(--unk); }
-
   /* ---------- results */
   .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
-  .bar h2 { font-size: 15px; font-weight: 600; margin: 0; color: var(--muted); letter-spacing: .01em; }
+  .bar h2 { font-size: 14px; font-weight: 500; margin: 0; color: var(--muted); letter-spacing: .01em; }
   .bar .sort { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
   .bar .sort select { width: auto; background-color: var(--surface); }
-  .list { display: grid; gap: 14px; }
+  .list { display: grid; gap: 16px; }
 
-  .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
-    display: grid; grid-template-columns: 148px 1fr; overflow: hidden; }
+  .card { background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius);
+    display: grid; grid-template-columns: 160px 1fr; overflow: hidden; }
   @media (max-width: 560px) { .card { grid-template-columns: 96px 1fr; } }
-  .thumb { background: var(--rose-soft); min-height: 148px; }
+  .thumb { background: #ebdcd8; min-height: 160px; }
   .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .main { padding: 14px 18px 12px; min-width: 0; }
+  .main { padding: 16px 20px 14px; min-width: 0; }
   .head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
-  .name { font-family: "Cormorant Garamond", Georgia, serif; font-size: 23px; font-weight: 600; line-height: 1.15; margin: 0; }
+  .name { font-family: var(--serif); font-size: 25px; font-weight: 600; line-height: 1.1; margin: 0; }
   .price { text-align: right; white-space: nowrap; }
-  .price b { font-size: 17px; font-weight: 600; }
+  .price b { font-size: 17px; font-weight: 500; }
   .price small { display: block; color: var(--muted); font-size: 12px; }
   .sub { color: var(--muted); font-size: 13px; margin-top: 3px; }
   .sub .breeder { color: var(--ink); font-weight: 500; }
-  .sub .code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--leaf); font-size: 12px; }
+  .sub .code { color: var(--muted); }
   .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
-  .tag { background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; font-size: 12px; color: var(--muted); }
-  .tag.zone { background: var(--leaf-soft); border-color: transparent; color: var(--leaf); font-weight: 500; }
+  .tag { background: transparent; border: 1px solid #e1d5cb; border-radius: 999px; padding: 1px 9px; font-size: 11.5px; color: #6b5a5e; }
+  .tag.zone { color: var(--ink); }
 
-  table.offers { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 13px; }
-  .offers td { padding: 7px 8px; border-top: 1px solid var(--line); vertical-align: middle; }
+  table.offers { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 13px; }
+  .offers td { padding: 5px 6px; vertical-align: baseline; white-space: nowrap; }
+  .offers td.lead { width: 100%; padding: 0 4px; }
+  .offers td.lead::before { content: ""; display: block; border-bottom: 1px dotted #cdbfb4; transform: translateY(-3px); }
   .offers td:first-child { padding-left: 0; }
   .offers td:last-child { padding-right: 0; text-align: right; }
   .offers tr { cursor: pointer; }
-  .offers tr:hover td { background: var(--bg); }
+  .offers tr:hover td:not(.lead) { color: var(--rose); }
   .offers a { text-decoration: none; font-weight: 500; }
   .offers a:hover { color: var(--rose); text-decoration: underline; }
   .offers .vz { color: var(--muted); white-space: nowrap; }
-  .offers .p { font-weight: 600; white-space: nowrap; }
+  .offers .p { font-weight: 500; white-space: nowrap; }
+  .offers .sale { color: var(--rose); }
   .offers .was { color: var(--faint); text-decoration: line-through; font-weight: 400; margin-right: 4px; }
   .offers .out td { color: var(--faint); }
   .offers .out .p { font-weight: 400; }
   .stock { font-size: 12px; white-space: nowrap; }
-  .stock.in { color: var(--leaf); } .stock.no { color: var(--faint); }
+  .stock.in { display: none; } .stock.no { color: var(--faint); }
   .more-offers { margin-top: 6px; background: none; border: 0; color: var(--rose); cursor: pointer; padding: 0; font-size: 13px; }
-  @media (max-width: 560px) { .offers .vz, .offers .hide-sm { display: none; } }
+  @media (max-width: 560px) { .offers .vz, .offers .hide-sm, .offers td:last-child { display: none; } .offers td.p { padding-right: 0; } }
 
-  .mine-btn { display: none; margin-top: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 999px;
-    padding: 3px 10px; font-size: 12px; cursor: pointer; color: var(--rose); font-weight: 500; white-space: nowrap; }
+  .mine-btn { display: none; margin-top: 8px; border: 1px solid #e7c9d0; background: transparent; border-radius: 999px;
+    padding: 3px 10px; font-size: 11.5px; cursor: pointer; color: var(--rose); font-weight: 500; white-space: nowrap; }
   .mine-btn:hover { border-color: var(--rose); }
   .mine-btn.owned { color: var(--leaf); border-color: transparent; background: var(--leaf-soft); }
   body.signed-in .mine-btn { display: inline-block; }
-  .empty { text-align: center; padding: 64px 20px; color: var(--muted); background: var(--surface);
-    border: 1px dashed var(--line); border-radius: var(--radius); }
-  .empty h3 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ink); font-size: 26px; margin: 0 0 4px; }
+  .empty { text-align: center; padding: 64px 20px; color: var(--muted); background: transparent;
+    border: 1px dashed #d8ccc2; border-radius: var(--radius); }
+  .empty h3 { font-family: var(--serif); color: var(--ink); font-size: 28px; font-weight: 500; margin: 0 0 4px; }
   #sentinel { height: 1px; }
   footer { max-width: 1360px; margin: 0 auto; padding: 0 28px 40px; color: var(--muted); font-size: 12.5px; }
   footer a { color: var(--rose); }
@@ -137,11 +110,11 @@
     </div>
     <div class="field">
       <label for="breeder">Breeder</label>
-      <select id="breeder"></select>
+      <select class="input" id="breeder"></select>
     </div>
     <div class="field">
       <label for="zone">Grows in zone</label>
-      <select id="zone"></select>
+      <select class="input" id="zone"></select>
     </div>
     <div class="field">
       <span class="label">Root type</span>
@@ -149,7 +122,7 @@
     </div>
     <div class="field">
       <label for="vendor">Vendor</label>
-      <select id="vendor"></select>
+      <select class="input" id="vendor"></select>
     </div>
     <label class="toggle"><input type="checkbox" id="instock"> In stock only</label>
     <button class="reset" id="reset" type="button">Clear all filters</button>
@@ -160,7 +133,7 @@
     <div class="bar">
       <h2 id="count"></h2>
       <label class="sort">Sort
-        <select id="sort">
+        <select class="input" id="sort">
           <option value="name">Name</option>
           <option value="price">Lowest price</option>
           <option value="vendors">Most vendors</option>
@@ -299,7 +272,8 @@
         <td class="hide-sm">${esc(o.size || "—")}</td>
         <td>${rootBadge(o.root)}</td>
         <td class="vz" title="${esc(o.l.zone_text)}">${esc(lz)}</td>
-        <td class="p">${o.compare_at ? `<span class="was">${money(o.compare_at, o.currency)}</span>` : ""}${money(o.price, o.currency)}</td>
+        <td class="lead" aria-hidden="true"></td>
+        <td class="p">${o.compare_at ? `<span class="was">${money(o.compare_at, o.currency)}</span><span class="sale">${money(o.price, o.currency)}</span>` : money(o.price, o.currency)}</td>
         <td><span class="stock ${o.in_stock ? "in" : "no"}">${o.in_stock ? "In stock" : "Sold out"}</span></td>
       </tr>`;
     };
@@ -319,7 +293,7 @@
           <div><h3 class="name">${esc(r.name)}</h3><div class="sub">${sub}</div></div>
           <div class="price">${low ? `<small>from</small><b>${money(low.price, low.currency)}</b>` : `<small>Sold out</small>`}
             <small>${nv} vendor${nv === 1 ? "" : "s"}</small>
-            <button type="button" class="mine-btn" data-add-rose="${esc(r.id)}">＋ My roses</button></div>
+            <button type="button" class="mine-btn" data-add-rose="${esc(r.id)}">＋ Your roses</button></div>
         </div>
         <div class="tags">${tags}</div>
         <table class="offers"><tbody>${rows.map((o, i) => tr(o, i >= MAX_ROWS)).join("")}</tbody></table>

@@ -1,6 +1,6 @@
 import {
   supabase, getUser, renderNav, sendSignInLink, toast, esc, rootBadge, ROOTS, STATUSES,
-  loadCatalog, plantFromCatalog, CARE_KINDS,
+  loadCatalog, plantFromCatalog,
 } from "./app.js";
 
 const $ = id => document.getElementById(id);
@@ -139,7 +139,7 @@ function render() {
   $("list").innerHTML = groups.map(([b, ps]) => `<div class="group">
       <h3>${esc(b.name)} <span class="sun">${b.sun ? "· " + sunText[b.sun] : ""} · ${ps.length}</span></h3>
       <div class="cards">${ps.map(card).join("")}</div></div>`).join("") +
-    (loose.length ? `<div class="group"><h3>${groups.length ? "Not in a bed" : "My roses"} <span class="sun">· ${loose.length}</span></h3>
+    (loose.length ? `<div class="group"><h3>${groups.length ? "Not in a bed" : "Your roses"} <span class="sun">· ${loose.length}</span></h3>
       <div class="cards">${loose.map(card).join("")}</div></div>` : "");
 }
 
@@ -211,7 +211,6 @@ export function openPlant(p = null, preset = {}) {
   $("delete-plant").hidden = !p;
   setLinked(v.catalog_rose_id ? (state.byId[v.catalog_rose_id] || { id: v.catalog_rose_id, name: v.name, listings: [] }) : null, false);
   drawPhotos();
-  drawCare(p);
   $("suggest").hidden = true;
   dlg.showModal();
   if (!p) $("f-name").focus();
@@ -437,21 +436,3 @@ $("new-bed").addEventListener("submit", async e => {
   state.beds.push(data); $("new-bed-name").value = ""; drawBeds(); render();
 });
 
-// ------------------------------------------------------------------ care history for one rose
-
-async function drawCare(p) {
-  $("care-wrap").hidden = !p;
-  if (!p) return;
-  $("care-list").innerHTML = `<span class="hint">Loading…</span>`;
-  // care logged for this rose, its bed, or all roses
-  const or = [`plant_id.eq.${p.id}`, "and(plant_id.is.null,bed_id.is.null)"];
-  if (p.bed_id) or.push(`and(plant_id.is.null,bed_id.eq.${p.bed_id})`);
-  const { data, error } = await supabase.from("care_log").select("kind, done_on, notes")
-    .or(or.join(",")).order("done_on", { ascending: false }).limit(8);
-  if (editing?.id !== p.id) return;  // dialog moved on
-  if (error || !data.length) { $("care-list").innerHTML = `<span class="hint">${error ? "Couldn't load care." : "No care logged yet."}</span>`; return; }
-  $("care-list").innerHTML = data.map(e => {
-    const k = CARE_KINDS.find(x => x[0] === e.kind) || CARE_KINDS[CARE_KINDS.length - 1];
-    return `<div class="ce"><span>${k[2]}</span><span>${esc(k[1])}${e.notes ? " · " + esc(e.notes) : ""}</span><span>${esc(fmtDate(e.done_on))}</span></div>`;
-  }).join("");
-}

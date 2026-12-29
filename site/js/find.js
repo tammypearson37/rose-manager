@@ -1,4 +1,4 @@
-// Find roses: navigation, and "＋ My roses" buttons on each card when signed in.
+// Find roses: navigation, and "＋ Your roses" buttons on each card when signed in.
 import { supabase, getUser, renderNav, toast, esc, plantFromCatalog, STATUSES } from "./app.js";
 
 renderNav("find");
@@ -11,8 +11,8 @@ function mark(root = document) {
   for (const b of root.querySelectorAll("[data-add-rose]")) {
     const st = mine.get(b.dataset.addRose);
     b.classList.toggle("owned", !!st);
-    b.textContent = st ? `✓ ${label(st)}` : "＋ My roses";
-    b.title = st ? "In My roses. Click to open." : "Add to My roses";
+    b.textContent = st ? `✓ ${label(st)}` : "＋ Your roses";
+    b.title = st ? "In Your roses. Click to open." : "Add to Your roses";
   }
 }
 
@@ -61,5 +61,5 @@ dlg.addEventListener("click", async e => {
   if (error) { toast("Couldn't add: " + esc(error.message), 6000); return; }
   mine.set(rose.id, s.dataset.status);
   mark();
-  toast(`Added ${esc(rose.name)} to your ${esc(label(s.dataset.status).toLowerCase())}. <a href="my-roses.html">Open My roses</a>`);
+  toast(`Added ${esc(rose.name)} to your ${esc(label(s.dataset.status).toLowerCase())}. <a href="my-roses.html">Open Your roses</a>`);
 });

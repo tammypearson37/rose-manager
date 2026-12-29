@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>My roses · Rose Manager</title>
+<title>Your roses · Rose Manager</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -16,45 +16,45 @@
 
   /* toolbar */
   .toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; }
-  .tabs { display: flex; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 4px; flex-wrap: wrap; }
-  .tab { border: 0; background: none; padding: 6px 12px; border-radius: 8px; cursor: pointer; color: var(--muted); font-weight: 500; }
+  .tabs { display: flex; gap: 20px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+  .tab { border: 0; background: none; padding: 8px 0; cursor: pointer; color: var(--muted); font-weight: 500;
+    border-bottom: 1.5px solid transparent; margin-bottom: -1px; }
   .tab:hover { color: var(--ink); }
-  .tab[aria-selected="true"] { background: var(--ink); color: #fff; }
-  .tab .n { font-size: 12px; opacity: .7; margin-left: 4px; }
+  .tab[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--rose); }
+  .tab .n { font-size: 12px; color: var(--faint); margin-left: 4px; }
   .toolbar .grow { flex: 1; }
   .toolbar .input { width: auto; min-width: 180px; background-color: var(--surface); }
 
   /* list */
   .group { margin-bottom: 26px; }
-  .group h3 { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px;
+  .group h3 { font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--rose); margin: 0 0 12px;
     display: flex; align-items: center; gap: 8px; }
   .group h3 .sun { text-transform: none; letter-spacing: 0; font-weight: 500; color: var(--faint); }
-  .cards { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
-  .pcard { display: grid; grid-template-columns: 92px 1fr; background: var(--surface); border: 1px solid var(--line);
-    border-radius: var(--radius); overflow: hidden; cursor: pointer; text-align: left; padding: 0;
-    transition: transform .15s, box-shadow .15s, border-color .15s; }
-  .pcard:hover, .pcard:focus-visible { transform: translateY(-2px); box-shadow: 0 10px 24px -12px rgba(140,47,69,.35);
-    border-color: #e2cdd1; outline: none; }
-  .pcard .ph { background: var(--rose-soft); min-height: 92px; }
+  .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .pcard { display: grid; grid-template-columns: 76px 1fr; gap: 14px; background: var(--surface); border: 1px solid var(--line-soft);
+    border-radius: var(--radius); overflow: hidden; cursor: pointer; text-align: left; padding: 12px;
+    transition: border-color .15s; }
+  .pcard:hover, .pcard:focus-visible { border-color: #d8c5bc; outline: none; }
+  .pcard .ph { background: #ebdcd8; width: 76px; height: 76px; border-radius: 10px; overflow: hidden; }
   .pcard .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .pcard .bd { padding: 11px 14px; min-width: 0; display: grid; gap: 3px; align-content: start; }
-  .pcard .nm { font-family: "Cormorant Garamond", Georgia, serif; font-size: 20px; font-weight: 600; line-height: 1.15; }
+  .pcard .bd { padding: 1px 0 0; min-width: 0; display: grid; gap: 3px; align-content: start; }
+  .pcard .nm { font-family: var(--serif); font-size: 22px; font-weight: 600; line-height: 1.1; }
   .pcard .meta { color: var(--muted); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .pcard .row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-top: 3px; }
-  .chip-s { font-size: 11.5px; border-radius: 999px; padding: 1px 8px; background: var(--bg); border: 1px solid var(--line); color: var(--muted); }
-  .chip-s.wishlist { background: #fdf3e2; border-color: transparent; color: #8a5a1f; }
-  .chip-s.ordered { background: #e7eef6; border-color: transparent; color: #2f5f86; }
+  .chip-s { font-size: 11.5px; border-radius: 999px; padding: 1px 8px; background: transparent; border: 1px solid #e1d5cb; color: var(--muted); }
+  .chip-s.wishlist { background: var(--rose-soft); border-color: transparent; color: var(--rose); }
+  .chip-s.ordered { background: var(--tan-soft); border-color: transparent; color: var(--tan); }
   .chip-s.growing { background: var(--leaf-soft); border-color: transparent; color: var(--leaf); }
 
-  .empty { text-align: center; padding: 56px 20px; color: var(--muted); background: var(--surface);
-    border: 1px dashed var(--line); border-radius: var(--radius); display: grid; gap: 10px; justify-items: center; }
-  .empty h3 { font-family: "Cormorant Garamond", Georgia, serif; color: var(--ink); font-size: 26px; margin: 0; }
+  .empty { text-align: center; padding: 56px 20px; color: var(--muted); background: transparent;
+    border: 1px dashed #d8ccc2; border-radius: var(--radius); display: grid; gap: 10px; justify-items: center; }
+  .empty h3 { font-family: var(--serif); color: var(--ink); font-size: 28px; font-weight: 500; margin: 0; }
   .empty .btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
 
   /* rose picker */
   .picker { position: relative; }
   .suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); background: var(--surface); border: 1px solid var(--line);
-    border-radius: 12px; box-shadow: 0 14px 30px -12px rgba(43,29,32,.3); z-index: 5; max-height: 300px; overflow: auto; padding: 4px; }
+    border-radius: 12px; box-shadow: 0 14px 30px -12px rgba(43,33,36,.25); z-index: 5; max-height: 300px; overflow: auto; padding: 4px; }
   .suggest button { display: flex; width: 100%; gap: 10px; align-items: center; text-align: left; background: none; border: 0;
     padding: 7px 8px; border-radius: 8px; cursor: pointer; }
   .suggest button:hover, .suggest button.active { background: var(--bg); }
@@ -70,15 +70,12 @@
   .photo { position: relative; aspect-ratio: 1; border-radius: 10px; overflow: hidden; background: var(--rose-soft); }
   .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .photo button { position: absolute; top: 4px; right: 4px; width: 24px; height: 24px; border-radius: 50%; border: 0;
-    background: rgba(43,29,32,.7); color: #fff; cursor: pointer; line-height: 1; }
+    background: rgba(43,33,36,.7); color: #fff; cursor: pointer; line-height: 1; }
   .photo.pending { opacity: .6; }
-  .addphoto { aspect-ratio: 1; border: 1.5px dashed var(--line); border-radius: 10px; display: flex; align-items: center;
+  .addphoto { aspect-ratio: 1; border: 1px dashed #d8ccc2; border-radius: 10px; display: flex; align-items: center;
     justify-content: center; color: var(--muted); cursor: pointer; font-size: 13px; text-align: center; padding: 6px; }
   .addphoto:hover { border-color: var(--rose); color: var(--rose); }
 
-  .care-list { display: grid; gap: 4px; margin-bottom: 6px; font-size: 13px; }
-  .care-list .ce { display: flex; gap: 8px; color: var(--ink); }
-  .care-list .ce span:last-child { color: var(--muted); margin-left: auto; white-space: nowrap; }
   /* beds dialog */
   .bedrow { display: grid; grid-template-columns: 1fr 120px auto auto; gap: 8px; align-items: center; }
   .bedrow .count { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
@@ -89,7 +86,7 @@
 <header class="page-head">
   <div>
     <p class="eyebrow">Your garden</p>
-    <h1>My roses</h1>
+    <h1>Your roses</h1>
   </div>
   <div class="head-actions" id="head-actions" hidden>
     <button class="btn" type="button" id="open-beds">Beds</button>
@@ -163,10 +160,6 @@
       <div class="field"><span class="label">Photos</span>
         <div class="photos" id="photos"></div>
         <input type="file" id="photo-input" accept="image/*" multiple hidden>
-      </div>
-      <div class="field" id="care-wrap" hidden><span class="label">Recent care</span>
-        <div id="care-list" class="care-list"></div>
-        <a class="linkish" href="care.html" style="font-size:13px">Open Care →</a>
       </div>
     </div>
     <div class="sheet-foot">

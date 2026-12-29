@@ -18,10 +18,6 @@ export const STATUSES = [
   ["moved", "Moved"], ["removed", "Removed"], ["died", "Died"],
 ];
 
-export const CARE_KINDS = [
-  ["feed", "Feed", "🌱"], ["prune", "Prune", "✂️"], ["spray", "Spray", "💧"], ["water", "Water", "🚿"],
-  ["deadhead", "Deadhead", "🥀"], ["winterize", "Winter prep", "❄️"], ["other", "Other", "📝"],
-];
 
 /** Local YYYY-MM-DD for today (dates in the database are plain calendar dates). */
 export const today = () => {
@@ -89,8 +85,7 @@ export function renderNav(active) {
       <a class="brand" href="index.html">Rose Manager</a>
       <div class="links">
         <a href="index.html" ${active === "find" ? 'aria-current="page"' : ""}>Find roses</a>
-        <a href="my-roses.html" ${active === "mine" ? 'aria-current="page"' : ""}>My roses</a>
-        <a href="care.html" ${active === "care" ? 'aria-current="page"' : ""}>Care</a>
+        <a href="my-roses.html" ${active === "mine" ? 'aria-current="page"' : ""}>Your roses</a>
       </div>
       <div class="account" id="account"></div>
     </div>`;
