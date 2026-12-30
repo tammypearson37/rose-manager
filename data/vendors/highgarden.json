@@ -3,7 +3,7 @@
  "name": "High Garden Roses",
  "url": "https://highgardenroses.com",
  "currency": "USD",
- "prices_checked_at": "2026-12-29T15:31:35+00:00",
+ "prices_checked_at": "2026-12-30T10:00:06+00:00",
  "details_checked_at": null,
  "listings": [
   {
@@ -311,6 +311,65 @@
     "zone_text"
    ],
    "details_checked_at": "2026-12-29T15:22:07+00:00"
+  },
+  {
+   "handle": "ajouree-japanese-florist-shrub-rose",
+   "product_id": 11205975998776,
+   "url": "https://highgardenroses.com/products/ajouree-japanese-florist-shrub-rose",
+   "title": "Ajouree Japanese Florist Shrub Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0853/8898/4632/files/HighgardenRosesAjouree_7.jpg?v=1798600195",
+   "name": "Ajouree",
+   "class": "Shrub",
+   "offers": [
+    {
+     "variant_id": 54568618983736,
+     "label": "S / Own Root",
+     "size": "Small (band)",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 54568619016504,
+     "label": "M / Own Root",
+     "size": "Medium",
+     "root": "OR",
+     "root_source": "page",
+     "price": 60.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 54568619049272,
+     "label": "L / Own Root",
+     "size": "Large",
+     "root": "OR",
+     "root_source": "page",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "Makiko Kawamoto",
+   "year": "2020",
+   "origin": "Japan",
+   "fragrance": "Mild",
+   "plant_size": "3'",
+   "rebloom": "Yes",
+   "zone_min": 5,
+   "zone_max": 10,
+   "zone_text": "5-10",
+   "page_fields": [
+    "breeder_listed",
+    "fragrance",
+    "year",
+    "zone_max",
+    "zone_min",
+    "zone_text"
+   ],
+   "details_checked_at": "2026-12-30T10:00:06+00:00"
   },
   {
    "handle": "all-4-bouquet-netherlands-florist-shrub-rose",
@@ -2775,6 +2834,65 @@
     "zone_text"
    ],
    "details_checked_at": "2026-12-29T15:22:08+00:00"
+  },
+  {
+   "handle": "auscrystal-english-florist-climbing-rose",
+   "product_id": 11206003949880,
+   "url": "https://highgardenroses.com/products/auscrystal-english-florist-climbing-rose",
+   "title": "AUScrystal English Florist Climbing Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0853/8898/4632/files/HighgardenRosesAUScrystal_8.jpg?v=1798601347",
+   "name": "AUScrystal",
+   "class": "Climbing",
+   "breeder_listed": "David Austin",
+   "breeder_code": "AUScrystal",
+   "offers": [
+    {
+     "variant_id": 54568754413880,
+     "label": "S / Own Root",
+     "size": "Small (band)",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 54568754446648,
+     "label": "M / Own Root",
+     "size": "Medium",
+     "root": "OR",
+     "root_source": "page",
+     "price": 60.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 54568754479416,
+     "label": "L / Own Root",
+     "size": "Large",
+     "root": "OR",
+     "root_source": "page",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "year": "2000",
+   "origin": "UK",
+   "fragrance": "Soft-mild, old rose",
+   "plant_size": "6 1/2'-11'",
+   "rebloom": "Yes",
+   "zone_min": 5,
+   "zone_max": 10,
+   "zone_text": "5-10",
+   "page_fields": [
+    "fragrance",
+    "year",
+    "zone_max",
+    "zone_min",
+    "zone_text"
+   ],
+   "details_checked_at": "2026-12-30T10:00:04+00:00"
   },
   {
    "handle": "ausencart-english-florist-shrub-rose",
@@ -33192,6 +33310,63 @@
    "details_checked_at": "2026-12-29T15:22:05+00:00"
   },
   {
+   "handle": "paradise-beach-dutch-florist-shrub-rose",
+   "product_id": 11206083019064,
+   "url": "https://highgardenroses.com/products/paradise-beach-dutch-florist-shrub-rose",
+   "title": "Paradise Beach Dutch Florist Shrub Rose",
+   "image": "https://cdn.shopify.com/s/files/1/0853/8898/4632/files/HighgardenRosesParadisePeach_1.jpg?v=1798603298",
+   "name": "Paradise Beach",
+   "class": "Shrub",
+   "offers": [
+    {
+     "variant_id": 54569195798840,
+     "label": "S / Own Root",
+     "size": "Small (band)",
+     "root": "OR",
+     "root_source": "page",
+     "price": 35.0,
+     "compare_at": null,
+     "in_stock": false
+    },
+    {
+     "variant_id": 54569195831608,
+     "label": "M / Own Root",
+     "size": "Medium",
+     "root": "OR",
+     "root_source": "page",
+     "price": 60.0,
+     "compare_at": null,
+     "in_stock": true
+    },
+    {
+     "variant_id": 54569195864376,
+     "label": "L / Own Root",
+     "size": "Large",
+     "root": "OR",
+     "root_source": "page",
+     "price": 85.0,
+     "compare_at": null,
+     "in_stock": false
+    }
+   ],
+   "breeder_listed": "VIP roses",
+   "origin": "Netherlands",
+   "fragrance": "Mild, fruity",
+   "plant_size": "2 1/2'-3 1/3'",
+   "rebloom": "Yes",
+   "zone_min": 5,
+   "zone_max": 10,
+   "zone_text": "5-10",
+   "page_fields": [
+    "breeder_listed",
+    "fragrance",
+    "zone_max",
+    "zone_min",
+    "zone_text"
+   ],
+   "details_checked_at": "2026-12-30T10:00:03+00:00"
+  },
+  {
    "handle": "paris-japanese-florist-shrub-rose",
    "product_id": 9598067179832,
    "url": "https://highgardenroses.com/products/paris-japanese-florist-shrub-rose",
@@ -42929,7 +43104,7 @@
      "root_source": "page",
      "price": 60.0,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     },
     {
      "variant_id": 49962588406072,
