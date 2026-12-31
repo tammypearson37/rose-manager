@@ -23,25 +23,50 @@ const cors = {
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), { status, headers: { ...cors, "Content-Type": "application/json" } });
 
+// A failure we can explain to the person who clicked "Refresh now".
+class RefreshError extends Error {
+  constructor(message: string, readonly status = 502) { super(message); }
+}
+
+/** Call the workflow's GitHub API and turn the common failures into plain messages. */
 async function github(path: string, init: RequestInit = {}) {
   const token = Deno.env.get("GH_REFRESH_TOKEN");
-  if (!token) throw new Error("GH_REFRESH_TOKEN is not set");
-  return fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}${path}`, {
-    ...init,
-    headers: {
-      Accept: "application/vnd.github+json",
-      Authorization: `Bearer ${token}`,
-      "X-GitHub-Api-Version": "2022-11-28",
-      "User-Agent": "rose-manager-refresh",
-      ...(init.body ? { "Content-Type": "application/json" } : {}),
-    },
-  });
+  if (!token) throw new RefreshError("The GitHub token isn't set up yet. Store it in Supabase as GH_REFRESH_TOKEN.", 503);
+  let res: Response;
+  try {
+    res = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${WORKFLOW}${path}`, {
+      ...init,
+      headers: {
+        Accept: "application/vnd.github+json",
+        Authorization: `Bearer ${token}`,
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "rose-manager-refresh",
+        ...(init.body ? { "Content-Type": "application/json" } : {}),
+      },
+    });
+  } catch (e) {
+    console.error(e);
+    throw new RefreshError("Couldn't reach GitHub. Try again in a few minutes.");
+  }
+  if (res.ok) return res;
+
+  console.error(`GitHub ${res.status} on ${path}: ${await res.text()}`);
+  if (res.status === 401)
+    throw new RefreshError("GitHub didn't accept the token. It may have expired, been revoked or been copied wrong.");
+  if (res.status === 403 || res.status === 429) {
+    if (res.headers.get("x-ratelimit-remaining") === "0" || res.status === 429)
+      throw new RefreshError("GitHub is limiting requests right now. Try again in a few minutes.");
+    throw new RefreshError("The GitHub token isn't allowed to run workflows. Give it Actions: Read and write.");
+  }
+  if (res.status === 404)
+    throw new RefreshError(`The GitHub token can't see ${REPO}. Give it access to that repository.`);
+  if (res.status === 422)
+    throw new RefreshError(`GitHub wouldn't start ${WORKFLOW} on ${BRANCH}. Check that the workflow still allows manual runs.`);
+  throw new RefreshError(`GitHub answered with an error (${res.status}). Try again in a few minutes.`);
 }
 
 async function latestRun() {
-  const res = await github(`/runs?per_page=1`);
-  if (!res.ok) throw new Error(`GitHub ${res.status}: ${await res.text()}`);
-  const r = (await res.json()).workflow_runs?.[0];
+  const r = (await (await github(`/runs?per_page=1`)).json()).workflow_runs?.[0];
   return r
     ? { status: r.status, conclusion: r.conclusion, created_at: r.created_at, updated_at: r.updated_at,
         event: r.event, url: r.html_url }
@@ -67,15 +92,15 @@ Deno.serve(async req => {
     const before = await latestRun();
     if (running(before)) return json({ error: "A refresh is already running.", run: before }, 409);
 
-    const res = await github(`/dispatches`, {
+    await github(`/dispatches`, {
       method: "POST",
       body: JSON.stringify({ ref: BRANCH, inputs: { details: "new" } }),
     });
-    if (!res.ok) throw new Error(`GitHub ${res.status}: ${await res.text()}`);
     console.log(`refresh started by ${user.email}`);
     return json({ started: true }, 202);
   } catch (e) {
+    if (e instanceof RefreshError) return json({ error: e.message }, e.status);
     console.error(e);
-    return json({ error: "Couldn't reach GitHub to start the refresh." }, 502);
+    return json({ error: "Something went wrong starting the refresh. Try again in a few minutes." }, 500);
   }
 });
