@@ -79,6 +79,74 @@ same_rose:
   - [heirloom:eleganza-sunny-sky, lakeview:eleganza-sunny-sky]
   - [heirloom:olivia-rose-austin, lakeview:olivia-rose]   # Lakeview lists no code
   - [davidaustin:susan-williams-ellis, lakeview:susan-william-ellis]   # Lakeview misspells it, no code
+  - [heirloom:parfuma-bliss, antiqueroseemporium:bliss-parfuma]   # ARE lists it as "Bliss - Parfuma®", no code
+  # Duplicates found by name scan 2026-12-31, confirmed by Tammy: series name left off
+  # (Sunbelt, Arborose, Fairytale, Parfuma, Eleganza, Veranda, Sunblaze, Meidiland) or spelling differences
+  - [heirloom:sunbelt-crazy-love, antiqueroseemporium:crazy-love-sunbelt]   # Crazy Love™ = Sunbelt® Crazy Love™
+  - [heirloom:sunbelt-desmond-tutu, antiqueroseemporium:desmond-tutu-sunbelt]   # Desmond Tutu™ = Sunbelt® Desmond Tutu
+  - [lakeview:sunbelt-garden-flame, antiqueroseemporium:garden-flame-sunbelt]   # Garden Flame™ = Sunbelt® Garden Flame™
+  - [heirloom:sunbelt-plum-perfect, edmunds:rose-floribunda-plum-perfect™]   # Plum Perfect™ = Sunbelt® Plum Perfect
+  - [heirloom:sunbelt-savannah, antiqueroseemporium:savannah-sunbelt]   # Savannah™ = Sunbelt® Savannah
+  - [heirloom:sunbelt-soul-sister, antiqueroseemporium:soul-sister-sunbelt]   # Soul Sister™ = Sunbelt® Soul Sister™
+  - [heirloom:sunbelt-south-africa, edmunds:rose-floribunda-south-africa®]   # South Africa® = Sunbelt® South Africa®
+  - [heirloom:sunbelt-tupelo-honey, antiqueroseemporium:tupelo-honey-sunbelt]   # Tupelo Honey = Sunbelt® Tupelo Honey™
+  - [heirloom:arborose-florentina, antiqueroseemporium:florentina-arborose]   # Florentina™ = Arborose® Florentina
+  - [heirloom:arborose-honeymoon, edmunds:rose-climbing-honeymoon™]   # Honeymoon™ = Arborose® Honeymoon
+  - [heirloom:arborose-kiss-me-kate, edmunds:rose-climbing-kiss-me-kate™]   # Kiss Me Kate™ = Arborose® Kiss Me Kate
+  - [heirloom:arborose-laguna, edmunds:rose-climbing-laguna™]   # Laguna™ = Arborose® Laguna
+  - [heirloom:arborose-quicksilver, edmunds:rose-climbing-quicksilver™]   # Quicksilver™ = Arborose® Quicksilver
+  - [heirloom:arborose-tangerine-skies, edmunds:rose-climbing-tangerine-skies™]   # Tangerine Skies™ = Arborose® Tangerine Skies
+  - [lakeview:fairytale-caramella, roguevalley:caramella-fairy-tale]   # Caramella Fairy Tale = Fairytale® Caramella
+  - [lakeview:fairytale-home-garden, roguevalley:home-and-garden]   # Home and Garden = Fairytale® Home & Garden™
+  - [lakeview:fairytale-pomponella, highgarden:pomponella-german-garden-shrub-rose]   # Pomponella = Fairytale® Pomponella™
+  - [lakeview:fairytale-wellenspiel, highgarden:wellenspiel-german-florist-shrub-rose]   # Wellenspiel = Fairytale® Wellenspiel™
+  - [heirloom:parfuma-earth-angel, edmunds:rose-floribunda-earth-angel™]   # Earth Angel™ = Parfuma® Earth Angel
+  - [heirloom:parfuma-summer-romance, highgarden:summer-romance-german-florist-shrub-rose]   # Summer Romance = Parfuma® Summer Romance
+  - [heirloom:eleganza-beverly, antiqueroseemporium:beverly-eleganza]   # Beverly™ = Eleganza® Beverly
+  - [lakeview:eleganza-meine-rose, highgarden:meine-rose-german-florist-hybrid-tea-rose]   # Meine Rose = Eleganza® Meine Rose®
+  - [heirloom:veranda-brilliant, antiqueroseemporium:brilliant-veranda]   # Brilliant™ = Veranda® Brilliant™
+  - [heirloom:veranda-mango, antiqueroseemporium:mango-veranda]   # Mango = Veranda® Mango
+  - [heirloom:bridal-sunblaze, edmunds:rose-miniature-sunblaze®-bridal]   # Sunblaze® Bridal = Bridal Sunblaze®
+  - [heirloom:fire-meidiland, edmunds:rose-groundcover-meidiland®-fire-1]   # Meidiland® Fire = Fire Meidiland®
+  - [heirloom:white-meidiland, edmunds:rose-groundcover-meidiland®-white-1]   # Meidiland® White = White Meidiland®
+  - [antiqueroseemporium:madame-alfred-carriere, heirloom:mme-alfred-carriere]   # Mme Alfred Carrière = Madame Alfred Carriere
+  - [antiqueroseemporium:madame-antoine-mari, roguevalley:mme-antoine-mari]   # Mme Antoine Mari = Madame Antoine Mari
+  - [antiqueroseemporium:madame-ernest-calvat, heirloom:mme-ernest-calvat]   # Mme Ernest Calvat = Madame Ernest Calvat
+  - [antiqueroseemporium:madame-isaac-pereire, heirloom:mme-isaac-pereire]   # Mme Isaac Pereire = Madame Isaac Pereire
+  - [antiqueroseemporium:madame-joseph-schwartz, roguevalley:mme-joseph-schwartz]   # Mme Joseph Schwartz = Madame Joseph Schwartz
+  - [antiqueroseemporium:madame-plantier, heirloom:mme-plantier]   # Mme Plantier = Madame Plantier
+  - [roguevalley:alister-stella-gray-golden-rambler, antiqueroseemporium:alister-stella-grey]   # Alister Stella Grey = Alister Stella Gray
+  - [roguevalley:clothilde-soupert, antiqueroseemporium:clotilde-soupert]   # Clotilde Soupert = Clothilde Soupert
+  - [heirloom:coupe-d-hebe, roguevalley:coupe-dhebe]   # Coupe d’Hebe = Coupe D' Hebe
+  - [roguevalley:fellemberg, antiqueroseemporium:fellenberg]   # Fellenberg = Fellemberg
+  - [heirloom:gertrude-jekyll, roguevalley:gertrude-jekyl]   # Gertrude Jekyl = Gertrude Jekyll®
+  - [roguevalley:jacque-cartier, heirloom:jacques-cartier]   # Jacques Cartier = Jacque Cartier
+  - [antiqueroseemporium:katharina-zeimet, roguevalley:katherina-zeimet]   # Katherina Zeimet = Katharina Zeimet
+  - [antiqueroseemporium:louis-philippe, roguevalley:louis-phillipe]   # Louis Phillipe = Louis Philippe
+  - [roguevalley:mid-summer-nights-dream, heirloom:midsummer-nights-dream]   # Midsummer Night's Dream™ = Mid Summer Night’s Dream
+  - [antiqueroseemporium:mrs-pierre-s-du-pont, roguevalley:mrs-pierre-s-dupont]   # Mrs. Pierre S. Dupont = Mrs. Pierre S. du Pont
+  - [heirloom:mutabilis, roguevalley:mutablis-r-chinensis-mutablis]   # Mutablis = Mutabilis
+  - [antiqueroseemporium:perle-dor, roguevalley:perle-d-or]   # Perle d’ Or = Perle d'Or
+  - [heirloom:petite-de-holland, roguevalley:petite-de-hollande]   # Petite de Hollande = Petite de Holland
+  - [roguevalley:r-rugosa-alba, heirloom:rosa-rugosa-alba]   # Rosa Rugosa Alba = R. rugosa alba
+  - [roguevalley:russelianna-old-spanish-rose, antiqueroseemporium:russelliana]   # Russelliana = Russelianna
+  - [antiqueroseemporium:sea-foam, heirloom:seafoam]   # Seafoam = Sea Foam
+  - [antiqueroseemporium:souvenir-de-st-anne, roguevalley:souvenir-de-st-annes]   # Souvenir de St. Anne’s = Souvenir de St Anne
+  - [heirloom:super-dorothy, roguevalley:superb-dorothy]   # Superb Dorothy = Super Dorothy®
+  - [heirloom:tricolore-de-flandre, roguevalley:tricolore-de-flandres]   # Tricolore de Flandres = Tricolore De Flandre
+  - [roguevalley:variegata-de-bologna, heirloom:variegata-di-bologna]   # Variegata di Bologna = Variegata de Bologna
+  - [heirloom:yolande-de-aragon, roguevalley:yolande-daragon]   # Yolande d`Aragon = Yolande de Aragon
+  - [roguevalley:cecile-brunner-polyantha, heirloom:cecile-brunner]   # Cécile Brünner™ = Cecile Brunner, Polyantha
+  - [heirloom:old-blush, davidaustin:old-blush-china]   # Old Blush China = Old Blush
+  - [antiqueroseemporium:autumn-damask, heirloom:rosa-damascena-semperflorens-autumn-damask]   # Rosa Damascena Semperflorens (Autumn Damask) = Autumn Damask
+  - [heirloom:angel-face, roguevalley:angel-face-bush]   # Angel Face, bush = Angel Face
+  - [heirloom:pauls-himalayan-musk, roguevalley:pauls-himalayan-musk-rambler]   # Paul’s Himalayan Musk Rambler = Paul's Himalayan Musk
+  - [roguevalley:wilhelm-skyrocket, antiqueroseemporium:skyrocket-wilhelm]   # Skyrocket (Wilhelm) = Wilhelm
+  - [heirloom:golden-moss, roguevalley:golden-moss-by-dot]   # Golden Moss by Dot = Golden Moss
+  - [heirloom:paul-neyron, highgarden:paul-nero-french-florist-shrub-rose]   # Paul Nero = Paul Neyron
+  - [heirloom:double-delight, highgarden:double-delight-us-florist-hybrid-tea-rose]   # Double Delight US = Double Delight®
+  - [heirloom:louise-clements, highgarden:louise-clements-us-florist-shrub-rose]   # Louise Clements US = Louise Clements™
+  - [heirloom:the-impressionist, highgarden:the-impressionist-us-garden-climbing-rose]   # The Impressionist US = The Impressionist™
 
 # Force a product to be its own rose even if its name or code matches another.
 separate_rose: []
