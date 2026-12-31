@@ -13,6 +13,9 @@
     align-items: flex-end; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
   .stats { color: var(--muted); font-size: 13px; text-align: right; }
   .stats b { color: var(--ink); font-weight: 500; }
+  .refresh { margin-top: 6px; display: flex; justify-content: flex-end; align-items: center; gap: 8px; }
+  .refresh .linkish { font-size: 13px; }
+  .refresh .linkish:disabled { color: var(--muted); cursor: default; text-decoration: none; }
 
   .layout { max-width: 1360px; margin: 0 auto; padding: 0 28px 64px; display: grid;
     grid-template-columns: 270px 1fr; gap: 28px; align-items: start; }
@@ -99,7 +102,7 @@
     <p class="eyebrow">Search rose nurseries</p>
     <h1>Find roses</h1>
   </div>
-  <div class="stats" id="stats">Loading catalog…</div>
+  <div class="stats"><div id="stats">Loading catalog…</div><div class="refresh" id="refresh" hidden></div></div>
 </header>
 
 <div class="layout">

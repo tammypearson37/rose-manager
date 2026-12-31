@@ -39,6 +39,8 @@ config/overrides.yaml ───────────────────�
 
 - A GitHub Action ([`refresh.yml`](.github/workflows/refresh.yml)) refreshes **prices and stock nightly**,
   and re-reads every product page **weekly**. It commits the new data.
+- Signed-in users can also start that nightly refresh from **Find roses → ↻ Refresh now** (see
+  [Refresh on demand](#refresh-on-demand)).
 - The site is static ([`site/`](site/)), so GitHub Pages can host it.
 - Details of every field: [`docs/SCHEMA.md`](docs/SCHEMA.md).
 
@@ -54,6 +56,28 @@ python3 -m http.server 8737 --directory site       # then open http://localhost:
 Product pages are fetched one at a time with a pause between them. Some sites show a
 "Verifying your connection" check if you go faster. When that happens the refresh stops for that vendor
 and picks up where it left off next time.
+
+## Refresh on demand
+
+The **↻ Refresh now** link on Find roses (signed-in users only) runs the same refresh as the nightly
+job: prices, stock, and product pages for new roses. The page calls the Supabase Edge Function
+[`refresh-vendors`](supabase/functions/refresh-vendors/index.ts), which starts the
+[`refresh.yml`](.github/workflows/refresh.yml) workflow on GitHub. The GitHub token stays in Supabase,
+never in the browser. Only one refresh runs at a time.
+
+One-time setup:
+
+1. On GitHub, create a fine-grained personal access token (Settings → Developer settings →
+   Fine-grained tokens) for **only** the `rose-manager` repo, with **Actions: Read and write**.
+2. Store it in Supabase and deploy the function:
+
+   ```bash
+   supabase secrets set GH_REFRESH_TOKEN=<token>
+   supabase functions deploy refresh-vendors
+   ```
+
+You can also start a refresh without the site: GitHub → Actions → Refresh rose data → Run workflow,
+or `gh workflow run refresh.yml -f details=new`.
 
 ## Fixing data
 
