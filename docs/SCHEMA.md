@@ -23,7 +23,7 @@ Rose (one per cultivar, built by matching)
 |---|---|
 | `id` | short unique name; also the data file name |
 | `name`, `url` | display name and home page |
-| `platform` | `shopify` (supported), `squarespace`, `custom` |
+| `platform` | `shopify`, `woocommerce` (supported), `squarespace`, `custom` |
 | `adapter` | vendor-specific parser in `rosemanager/vendors.py` |
 | `currency` | `USD`, `CAD`, … |
 | `default_root` | root code when a product doesn't say (`OR`/`DH`/`MF`/`G`); omit for unknown |

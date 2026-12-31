@@ -3,7 +3,7 @@
 #   id            short unique name, used for data/vendors/<id>.json
 #   name          display name
 #   url           site home page
-#   platform      shopify (supported) | squarespace | custom (not yet supported)
+#   platform      shopify, woocommerce (supported) | squarespace | custom (not yet supported)
 #   adapter       which vendor-specific parser to use (see rosemanager/vendors.py)
 #   currency      currency the site prices in
 #   default_root  OR (own root) | DH (Dr. Huey) | MF (multiflora) | G (grafted, rootstock not stated)
@@ -60,6 +60,25 @@
   currency: USD
   default_root: G
   grafted_root: G
+  enabled: true
+
+- id: antiqueroseemporium
+  name: Antique Rose Emporium
+  url: https://www.antiqueroseemporium.com
+  platform: shopify
+  adapter: antiqueroseemporium
+  currency: USD
+  default_root: OR        # product pages: "2-gallon own-root rose"
+  detail_pages: true      # class, color and zones are only on product pages
+  enabled: true
+
+- id: roguevalley
+  name: Rogue Valley Roses
+  url: https://roguevalleyroses.com
+  platform: woocommerce
+  adapter: roguevalley
+  currency: USD
+  default_root: OR        # site: "grown from cuttings on their own roots", shipped in band pots
   enabled: true
 
 - id: allmythyme

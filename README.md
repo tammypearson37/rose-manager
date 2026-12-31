@@ -24,7 +24,8 @@ A home for everything about growing roses: finding them, keeping track of the on
 ### Vendors
 
 Listed in [`config/vendors.yaml`](config/vendors.yaml). Working now: Heirloom Roses, High Garden Roses,
-Edmunds' Roses, Lakeview Roses (prices in CAD) and David Austin Roses (US). All My Thyme,
+Edmunds' Roses, Lakeview Roses (prices in CAD), David Austin Roses (US), Antique Rose Emporium and
+Rogue Valley Roses. All My Thyme,
 Jackson & Perkins and High Country Roses are listed but still need their own scrapers.
 
 ### How it works
@@ -65,9 +66,10 @@ Edit [`config/overrides.yaml`](config/overrides.yaml):
 ## Adding a vendor
 
 1. Add it to `config/vendors.yaml`.
-2. If it runs on Shopify (`<site>/products.json` returns JSON), add a small adapter class in
+2. If it runs on Shopify (`<site>/products.json` returns JSON) or WooCommerce
+   (`<site>/wp-json/wc/store/v1/products` returns JSON), add a small adapter class in
    [`rosemanager/vendors.py`](rosemanager/vendors.py) for how it names products and where it puts
-   zone, breeder and root info.
+   zone, breeder and root info. WooCommerce adapters subclass `WooCommerce`.
 3. Run `python -m rosemanager refresh --vendor <id>` and check the site.
 
 ## Publishing on GitHub Pages

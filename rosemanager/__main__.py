@@ -11,7 +11,7 @@ import sys
 
 from .build import build
 from .common import DATA, Breeders, load_json, load_yaml, save_json
-from .vendors import ADAPTERS, refresh
+from .vendors import ADAPTERS, PLATFORMS, refresh
 
 
 def main(argv=None):
@@ -35,7 +35,7 @@ def main(argv=None):
         for v in vendors:
             if args.vendor and v["id"] not in args.vendor:
                 continue
-            if v.get("platform") != "shopify" or v.get("adapter") not in ADAPTERS:
+            if v.get("platform") not in PLATFORMS or v.get("adapter") not in ADAPTERS:
                 print(f"skip {v['id']}: no scraper for platform {v.get('platform')}")
                 continue
             print(f"{v['name']}:")

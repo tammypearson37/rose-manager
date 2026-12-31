@@ -1,15 +1,19 @@
-"""Shopify scraping plus one small adapter per vendor for its naming, tag and page quirks.
+"""Shop scraping plus one small adapter per vendor for its naming, tag and page quirks.
 
-Each adapter turns a Shopify product (from /products.json) into a *listing* with *offers*:
+Each adapter turns a product (from Shopify's /products.json, or a WooCommerce store's Store API
+reshaped to look like one) into a *listing* with *offers*:
 
   listing: one vendor product page for one rose
   offer:   one size/form of that listing, with price, stock and root type
 """
+import html
 import os
 import re
 
 from .common import (Blocked, Fetcher, clean, html_lines, html_text, now, parse_zone,
                      root_from_text, size_label, strip_marks, to_float, zones_from_list)
+
+PLATFORMS = ("shopify", "woocommerce")  # platforms with a feed reader below
 
 
 class Shopify:
@@ -22,6 +26,19 @@ class Shopify:
         self.cfg = cfg
         self.breeders = breeders
         self.base = cfg["url"].rstrip("/")
+
+    # ---- the whole catalog, as Shopify-shaped product dicts
+    def fetch_feed(self, fetcher, log):
+        products, page = [], 1
+        while True:
+            data = fetcher.json(f"{self.base}/products.json?limit=250&page={page}")
+            batch = (data or {}).get("products", [])
+            products += batch
+            if len(batch) < 250:
+                break
+            page += 1
+        log(f"  catalog: {len(products)} products in {page} page(s)")
+        return products
 
     # ---- which products are roses
     def is_rose(self, p):
@@ -85,7 +102,7 @@ class Shopify:
 
     # ---- helpers
     def url(self, p):
-        return f"{self.base}/products/{p['handle']}"
+        return p.get("permalink") or f"{self.base}/products/{p['handle']}"
 
     def image(self, p):
         imgs = p.get("images") or []
@@ -318,8 +335,151 @@ class DavidAustin(Shopify):
         return out
 
 
+# ---------------------------------------------------------------- Antique Rose Emporium
+
+class AntiqueRoseEmporium(Shopify):
+    root_in_text = False  # everything is own-root (vendor default)
+
+    # "Earth Angel™ - Parfuma®": the part after " - " is the series
+    SERIES = re.compile(r"\s+-\s+[^-]+®\s*$")
+
+    def is_rose(self, p):
+        return p.get("product_type") == "Rose"
+
+    def feed_fields(self, p):
+        return {"name": self.SERIES.sub("", clean(p["title"]))}
+
+    def variant_size(self, p, v):
+        return "2-gal"  # every product page: "2-gallon own-root rose"; one variant per rose
+
+    LABELS = {"Class:": "class", "Color:": "color", "Growth Habit:": "habit", "Fragrant:": "fragrant",
+              "Hips:": "hips", "Blooms:": "rebloom", "Mature Height:": "plant_size",
+              "Climate Zones:": "zones", "Year of Introduction:": "year"}
+
+    def page_fields(self, page):
+        lines = html_lines(page)
+        raw = {}
+        for i, x in enumerate(lines[:-1]):
+            if x in self.LABELS and self.LABELS[x] not in raw:
+                raw[self.LABELS[x]] = lines[i + 1]
+        out = {}
+        cls = raw.get("class", "")
+        if cls.lower() in ("", "unclassified"):
+            cls = raw.get("habit", "") if raw.get("habit", "").lower() == "climber" else ""
+        if cls:
+            out["class"] = cls
+        if raw.get("color"):
+            out["color"] = raw["color"]
+        if raw.get("fragrant", "").lower() in ("yes", "no"):
+            out["fragrance"] = "Fragrant" if raw["fragrant"].lower() == "yes" else "None to light"
+        for k in ("rebloom", "plant_size"):
+            if raw.get(k):
+                out[k] = raw[k]
+        y = re.search(r"\b(1[5-9]\d\d|20\d\d)\b", raw.get("year", ""))
+        if y:
+            out["year"] = y.group(1)
+        zones = [int(z) for z in re.findall(r"zone\s*(\d{1,2})", raw.get("zones", ""), re.I)]
+        if zones:
+            out["zone_min"], out["zone_max"], out["zone_text"] = zones_from_list(zones)
+        return out
+
+
+# ---------------------------------------------------------------- WooCommerce
+
+class WooCommerce(Shopify):
+    """A WooCommerce store, read from its public Store API and reshaped to look like Shopify."""
+
+    PER_PAGE = 100
+
+    def fetch_feed(self, fetcher, log):
+        products, page = [], 1
+        while True:
+            batch = fetcher.json(f"{self.base}/wp-json/wc/store/v1/products?per_page={self.PER_PAGE}&page={page}") or []
+            products += [self.reshape(p) for p in batch]
+            if len(batch) < self.PER_PAGE:
+                break
+            page += 1
+        log(f"  catalog: {len(products)} products in {page} page(s)")
+        return products
+
+    @staticmethod
+    def reshape(p):
+        prices = p.get("prices") or {}
+        unit = 10 ** int(prices.get("currency_minor_unit") or 0)
+        money = lambda x: (int(x) / unit) if str(x or "").lstrip("-").isdigit() else None
+        price, regular = money(prices.get("price")), money(prices.get("regular_price"))
+        return {
+            "id": p["id"], "handle": p["slug"], "title": html.unescape(p.get("name") or ""),
+            "permalink": p.get("permalink"), "product_type": p.get("type"),
+            "tags": [t["name"] for t in p.get("tags") or []],
+            "categories": [html.unescape(c["name"]) for c in p.get("categories") or []],
+            "body_html": (p.get("short_description") or "") + (p.get("description") or ""),
+            "sku": p.get("sku"),
+            "images": [{"src": i["src"]} for i in p.get("images") or [] if i.get("src")],
+            "options": [],
+            "variants": [{"id": p["id"], "title": "Default Title", "price": price,
+                          "compare_at_price": regular if p.get("on_sale") else None,
+                          "available": bool(p.get("is_in_stock"))}],
+        }
+
+
+# ---------------------------------------------------------------- Rogue Valley Roses
+
+class RogueValley(WooCommerce):
+    root_in_text = False  # everything is own-root from cuttings (vendor default)
+
+    CLASSES = ("Hybrid Tea", "Floribunda", "Grandiflora", "Polyantha", "Miniature", "Mini-Flora",
+               "Large-Flowered Climber", "Climber", "Rambler", "Hybrid Wichurana", "Hybrid Multiflora",
+               "Hybrid Perpetual", "Hybrid Musk", "Hybrid Rugosa", "Rugosa", "Hybrid China", "China",
+               "Tea", "Noisette", "Bourbon", "Hybrid Bourbon", "Portland", "Damask", "Damask Perpetual",
+               "Gallica", "Hybrid Gallica", "Alba", "Centifolia", "Moss", "Hybrid Spinosissima",
+               "Hybrid Foetida", "Hybrid Eglanteria", "Hybrid Setigera", "Hybrid Kordesii",
+               "Hybrid Moyesii", "Hybrid Bracteata", "Hybrid Gigantea", "Species", "Shrub")
+    # "Dark red Hybrid Tea." style sentence; most descriptions are prose and state no class
+    CLASS_RE = re.compile(r"(?:^|\.\s+)([A-Za-z ,/-]{0,40}?)\s*\b(Climbing\s+)?(" +
+                          "|".join(sorted(map(re.escape, CLASSES), key=len, reverse=True)) + r")\.")
+
+    def is_rose(self, p):
+        if p.get("product_type") != "simple" or not p["variants"][0]["price"]:
+            return False
+        return not {"Gift Card", "Mystery Rose"} & set(p.get("categories", []))
+
+    def feed_fields(self, p):
+        title = strip_marks(clean(p["title"])).replace("*", "").strip()
+        name = re.sub(r"\s*\(.*\)\s*$", "", title)  # "Madrigal (Courageous)": keep the main name
+        name = re.sub(r"\s+Cl\.?$", " Climbing", name)
+        out = {"name": name or title}
+        body = html_text(p.get("body_html"))
+        m = re.search(r"•\s*([A-Z]{3}[a-z][A-Za-z0-9]+)\b", body)
+        if m:
+            out["breeder_code"] = m.group(1)
+        m = self.CLASS_RE.search(body)
+        if m:
+            out["class"] = ((m.group(2) or "") + m.group(3)).strip()
+        # names keep their initials and titles: "Dr. Walter Van Fleet", "David C. H. Austin"
+        m = re.search(r"(?:Bred|Discovered) by\s+((?:(?:[A-Z][a-z]?|Dr|Mr|Mrs|Rev|Jr|Sr|St)\.\s*|[^(.|])+?)"
+                      r"\s*(?:\(|\.(?:\s|$)|\||,\s*(?:1[5-9]|20)\d\d|$)", body)
+        if m:
+            who = re.split(r"\s+(?:in|for|before|prior|circa|and introduced)\b|,(?=\S)|;|\s+\d{4}\b", m.group(1))[0]
+            out["breeder_listed"] = who.strip(" ,")
+        m = re.search(r"Introduced in[^.|]*?\b(1[5-9]\d\d|20\d\d)\b", body)
+        if m:
+            out["year"] = m.group(1)
+        m = re.search(r"USDA zones?\s*(\d{1,2})[ab]?(?:\s*(?:-|–|to|through)\s*(\d{1,2})[ab]?)?(\s*and warmer)?",
+                      body, re.I)
+        if m:
+            zmin = int(m.group(1))
+            zmax = int(m.group(2)) if m.group(2) else (None if m.group(3) else zmin)
+            out["zone_min"], out["zone_max"], out["zone_text"] = zmin, zmax, clean(m.group(0)).replace("USDA zone", "USDA")
+        return out
+
+    def variant_size(self, p, v):
+        return "Band"  # site FAQ: all plants ship in band pots
+
+
 ADAPTERS = {"heirloom": Heirloom, "highgarden": HighGarden, "edmunds": Edmunds,
-            "lakeview": Lakeview, "davidaustin": DavidAustin}
+            "lakeview": Lakeview, "davidaustin": DavidAustin,
+            "antiqueroseemporium": AntiqueRoseEmporium, "roguevalley": RogueValley}
 
 FEED_FIELDS = ("name", "form", "class", "color", "fragrance", "year", "breeder_listed",
                "breeder_code", "zone_min", "zone_max", "zone_text")
@@ -327,24 +487,11 @@ FEED_FIELDS = ("name", "form", "class", "color", "fragrance", "year", "breeder_l
 
 # ---------------------------------------------------------------- refresh
 
-def fetch_feed(fetcher, base, log):
-    products, page = [], 1
-    while True:
-        data = fetcher.json(f"{base}/products.json?limit=250&page={page}")
-        batch = (data or {}).get("products", [])
-        products += batch
-        if len(batch) < 250:
-            break
-        page += 1
-    log(f"  catalog: {len(products)} products in {page} page(s)")
-    return products
-
-
 def refresh(cfg, breeders, overrides, existing, details="new", cache_dir=None, log=print):
     """Refresh one vendor. details: 'none' | 'new' (pages for new listings only) | 'all'."""
     adapter = ADAPTERS[cfg["adapter"]](cfg, breeders)
     fetcher = Fetcher()
-    products = fetch_feed(fetcher, adapter.base, log)
+    products = adapter.fetch_feed(fetcher, log)
     old = {l["handle"]: l for l in (existing or {}).get("listings", [])}
     root_overrides = overrides.get("root") or {}
 
