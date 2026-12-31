@@ -3,7 +3,7 @@
  "name": "David Austin Roses (US)",
  "url": "https://davidaustinroses.com",
  "currency": "USD",
- "prices_checked_at": "2026-12-30T10:00:07+00:00",
+ "prices_checked_at": "2026-12-31T12:14:34+00:00",
  "details_checked_at": null,
  "listings": [
   {
@@ -990,7 +990,7 @@
      "root_source": "vendor_default",
      "price": 40.0,
      "compare_at": null,
-     "in_stock": true
+     "in_stock": false
     }
    ],
    "breeder_listed": "David Austin"
@@ -1075,7 +1075,7 @@
      "root_source": "vendor_default",
      "price": 40.0,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     },
     {
      "variant_id": 46302979424335,
@@ -2107,7 +2107,7 @@
      "root_source": "vendor_default",
      "price": 40.0,
      "compare_at": null,
-     "in_stock": true
+     "in_stock": false
     },
     {
      "variant_id": 46302905204815,
@@ -4274,7 +4274,7 @@
      "root_source": "vendor_default",
      "price": 40.0,
      "compare_at": null,
-     "in_stock": true
+     "in_stock": false
     },
     {
      "variant_id": 46302919000143,
@@ -6021,7 +6021,7 @@
      "root_source": "vendor_default",
      "price": 40.0,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     }
    ],
    "breeder_listed": "David Austin"
