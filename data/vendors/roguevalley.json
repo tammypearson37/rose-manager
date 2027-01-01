@@ -3,7 +3,7 @@
  "name": "Rogue Valley Roses",
  "url": "https://roguevalleyroses.com",
  "currency": "USD",
- "prices_checked_at": "2026-12-31T17:00:23+00:00",
+ "prices_checked_at": "2027-01-01T10:00:57+00:00",
  "details_checked_at": null,
  "listings": [
   {
@@ -2919,8 +2919,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 20.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -3793,8 +3793,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 20.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -4041,8 +4041,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 24.95,
-     "compare_at": null,
+     "price": 14.95,
+     "compare_at": 24.95,
      "in_stock": true
     }
    ]
@@ -4831,8 +4831,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 14.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -5666,8 +5666,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 14.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -5686,8 +5686,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 24.95,
-     "compare_at": null,
+     "price": 12.95,
+     "compare_at": 24.95,
      "in_stock": true
     }
    ]
@@ -6678,8 +6678,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 20.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -6887,8 +6887,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 20.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -10328,8 +10328,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 26.95,
-     "compare_at": null,
+     "price": 18.95,
+     "compare_at": 26.95,
      "in_stock": true
     }
    ]
@@ -13281,8 +13281,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 14.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -14609,8 +14609,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 20.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
@@ -19085,7 +19085,7 @@
      "root_source": "vendor_default",
      "price": 26.95,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     }
    ]
   },
@@ -19190,7 +19190,7 @@
      "root_source": "vendor_default",
      "price": 28.95,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     }
    ]
   },
@@ -19544,7 +19544,7 @@
      "root_source": "vendor_default",
      "price": 28.95,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     }
    ]
   },
@@ -19584,7 +19584,7 @@
      "root_source": "vendor_default",
      "price": 28.95,
      "compare_at": null,
-     "in_stock": false
+     "in_stock": true
     }
    ]
   },
@@ -26381,8 +26381,8 @@
      "size": "Band",
      "root": "OR",
      "root_source": "vendor_default",
-     "price": 28.95,
-     "compare_at": null,
+     "price": 20.95,
+     "compare_at": 28.95,
      "in_stock": true
     }
    ]
