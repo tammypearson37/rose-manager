@@ -215,6 +215,7 @@ export function openPlant(p = null, preset = {}) {
   $("f-price").value = v.price_paid ?? ""; $("f-planted").value = v.planted_on || "";
   $("f-qty").value = v.quantity ?? 1;
   $("split-plant").hidden = !p || (p.quantity || 1) < 2;
+  $("lose-plant").hidden = !p || p.status !== "growing" || !p.quantity;
   drawPlantOrders(p);
   $("f-notes").value = v.notes || "";
   $("delete-plant").hidden = !p;
@@ -462,6 +463,48 @@ function drawPlantOrders(p) {
   }).join("");
 }
 
+/** Record plants of a variety that died: they leave this card's count and go to its card under Past. */
+async function recordLoss(p, n) {
+  const when = new Date().toLocaleDateString(undefined, { month: "short", year: "numeric" });
+  const note = `${n} died ${when}`;
+  const addNote = notes => notes ? notes + "\n" + note : note;
+  const past = state.plants.find(x => x.status === "died" && x.id !== p.id && varietyKey(x) === varietyKey(p));
+  if (past) {
+    return supabase.from("plants").update({ quantity: (past.quantity || 0) + n, notes: addNote(past.notes) }).eq("id", past.id);
+  }
+  const { catalog_rose_id, name, breeder, breeder_code, root, vendor, purchased_on, size_purchased } = p;
+  return supabase.from("plants").insert({ catalog_rose_id: catalog_rose_id || null, name, breeder: breeder || null,
+    breeder_code: breeder_code || null, root: root || "?", vendor: vendor || null, purchased_on: purchased_on || null,
+    size_purchased: size_purchased || null, status: "died", quantity: n, notes: note });
+}
+
+$("lose-plant").addEventListener("click", async () => {
+  if (!editing) return;
+  const have = editing.quantity;
+  const ans = prompt(`How many of your ${have} ${editing.name} died?`, "1");
+  if (ans == null) return;
+  const n = parseInt(ans, 10);
+  if (!(n > 0 && n <= have)) { toast(`Enter a number from 1 to ${have}.`); return; }
+  let error;
+  if (n === have && state.coming[editing.id]) {
+    // all of them, but more are on the way: keep this card for those (as Ordered) and record the loss under Past
+    ({ error } = await supabase.from("plants").update({ quantity: 0, status: "ordered" }).eq("id", editing.id));
+    if (!error) ({ error } = await recordLoss(editing, n));
+  } else if (n === have) {  // all of them: this card moves to Past, keeping its photos and orders
+    const when = new Date().toLocaleDateString(undefined, { month: "short", year: "numeric" });
+    ({ error } = await supabase.from("plants").update({ status: "died",
+      notes: (editing.notes ? editing.notes + "\n" : "") + `${n} died ${when}` }).eq("id", editing.id));
+  } else {
+    ({ error } = await supabase.from("plants").update({ quantity: have - n }).eq("id", editing.id));
+    if (!error) ({ error } = await recordLoss(editing, n));
+  }
+  if (error) { toast("Couldn't save: " + esc(error.message), 6000); return; }
+  dlg.close();
+  toast(n === have && state.coming[editing.id] ? `Recorded ${n} ${esc(editing.name)} under Past. The ones on the way stay under Ordered.`
+    : n === have ? `${esc(editing.name)} moved to Past` : `Recorded ${n} ${esc(editing.name)} under Past. ${have - n} still growing.`);
+  await reload();
+});
+
 /** Split some plants of a variety onto their own card, e.g. when they grow in another bed. */
 $("split-plant").addEventListener("click", async () => {
   if (!editing) return;
@@ -493,13 +536,13 @@ function drawReview() {
       <label class="rvqty">How many now <input class="input" type="number" min="0" step="1" value="${qty}" data-qty aria-label="How many ${esc(g[0].name)} you have now"></label>
       <div class="rvbtns">
         <button class="btn small primary" type="button" data-rv="growing">Growing</button>
-        <button class="btn small" type="button" data-rv="died">Died</button>
+        <button class="btn small" type="button" data-rv="died" title="Every one of these died">All died</button>
         <button class="btn small" type="button" data-rv="skip">Skip</button></div></div>`;
   }).join("");
   el.innerHTML = `<button type="button" class="rvhead" aria-expanded="${state.reviewOpen}">
       <span><b>From your purchases</b> · ${state.review.length} rose${state.review.length === 1 ? "" : "s"} (${total} plants) you've bought that aren't here yet</span>
       <span class="linkish">${state.reviewOpen ? "Hide" : "Check them"}</span></button>
-    ${state.reviewOpen ? `<p class="hint">Mark each one <b>Growing</b> (set how many you still have), <b>Died</b>, or <b>Skip</b> to leave it out. Purchase details come along.</p><div class="rvlist">${rows}</div>` : ""}`;
+    ${state.reviewOpen ? `<p class="hint">Set <b>How many now</b> to the number still alive and click <b>Growing</b>; any that died are recorded under Past. Use <b>All died</b> if none survived, or <b>Skip</b> to leave a rose out. Purchase details come along.</p><div class="rvlist">${rows}</div>` : ""}`;
 }
 
 $("from-purchases").addEventListener("click", async e => {
@@ -508,7 +551,7 @@ $("from-purchases").addEventListener("click", async e => {
   const row = b.closest("[data-g]"); const g = state.review[+row.dataset.g];
   const ids = g.map(i => i.id);
   row.querySelectorAll("button").forEach(x => x.disabled = true);
-  let error;
+  let error, lost = 0;
   if (b.dataset.rv === "skip") {
     ({ error } = await supabase.from("order_items").update({ skip_garden: true }).in("id", ids));
   } else {
@@ -528,8 +571,15 @@ $("from-purchases").addEventListener("click", async e => {
       error = ins.error; plantId = ins.data?.id;
     }
     if (!error) ({ error } = await supabase.from("order_items").update({ plant_id: plantId, counted: true }).in("id", ids));
+    // fewer now than you bought: record the difference as died
+    const bought = g.reduce((s, i) => s + i.quantity, 0);
+    if (!error && status === "growing" && qty >= 0 && qty < bought) {
+      ({ error } = await recordLoss(card || plantFromItems(g, state.ordersById, state.catalog), bought - qty));
+      lost = bought - qty;
+    }
   }
   if (error) { toast("Couldn't save: " + esc(error.message), 6000); row.querySelectorAll("button").forEach(x => x.disabled = false); return; }
-  toast(`${esc(g[0].name)}: ${b.dataset.rv === "skip" ? "left out" : b.dataset.rv === "died" ? "moved to Past" : "added to Growing"}`);
+  toast(`${esc(g[0].name)}: ${b.dataset.rv === "skip" ? "left out" : b.dataset.rv === "died" || row.querySelector("[data-qty]").value === "0" ? "moved to Past"
+    : "added to Growing" + (lost ? `, ${lost} recorded as died` : "")}`);
   await reload();
 });
