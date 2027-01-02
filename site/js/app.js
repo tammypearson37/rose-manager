@@ -86,6 +86,7 @@ export function renderNav(active) {
       <div class="links">
         <a href="index.html" ${active === "find" ? 'aria-current="page"' : ""}>Find roses</a>
         <a href="my-roses.html" ${active === "mine" ? 'aria-current="page"' : ""}>Your roses</a>
+        <a href="purchases.html" ${active === "purchases" ? 'aria-current="page"' : ""}>Purchases</a>
       </div>
       <div class="account" id="account"></div>
     </div>`;

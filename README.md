@@ -8,6 +8,7 @@ A home for everything about growing roses: finding them, keeping track of the on
 |---|---|
 | **Find roses**: search several rose nurseries at once by name, breeder, hardiness zone, root type (own root or grafted) and stock, with each vendor's current price | working |
 | **My roses**: personal inventory of what you grow, where and since when | planned |
+| **Purchases**: every rose order, where it came from, when, and what you paid, with what's still on the way (`python -m rosemanager.import_orders` loads a CSV of past orders) | working |
 | **Garden layout & design**: beds, placement and planning | planned |
 | **Care & maintenance**: routines and schedules (feeding, pruning, spraying, winter prep) | planned |
 
