@@ -1,3 +1,4 @@
+import { syncPurchases } from "./garden-sync.js";
 import { supabase, getUser, renderNav, signinForm, toast, esc, fmtDate, loadCatalog } from "./app.js";
 
 const $ = id => document.getElementById(id);
@@ -29,6 +30,7 @@ async function start() {
   $("signin").hidden = true; $("content").hidden = false; $("head-actions").hidden = false;
   $("orders").innerHTML = `<div class="empty">Loading your purchases…</div>`;
   await reload();
+  openFromHash();
   loadCatalog().then(c => {
     for (const r of c.roses) state.catalogIds[r.name.toLowerCase()] = r.id;
     $("rose-list").innerHTML = c.roses.map(r => `<option value="${esc(r.name)}">`).join("");
@@ -193,6 +195,15 @@ document.querySelectorAll("dialog").forEach(d => d.addEventListener("click", e =
   if (e.target.closest("[data-close]") || e.target === d) d.close();
 }));
 
+/** purchases.html#<order id> (linked from a rose in Your roses) opens that order. */
+function openFromHash() {
+  const id = location.hash.slice(1);
+  if (!state.orders.some(o => o.id === id)) return;
+  state.open.add(id); drawOrders();
+  document.querySelector(`tr.o[data-id="${id}"]`)?.scrollIntoView({ block: "center" });
+}
+window.addEventListener("hashchange", openFromHash);
+
 // ------------------------------------------------------------------ add / edit an order
 
 const dlg = $("order-dialog");
@@ -271,6 +282,7 @@ $("order-form").addEventListener("submit", async e => {
   else toast(editing ? "Order saved" : `Added your ${esc(data.vendor)} order`);
   dlg.close();
   state.open.add(data.id);
+  await syncPurchases().catch(() => {});  // roses on the way show under Ordered in Your roses
   await reload();
 });
 

@@ -2,6 +2,7 @@ import {
   supabase, getUser, renderNav, sendSignInLink, toast, esc, rootBadge, ROOTS, STATUSES,
   loadCatalog, plantFromCatalog,
 } from "./app.js";
+import { syncPurchases, plantFromItems, purchaseDetails, varietyKey, ACTIVE } from "./garden-sync.js";
 
 const $ = id => document.getElementById(id);
 const BUCKET = "photos";
@@ -18,6 +19,7 @@ const fmtDate = d => d ? new Date(d + "T12:00:00").toLocaleDateString(undefined,
 const state = {
   user: null, plants: [], beds: [], photos: [], urls: {},
   catalog: null, byId: {}, tab: "growing", bed: "", q: "",
+  items: [], ordersById: {}, review: [], coming: {}, reviewOpen: false,
 };
 
 renderNav("mine");
@@ -75,14 +77,15 @@ async function startGarden() {
 }
 
 async function reload() {
-  const [p, b, ph] = await Promise.all([
-    supabase.from("plants").select("*").order("name"),
+  const [sync, b, ph] = await Promise.all([
+    syncPurchases().catch(error => ({ error })),
     supabase.from("beds").select("*").order("sort_order").order("name"),
     supabase.from("photos").select("id, plant_id, storage_path, created_at").order("created_at"),
   ]);
-  const err = p.error || b.error || ph.error;
+  const err = sync.error || b.error || ph.error;
   if (err) { toast("Couldn't load your roses: " + esc(err.message), 6000); return; }
-  state.plants = p.data; state.beds = b.data; state.photos = ph.data;
+  Object.assign(state, { plants: sync.plants, items: sync.items, ordersById: sync.ordersById, review: sync.review, coming: sync.coming });
+  state.beds = b.data; state.photos = ph.data;
   await signUrls(state.photos.map(x => x.storage_path));
   render();
 }
@@ -99,6 +102,7 @@ async function signUrls(paths) {
 function photosOf(plantId) { return state.photos.filter(p => p.plant_id === plantId); }
 
 function render() {
+  drawReview();
   // tabs
   $("tabs").innerHTML = TABS.map(([id, label, match]) => {
     const n = state.plants.filter(p => match(p.status)).length;
@@ -148,15 +152,17 @@ function card(p) {
   const img = (ph && state.urls[ph.storage_path]) || state.byId[p.catalog_rose_id]?.image || "";
   const bed = state.beds.find(b => b.id === p.bed_id);
   const where = [bed?.name, p.position].filter(Boolean).join(" · ");
+  const coming = state.coming[p.id] || 0;
   const when = p.status === "growing" && p.planted_on ? "Planted " + fmtDate(p.planted_on)
     : p.vendor ? "From " + p.vendor : "";
   return `<button class="pcard" type="button" data-id="${p.id}">
     <div class="ph">${img ? `<img src="${esc(img)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>
     <div class="bd">
-      <div class="nm">${esc(p.name)}</div>
+      <div class="nm">${esc(p.name)}${p.quantity > 1 ? ` <span class="qty">×${p.quantity}</span>` : ""}</div>
       <div class="meta">${esc([p.breeder, p.breeder_code].filter(Boolean).join(" · ") || "Breeder not set")}</div>
       <div class="row">${rootBadge(p.root)}
         ${state.tab === "growing" ? "" : `<span class="chip-s ${esc(p.status)}">${esc(statusLabel(p.status))}</span>`}
+        ${coming ? `<span class="chip-s ordered">+${coming} on the way</span>` : ""}
         ${where && !(state.tab === "growing" && !state.bed && !p.position) ? `<span class="meta">${esc(where)}</span>` : ""}</div>
       ${when ? `<div class="meta">${esc(when)}</div>` : ""}
     </div></button>`;
@@ -207,6 +213,9 @@ export function openPlant(p = null, preset = {}) {
   $("f-position").value = v.position || ""; $("f-vendor").value = v.vendor || "";
   $("f-size").value = v.size_purchased || ""; $("f-bought").value = v.purchased_on || "";
   $("f-price").value = v.price_paid ?? ""; $("f-planted").value = v.planted_on || "";
+  $("f-qty").value = v.quantity ?? 1;
+  $("split-plant").hidden = !p || (p.quantity || 1) < 2;
+  drawPlantOrders(p);
   $("f-notes").value = v.notes || "";
   $("delete-plant").hidden = !p;
   setLinked(v.catalog_rose_id ? (state.byId[v.catalog_rose_id] || { id: v.catalog_rose_id, name: v.name, listings: [] }) : null, false);
@@ -297,6 +306,7 @@ $("plant-form").addEventListener("submit", async e => {
     price_paid: num($("f-price").value),
     planted_on: $("f-planted").value || null,
     notes: $("f-notes").value.trim() || null,
+    quantity: Math.max(0, parseInt($("f-qty").value, 10) || 0),
   };
   if (!row.name) return;
   $("save-plant").disabled = true;
@@ -436,3 +446,90 @@ $("new-bed").addEventListener("submit", async e => {
   state.beds.push(data); $("new-bed-name").value = ""; drawBeds(); render();
 });
 
+
+// ------------------------------------------------------------------ purchases
+
+/** The orders a rose came from, shown in its edit form. */
+function drawPlantOrders(p) {
+  const when = i => state.ordersById[i.order_id]?.ordered_on || "";
+  const items = p ? state.items.filter(i => i.plant_id === p.id).sort((a, b) => when(a).localeCompare(when(b))) : [];
+  $("plant-orders").hidden = !items.length;
+  $("plant-orders").innerHTML = `<span class="label">Bought</span>` + items.map(i => {
+    const o = state.ordersById[i.order_id] || {};
+    const paid = i.amount_paid != null ? " for $" + Number(i.amount_paid).toFixed(2) : "";
+    return `<a class="orderlink" href="purchases.html#${o.id}">${esc(fmtDate(o.ordered_on) || "No date")} · ${esc(o.vendor)}
+      · ${i.quantity} rose${i.quantity === 1 ? "" : "s"}${paid}${o.status === "ordered" ? " · on the way" : o.status === "canceled" ? " · canceled" : ""}</a>`;
+  }).join("");
+}
+
+/** Split some plants of a variety onto their own card, e.g. when they grow in another bed. */
+$("split-plant").addEventListener("click", async () => {
+  if (!editing) return;
+  const n = parseInt(prompt(`How many of your ${editing.quantity} ${editing.name} should get their own card?`, "1"), 10);
+  if (!(n > 0 && n < editing.quantity)) return;
+  const { id, owner_id, created_at, updated_at, ...copy } = editing;
+  const { error } = await supabase.from("plants").insert({ ...copy, quantity: n, bed_id: null, position: null });
+  if (error) { toast("Couldn't split: " + esc(error.message), 6000); return; }
+  await supabase.from("plants").update({ quantity: editing.quantity - n }).eq("id", editing.id);
+  dlg.close(); toast(`Made a new card for ${n} ${esc(editing.name)}. Set its bed there.`); await reload();
+});
+
+/** Roses from orders that arrived but aren't in Your roses yet: you say which are still growing. */
+function drawReview() {
+  const el = $("from-purchases");
+  const show = state.review.length && ["growing", "all"].includes(state.tab);
+  el.hidden = !show;
+  if (!show) return;
+  const total = state.review.reduce((s, g) => s + g.reduce((t, i) => t + i.quantity, 0), 0);
+  const rows = state.review.map((g, n) => {
+    const rose = state.byId[g[0].catalog_rose_id];
+    const qty = g.reduce((s, i) => s + i.quantity, 0);
+    const vendors = [...new Set(g.map(i => state.ordersById[i.order_id]?.vendor))].join(", ");
+    const years = [...new Set(g.map(i => (state.ordersById[i.order_id]?.ordered_on || "").slice(0, 4)).filter(Boolean))].sort();
+    return `<div class="rv" data-g="${n}">
+      <div class="ph">${rose?.image ? `<img src="${esc(rose.image)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</div>
+      <div class="rvname"><b>${esc(rose?.name || g[0].name)}</b>
+        <span class="meta">Bought ${qty} · ${esc(vendors)}${years.length ? " · " + years.join(", ") : ""}</span></div>
+      <label class="rvqty">How many now <input class="input" type="number" min="0" step="1" value="${qty}" data-qty aria-label="How many ${esc(g[0].name)} you have now"></label>
+      <div class="rvbtns">
+        <button class="btn small primary" type="button" data-rv="growing">Growing</button>
+        <button class="btn small" type="button" data-rv="died">Died</button>
+        <button class="btn small" type="button" data-rv="skip">Skip</button></div></div>`;
+  }).join("");
+  el.innerHTML = `<button type="button" class="rvhead" aria-expanded="${state.reviewOpen}">
+      <span><b>From your purchases</b> · ${state.review.length} rose${state.review.length === 1 ? "" : "s"} (${total} plants) you've bought that aren't here yet</span>
+      <span class="linkish">${state.reviewOpen ? "Hide" : "Check them"}</span></button>
+    ${state.reviewOpen ? `<p class="hint">Mark each one <b>Growing</b> (set how many you still have), <b>Died</b>, or <b>Skip</b> to leave it out. Purchase details come along.</p><div class="rvlist">${rows}</div>` : ""}`;
+}
+
+$("from-purchases").addEventListener("click", async e => {
+  if (e.target.closest(".rvhead")) { state.reviewOpen = !state.reviewOpen; drawReview(); return; }
+  const b = e.target.closest("[data-rv]"); if (!b) return;
+  const row = b.closest("[data-g]"); const g = state.review[+row.dataset.g];
+  const ids = g.map(i => i.id);
+  row.querySelectorAll("button").forEach(x => x.disabled = true);
+  let error;
+  if (b.dataset.rv === "skip") {
+    ({ error } = await supabase.from("order_items").update({ skip_garden: true }).in("id", ids));
+  } else {
+    const qty = parseInt(row.querySelector("[data-qty]").value, 10);
+    const status = b.dataset.rv === "died" || qty === 0 ? "died" : "growing";
+    // a card you already have for this variety (say, a replacement still on the way) takes these in
+    const card = status === "growing" && state.plants.find(x => ACTIVE.includes(x.status) && varietyKey(x) === varietyKey(g[0]));
+    let plantId;
+    if (card) {
+      const fill = Object.fromEntries(Object.entries(purchaseDetails(g, state.ordersById)).filter(([k]) => card[k] == null));
+      ({ error } = await supabase.from("plants").update({ ...fill, status, quantity: qty >= 0 ? qty : card.quantity }).eq("id", card.id));
+      plantId = card.id;
+    } else {
+      const plant = plantFromItems(g, state.ordersById, state.catalog, { status });
+      if (status === "growing" && qty >= 0) plant.quantity = qty;
+      const ins = await supabase.from("plants").insert(plant).select("id").single();
+      error = ins.error; plantId = ins.data?.id;
+    }
+    if (!error) ({ error } = await supabase.from("order_items").update({ plant_id: plantId, counted: true }).in("id", ids));
+  }
+  if (error) { toast("Couldn't save: " + esc(error.message), 6000); row.querySelectorAll("button").forEach(x => x.disabled = false); return; }
+  toast(`${esc(g[0].name)}: ${b.dataset.rv === "skip" ? "left out" : b.dataset.rv === "died" ? "moved to Past" : "added to Growing"}`);
+  await reload();
+});
