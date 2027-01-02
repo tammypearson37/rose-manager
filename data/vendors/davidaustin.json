@@ -3,7 +3,7 @@
  "name": "David Austin Roses (US)",
  "url": "https://davidaustinroses.com",
  "currency": "USD",
- "prices_checked_at": "2027-01-02T09:52:55+00:00",
+ "prices_checked_at": "2027-01-02T14:44:47+00:00",
  "details_checked_at": null,
  "listings": [
   {
@@ -3049,7 +3049,7 @@
      "root_source": "vendor_default",
      "price": 40.0,
      "compare_at": null,
-     "in_stock": true
+     "in_stock": false
     }
    ],
    "year": "2000",
