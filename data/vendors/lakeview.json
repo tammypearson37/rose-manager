@@ -3,7 +3,7 @@
  "name": "Lakeview Roses",
  "url": "https://lakeviewroses.com",
  "currency": "CAD",
- "prices_checked_at": "2026-12-31T15:10:15+00:00",
+ "prices_checked_at": "2027-01-02T09:52:54+00:00",
  "details_checked_at": null,
  "listings": [
   {
@@ -4252,7 +4252,7 @@
      "root_source": "vendor_default",
      "price": 48.95,
      "compare_at": null,
-     "in_stock": true
+     "in_stock": false
     }
    ]
   },
@@ -5042,7 +5042,7 @@
      "root_source": "vendor_default",
      "price": 64.95,
      "compare_at": null,
-     "in_stock": true
+     "in_stock": false
     }
    ]
   },
